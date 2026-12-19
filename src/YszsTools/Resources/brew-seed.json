@@ -1,0 +1,1953 @@
+[
+  {
+    "Name": "小瓶生命药水 Lv.1",
+    "Category": "生命药水",
+    "Level": "1",
+    "Effect": "回复300生命值",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "香甜草",
+        "Description": "炼制「小瓶生命药水 Lv.1」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "甜香草.png"
+      },
+      {
+        "Name": "香甜草",
+        "Description": "炼制「小瓶生命药水 Lv.1」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "甜香草.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶生命药水 Lv.2",
+    "Category": "生命药水",
+    "Level": "3",
+    "Effect": "回复600生命值",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "洞穴蛛丝",
+        "Description": "炼制「小瓶生命药水 Lv.2」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "洞穴蛛丝.png"
+      },
+      {
+        "Name": "洞穴蛛丝",
+        "Description": "炼制「小瓶生命药水 Lv.2」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "洞穴蛛丝.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶生命药水 Lv.3",
+    "Category": "生命药水",
+    "Level": "10",
+    "Effect": "回复1200生命值",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "硬质化兽骨",
+        "Description": "炼制「小瓶生命药水 Lv.3」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "硬质化兽骨.png"
+      },
+      {
+        "Name": "硬质化兽骨",
+        "Description": "炼制「小瓶生命药水 Lv.3」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "硬质化兽骨.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶生命药水 Lv.4",
+    "Category": "生命药水",
+    "Level": "15",
+    "Effect": "回复1800生命值",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "海妖之心",
+        "Description": "炼制「小瓶生命药水 Lv.4」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "海妖之心.png"
+      },
+      {
+        "Name": "海妖之心",
+        "Description": "炼制「小瓶生命药水 Lv.4」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "海妖之心.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶生命药水 Lv.5",
+    "Category": "生命药水",
+    "Level": "18",
+    "Effect": "回复2700生命值",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "木魔果",
+        "Description": "炼制「小瓶生命药水 Lv.5」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "木魔果.png"
+      },
+      {
+        "Name": "普亚斯的魔法枝干",
+        "Description": "炼制「小瓶生命药水 Lv.5」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "普亚斯的魔法枝干.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶生命药水 Lv.6",
+    "Category": "生命药水",
+    "Level": "21",
+    "Effect": "回复4050生命值",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "富集聚合物",
+        "Description": "炼制「小瓶生命药水 Lv.6」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "富集聚合物.png"
+      },
+      {
+        "Name": "富集聚合物",
+        "Description": "炼制「小瓶生命药水 Lv.6」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "富集聚合物.png"
+      },
+      {
+        "Name": "污染淤泥",
+        "Description": "炼制「小瓶生命药水 Lv.6」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "污染淤泥.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶生命药水 Lv.7",
+    "Category": "生命药水",
+    "Level": "24",
+    "Effect": "回复6000生命值",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "毒噬龙的毒血",
+        "Description": "炼制「小瓶生命药水 Lv.7」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "毒噬龙的毒血.png"
+      },
+      {
+        "Name": "木魔果",
+        "Description": "炼制「小瓶生命药水 Lv.7」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "木魔果.png"
+      },
+      {
+        "Name": "普亚斯的魔法枝干",
+        "Description": "炼制「小瓶生命药水 Lv.7」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "普亚斯的魔法枝干.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶生命药水 Lv.8",
+    "Category": "生命药水",
+    "Level": "27",
+    "Effect": "回复9000生命值",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "带电的萤尘",
+        "Description": "炼制「小瓶生命药水 Lv.8」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "带电的萤尘.png"
+      },
+      {
+        "Name": "腐化的触手",
+        "Description": "炼制「小瓶生命药水 Lv.8」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "腐化的触手.png"
+      },
+      {
+        "Name": "腐化的触手",
+        "Description": "炼制「小瓶生命药水 Lv.8」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "腐化的触手.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶生命药水 Lv.1",
+    "Category": "生命药水",
+    "Level": "1",
+    "Effect": "回复600生命值",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "下级魔素",
+        "Description": "炼制「大瓶生命药水 Lv.1」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "下级魔素.png"
+      },
+      {
+        "Name": "香甜草",
+        "Description": "炼制「大瓶生命药水 Lv.1」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "甜香草.png"
+      },
+      {
+        "Name": "香甜草",
+        "Description": "炼制「大瓶生命药水 Lv.1」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "甜香草.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶生命药水 Lv.2",
+    "Category": "生命药水",
+    "Level": "3",
+    "Effect": "回复1200生命值",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "下级魔素",
+        "Description": "炼制「大瓶生命药水 Lv.2」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "下级魔素.png"
+      },
+      {
+        "Name": "洞穴蛛丝",
+        "Description": "炼制「大瓶生命药水 Lv.2」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "洞穴蛛丝.png"
+      },
+      {
+        "Name": "洞穴蛛丝",
+        "Description": "炼制「大瓶生命药水 Lv.2」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "洞穴蛛丝.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶生命药水 Lv.3",
+    "Category": "生命药水",
+    "Level": "10",
+    "Effect": "回复1800生命值",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "下级魔素",
+        "Description": "炼制「大瓶生命药水 Lv.3」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "下级魔素.png"
+      },
+      {
+        "Name": "硬质化兽骨",
+        "Description": "炼制「大瓶生命药水 Lv.3」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "硬质化兽骨.png"
+      },
+      {
+        "Name": "硬质化兽骨",
+        "Description": "炼制「大瓶生命药水 Lv.3」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "硬质化兽骨.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶生命药水 Lv.4",
+    "Category": "生命药水",
+    "Level": "15",
+    "Effect": "回复2700生命值",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "下级魔素",
+        "Description": "炼制「大瓶生命药水 Lv.4」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "下级魔素.png"
+      },
+      {
+        "Name": "海妖之心",
+        "Description": "炼制「大瓶生命药水 Lv.4」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "海妖之心.png"
+      },
+      {
+        "Name": "海妖之心",
+        "Description": "炼制「大瓶生命药水 Lv.4」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "海妖之心.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶生命药水 Lv.5",
+    "Category": "生命药水",
+    "Level": "18",
+    "Effect": "回复4500生命值",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "下级魔素",
+        "Description": "炼制「大瓶生命药水 Lv.5」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "下级魔素.png"
+      },
+      {
+        "Name": "木魔果",
+        "Description": "炼制「大瓶生命药水 Lv.5」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "木魔果.png"
+      },
+      {
+        "Name": "普亚斯的魔法枝干",
+        "Description": "炼制「大瓶生命药水 Lv.5」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "普亚斯的魔法枝干.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶生命药水 Lv.6",
+    "Category": "生命药水",
+    "Level": "21",
+    "Effect": "回复6000生命值",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "普通级魔素",
+        "Description": "炼制「大瓶生命药水 Lv.6」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "普通级魔素.png"
+      },
+      {
+        "Name": "富集聚合物",
+        "Description": "炼制「大瓶生命药水 Lv.6」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "富集聚合物.png"
+      },
+      {
+        "Name": "富集聚合物",
+        "Description": "炼制「大瓶生命药水 Lv.6」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "富集聚合物.png"
+      },
+      {
+        "Name": "污染淤泥",
+        "Description": "炼制「大瓶生命药水 Lv.6」所需的炼药材料。",
+        "Time": "7",
+        "ImageFile": "污染淤泥.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶生命药水 Lv.7",
+    "Category": "生命药水",
+    "Level": "24",
+    "Effect": "回复9000生命值",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "普通级魔素",
+        "Description": "炼制「大瓶生命药水 Lv.7」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "普通级魔素.png"
+      },
+      {
+        "Name": "毒噬龙的毒血",
+        "Description": "炼制「大瓶生命药水 Lv.7」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "毒噬龙的毒血.png"
+      },
+      {
+        "Name": "木魔果",
+        "Description": "炼制「大瓶生命药水 Lv.7」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "木魔果.png"
+      },
+      {
+        "Name": "普亚斯的魔法枝干",
+        "Description": "炼制「大瓶生命药水 Lv.7」所需的炼药材料。",
+        "Time": "7",
+        "ImageFile": "普亚斯的魔法枝干.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶生命药水 Lv.8",
+    "Category": "生命药水",
+    "Level": "27",
+    "Effect": "回复13500生命值",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶生命药水.png",
+    "Ingredients": [
+      {
+        "Name": "普通级魔素",
+        "Description": "炼制「大瓶生命药水 Lv.8」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "普通级魔素.png"
+      },
+      {
+        "Name": "带电的萤尘",
+        "Description": "炼制「大瓶生命药水 Lv.8」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "带电的萤尘.png"
+      },
+      {
+        "Name": "腐化的触手",
+        "Description": "炼制「大瓶生命药水 Lv.8」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "腐化的触手.png"
+      },
+      {
+        "Name": "腐化的触手",
+        "Description": "炼制「大瓶生命药水 Lv.8」所需的炼药材料。",
+        "Time": "7",
+        "ImageFile": "腐化的触手.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶魔力药水 Lv.1",
+    "Category": "魔力药水",
+    "Level": "1",
+    "Effect": "回复30法力值(架势值不回复)",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "磁铁粉",
+        "Description": "炼制「小瓶魔力药水 Lv.1」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "磁铁粉.png"
+      },
+      {
+        "Name": "磁铁粉",
+        "Description": "炼制「小瓶魔力药水 Lv.1」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "磁铁粉.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶魔力药水 Lv.2",
+    "Category": "魔力药水",
+    "Level": "3",
+    "Effect": "回复60法力值(架势值不回复)",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "雪之泪",
+        "Description": "炼制「小瓶魔力药水 Lv.2」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "雪之泪.png"
+      },
+      {
+        "Name": "雪之泪",
+        "Description": "炼制「小瓶魔力药水 Lv.2」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "雪之泪.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶魔力药水 Lv.3",
+    "Category": "魔力药水",
+    "Level": "10",
+    "Effect": "回复90法力值(架势值不回复)",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "雪之精华",
+        "Description": "炼制「小瓶魔力药水 Lv.3」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "雪之精华.png"
+      },
+      {
+        "Name": "雪之精华",
+        "Description": "炼制「小瓶魔力药水 Lv.3」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "雪之精华.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶魔力药水 Lv.4",
+    "Category": "魔力药水",
+    "Level": "15",
+    "Effect": "回复120法力值(架势值不回复)",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "深海触须",
+        "Description": "炼制「小瓶魔力药水 Lv.4」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "深海触须.png"
+      },
+      {
+        "Name": "深海触须",
+        "Description": "炼制「小瓶魔力药水 Lv.4」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "深海触须.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶魔力药水 Lv.5",
+    "Category": "魔力药水",
+    "Level": "15",
+    "Effect": "回复180法力值(架势值不回复)",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "小瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "木魔果",
+        "Description": "炼制「小瓶魔力药水 Lv.5」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "木魔果.png"
+      },
+      {
+        "Name": "普亚斯的魔法藤条",
+        "Description": "炼制「小瓶魔力药水 Lv.5」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "普亚斯的魔法藤条.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶魔力药水 Lv.6",
+    "Category": "魔力药水",
+    "Level": "21",
+    "Effect": "回复240法力值（架势条不回复）",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "污染淤泥",
+        "Description": "炼制「小瓶魔力药水 Lv.6」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "污染淤泥.png"
+      },
+      {
+        "Name": "富集聚合物",
+        "Description": "炼制「小瓶魔力药水 Lv.6」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "富集聚合物.png"
+      },
+      {
+        "Name": "富集聚合物",
+        "Description": "炼制「小瓶魔力药水 Lv.6」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "富集聚合物.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶魔力药水 Lv.7",
+    "Category": "魔力药水",
+    "Level": "24",
+    "Effect": "回复300法力值（架势条不回复）",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "毒噬龙的毒血",
+        "Description": "炼制「小瓶魔力药水 Lv.7」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "毒噬龙的毒血.png"
+      },
+      {
+        "Name": "木魔果",
+        "Description": "炼制「小瓶魔力药水 Lv.7」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "木魔果.png"
+      },
+      {
+        "Name": "普亚斯的魔法藤条",
+        "Description": "炼制「小瓶魔力药水 Lv.7」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "普亚斯的魔法藤条.png"
+      }
+    ]
+  },
+  {
+    "Name": "小瓶魔力药水 Lv.8",
+    "Category": "魔力药水",
+    "Level": "27",
+    "Effect": "回复360法力值（架势条不回复）",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "小瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "腐化的触手",
+        "Description": "炼制「小瓶魔力药水 Lv.8」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "腐化的触手.png"
+      },
+      {
+        "Name": "带电的萤尘",
+        "Description": "炼制「小瓶魔力药水 Lv.8」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "带电的萤尘.png"
+      },
+      {
+        "Name": "带电的萤尘",
+        "Description": "炼制「小瓶魔力药水 Lv.8」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "带电的萤尘.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶魔力药水 Lv.1",
+    "Category": "魔力药水",
+    "Level": "1",
+    "Effect": "回复60法力值(架势值不回复)",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "大瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "下级魔素",
+        "Description": "炼制「大瓶魔力药水 Lv.1」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "下级魔素.png"
+      },
+      {
+        "Name": "磁铁粉",
+        "Description": "炼制「大瓶魔力药水 Lv.1」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "磁铁粉.png"
+      },
+      {
+        "Name": "磁铁粉",
+        "Description": "炼制「大瓶魔力药水 Lv.1」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "磁铁粉.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶魔力药水 Lv.2",
+    "Category": "魔力药水",
+    "Level": "3",
+    "Effect": "回复90法力值(架势值不回复)",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "大瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "下级魔素",
+        "Description": "炼制「大瓶魔力药水 Lv.2」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "下级魔素.png"
+      },
+      {
+        "Name": "雪之泪",
+        "Description": "炼制「大瓶魔力药水 Lv.2」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "雪之泪.png"
+      },
+      {
+        "Name": "雪之泪",
+        "Description": "炼制「大瓶魔力药水 Lv.2」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "雪之泪.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶魔力药水 Lv.3",
+    "Category": "魔力药水",
+    "Level": "10",
+    "Effect": "回复120法力值(架势值不回复)",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "大瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "下级魔素",
+        "Description": "炼制「大瓶魔力药水 Lv.3」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "下级魔素.png"
+      },
+      {
+        "Name": "雪之精华",
+        "Description": "炼制「大瓶魔力药水 Lv.3」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "雪之精华.png"
+      },
+      {
+        "Name": "雪之精华",
+        "Description": "炼制「大瓶魔力药水 Lv.3」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "雪之精华.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶魔力药水 Lv.4",
+    "Category": "魔力药水",
+    "Level": "15",
+    "Effect": "回复180法力值(架势值不回复)",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "下级魔素",
+        "Description": "炼制「大瓶魔力药水 Lv.4」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "下级魔素.png"
+      },
+      {
+        "Name": "深海触须",
+        "Description": "炼制「大瓶魔力药水 Lv.4」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "深海触须.png"
+      },
+      {
+        "Name": "深海触须",
+        "Description": "炼制「大瓶魔力药水 Lv.4」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "深海触须.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶魔力药水 Lv.5",
+    "Category": "魔力药水",
+    "Level": "15",
+    "Effect": "回复270法力值(架势值不回复)",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "下级魔素",
+        "Description": "炼制「大瓶魔力药水 Lv.5」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "下级魔素.png"
+      },
+      {
+        "Name": "木魔果",
+        "Description": "炼制「大瓶魔力药水 Lv.5」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "木魔果.png"
+      },
+      {
+        "Name": "普亚斯的魔法藤条",
+        "Description": "炼制「大瓶魔力药水 Lv.5」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "普亚斯的魔法藤条.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶魔力药水 Lv.6",
+    "Category": "魔力药水",
+    "Level": "21",
+    "Effect": "回复360法力值（架势条不回复）",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "普通级魔素",
+        "Description": "炼制「大瓶魔力药水 Lv.6」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "普通级魔素.png"
+      },
+      {
+        "Name": "污染淤泥",
+        "Description": "炼制「大瓶魔力药水 Lv.6」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "污染淤泥.png"
+      },
+      {
+        "Name": "富集聚合物",
+        "Description": "炼制「大瓶魔力药水 Lv.6」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "富集聚合物.png"
+      },
+      {
+        "Name": "富集聚合物",
+        "Description": "炼制「大瓶魔力药水 Lv.6」所需的炼药材料。",
+        "Time": "7",
+        "ImageFile": "富集聚合物.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶魔力药水 Lv.7",
+    "Category": "魔力药水",
+    "Level": "24",
+    "Effect": "回复450法力值（架势条不回复）",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "普通级魔素",
+        "Description": "炼制「大瓶魔力药水 Lv.7」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "普通级魔素.png"
+      },
+      {
+        "Name": "毒噬龙的毒血",
+        "Description": "炼制「大瓶魔力药水 Lv.7」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "毒噬龙的毒血.png"
+      },
+      {
+        "Name": "木魔果",
+        "Description": "炼制「大瓶魔力药水 Lv.7」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "木魔果.png"
+      },
+      {
+        "Name": "普亚斯的魔法藤条",
+        "Description": "炼制「大瓶魔力药水 Lv.7」所需的炼药材料。",
+        "Time": "7",
+        "ImageFile": "普亚斯的魔法藤条.png"
+      }
+    ]
+  },
+  {
+    "Name": "大瓶魔力药水 Lv.8",
+    "Category": "魔力药水",
+    "Level": "27",
+    "Effect": "回复550法力值（架势条不回复）",
+    "PerfectOutput": "10瓶",
+    "Note": "",
+    "ImageFile": "大瓶魔法药水.png",
+    "Ingredients": [
+      {
+        "Name": "普通级魔素",
+        "Description": "炼制「大瓶魔力药水 Lv.8」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "普通级魔素.png"
+      },
+      {
+        "Name": "腐化的触手",
+        "Description": "炼制「大瓶魔力药水 Lv.8」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "腐化的触手.png"
+      },
+      {
+        "Name": "带电的萤尘",
+        "Description": "炼制「大瓶魔力药水 Lv.8」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "带电的萤尘.png"
+      },
+      {
+        "Name": "带电的萤尘",
+        "Description": "炼制「大瓶魔力药水 Lv.8」所需的炼药材料。",
+        "Time": "7",
+        "ImageFile": "带电的萤尘.png"
+      }
+    ]
+  },
+  {
+    "Name": "小麦面包",
+    "Category": "食物",
+    "Level": "1",
+    "Effect": "在60s内缓慢回复300生命值。",
+    "PerfectOutput": "6个/2赫勒",
+    "Note": "",
+    "ImageFile": "面包.png",
+    "Ingredients": [
+      {
+        "Name": "小麦",
+        "Description": "制作「小麦面包」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "小麦.png"
+      },
+      {
+        "Name": "小麦",
+        "Description": "制作「小麦面包」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "小麦.png"
+      }
+    ]
+  },
+  {
+    "Name": "黑麦面包",
+    "Category": "食物",
+    "Level": "7",
+    "Effect": "在60s内缓慢回复720生命值。",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "面包.png",
+    "Ingredients": [
+      {
+        "Name": "黑小麦",
+        "Description": "制作「黑麦面包」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "小麦.png"
+      },
+      {
+        "Name": "黑小麦",
+        "Description": "制作「黑麦面包」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "小麦.png"
+      }
+    ]
+  },
+  {
+    "Name": "烤肉串",
+    "Category": "食物",
+    "Level": "5",
+    "Effect": "在60s内闪避条恢复速度变快20%/50%。",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "烤肉串.png",
+    "Ingredients": [
+      {
+        "Name": "野猪肉",
+        "Description": "制作「烤肉串」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "野猪肉.png"
+      },
+      {
+        "Name": "盐",
+        "Description": "制作「烤肉串」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "盐.png"
+      },
+      {
+        "Name": "白桦木",
+        "Description": "制作「烤肉串」所需的烹饪材料。",
+        "Time": "5",
+        "ImageFile": "白桦木.png"
+      }
+    ]
+  },
+  {
+    "Name": "肥美的烤肉串",
+    "Category": "食物",
+    "Level": "5",
+    "Effect": "在60s内闪避条恢复速度变快20%/50%。",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "肥美的烤肉串.png",
+    "Ingredients": [
+      {
+        "Name": "肥美的野猪肉",
+        "Description": "制作「肥美的烤肉串」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "肥美的野猪肉.png"
+      },
+      {
+        "Name": "盐",
+        "Description": "制作「肥美的烤肉串」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "盐.png"
+      },
+      {
+        "Name": "白桦木",
+        "Description": "制作「肥美的烤肉串」所需的烹饪材料。",
+        "Time": "5",
+        "ImageFile": "白桦木.png"
+      }
+    ]
+  },
+  {
+    "Name": "诺尔叉烧",
+    "Category": "食物",
+    "Level": "6",
+    "Effect": "在60s内闪避条上限提高8/15。",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "诺尔叉烧.png",
+    "Ingredients": [
+      {
+        "Name": "野猪肉",
+        "Description": "制作「诺尔叉烧」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "野猪肉.png"
+      },
+      {
+        "Name": "糖",
+        "Description": "制作「诺尔叉烧」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "糖.png"
+      }
+    ]
+  },
+  {
+    "Name": "美味诺尔叉烧",
+    "Category": "食物",
+    "Level": "6",
+    "Effect": "在60s内闪避条上限提高8/15。",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "诺尔叉烧.png",
+    "Ingredients": [
+      {
+        "Name": "肥美的野猪肉",
+        "Description": "制作「美味诺尔叉烧」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "肥美的野猪肉.png"
+      },
+      {
+        "Name": "糖",
+        "Description": "制作「美味诺尔叉烧」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "糖.png"
+      }
+    ]
+  },
+  {
+    "Name": "冰啤酒",
+    "Category": "食物",
+    "Level": "3",
+    "Effect": "在60s内恢复600生命值。",
+    "PerfectOutput": "10赫勒",
+    "Note": "未知/诺尔酒馆老板娘处购买",
+    "ImageFile": "冰啤酒.png",
+    "Ingredients": []
+  },
+  {
+    "Name": "朗姆酒",
+    "Category": "食物",
+    "Level": "3",
+    "Effect": "在60s内提高500生命值上限。",
+    "PerfectOutput": "20赫勒",
+    "Note": "未知/诺尔酒馆老板娘处购买",
+    "ImageFile": "朗姆酒.png",
+    "Ingredients": []
+  },
+  {
+    "Name": "柑橘酒",
+    "Category": "食物",
+    "Level": "3",
+    "Effect": "在60s内提高18物理伤害。",
+    "PerfectOutput": "50赫勒",
+    "Note": "未知/诺尔酒馆老板娘处购买",
+    "ImageFile": "柑橘酒.png",
+    "Ingredients": []
+  },
+  {
+    "Name": "龙舌兰酒",
+    "Category": "食物",
+    "Level": "3",
+    "Effect": "在60s内提高22法术强度。",
+    "PerfectOutput": "50赫勒",
+    "Note": "未知/诺尔酒馆老板娘处购买",
+    "ImageFile": "龙舌兰酒.png",
+    "Ingredients": []
+  },
+  {
+    "Name": "绀海之吻",
+    "Category": "食物",
+    "Level": "12",
+    "Effect": "瞬间恢复80%生命值与法力值，但是使用后会倒地动弹不得，持续7s。",
+    "PerfectOutput": "4瓶",
+    "Note": "",
+    "ImageFile": "绀海之吻.png",
+    "Ingredients": [
+      {
+        "Name": "唤潮石",
+        "Description": "制作「绀海之吻」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "唤潮石.png"
+      },
+      {
+        "Name": "糖",
+        "Description": "制作「绀海之吻」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "糖.png"
+      },
+      {
+        "Name": "潮汐鳞片",
+        "Description": "制作「绀海之吻」所需的烹饪材料。",
+        "Time": "5",
+        "ImageFile": "潮汐鳞片.png"
+      },
+      {
+        "Name": "斑斓珊瑚",
+        "Description": "制作「绀海之吻」所需的烹饪材料。",
+        "Time": "10",
+        "ImageFile": "斑斓珊瑚.png"
+      },
+      {
+        "Name": "雪之泪",
+        "Description": "制作「绀海之吻」所需的烹饪材料。",
+        "Time": "15",
+        "ImageFile": "雪之泪.png"
+      }
+    ]
+  },
+  {
+    "Name": "新鲜的粽子",
+    "Category": "食物",
+    "Level": "",
+    "Effect": "在3s内恢复6%法力值、15%生命值。",
+    "PerfectOutput": "",
+    "Note": "2024端午节活动限定（已无法获取）",
+    "ImageFile": "新鲜的粽子.png",
+    "Ingredients": []
+  },
+  {
+    "Name": "火炙烤肉拼盘",
+    "Category": "食物",
+    "Level": "25",
+    "Effect": "使用后120秒内增加伤害提升属性3%，但受到的伤害增加10%",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "火炙烤肉拼盘.png",
+    "Ingredients": [
+      {
+        "Name": "大块熊肉",
+        "Description": "制作「火炙烤肉拼盘」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "大块熊肉.png"
+      },
+      {
+        "Name": "生狸肉",
+        "Description": "制作「火炙烤肉拼盘」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "生狸肉.png"
+      },
+      {
+        "Name": "调味剂[史诗]",
+        "Description": "制作「火炙烤肉拼盘」所需的烹饪材料。",
+        "Time": "5",
+        "ImageFile": "调味剂-史诗-.png"
+      },
+      {
+        "Name": "盐",
+        "Description": "制作「火炙烤肉拼盘」所需的烹饪材料。",
+        "Time": "7",
+        "ImageFile": "盐.png"
+      },
+      {
+        "Name": "火兔腿",
+        "Description": "制作「火炙烤肉拼盘」所需的烹饪材料。",
+        "Time": "9",
+        "ImageFile": "火兔腿.png"
+      }
+    ]
+  },
+  {
+    "Name": "朗姆酒烩触须",
+    "Category": "食物",
+    "Level": "25",
+    "Effect": "提升8点全元素穿透，持续120秒",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "朗姆酒烩触须.png",
+    "Ingredients": [
+      {
+        "Name": "朗姆酒",
+        "Description": "制作「朗姆酒烩触须」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "朗姆酒.png"
+      },
+      {
+        "Name": "深海触须",
+        "Description": "制作「朗姆酒烩触须」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "深海触须.png"
+      },
+      {
+        "Name": "调味剂[史诗]",
+        "Description": "制作「朗姆酒烩触须」所需的烹饪材料。",
+        "Time": "5",
+        "ImageFile": "调味剂-史诗-.png"
+      }
+    ]
+  },
+  {
+    "Name": "蜜汁香煎兔腿",
+    "Category": "食物",
+    "Level": "25",
+    "Effect": "使用后每秒恢复0.3%的最大生命值持续300秒",
+    "PerfectOutput": "",
+    "Note": "",
+    "ImageFile": "蜜汁香煎兔腿.png",
+    "Ingredients": [
+      {
+        "Name": "火兔腿",
+        "Description": "制作「蜜汁香煎兔腿」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "火兔腿.png"
+      },
+      {
+        "Name": "火兔腿",
+        "Description": "制作「蜜汁香煎兔腿」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "火兔腿.png"
+      },
+      {
+        "Name": "调味剂[史诗]",
+        "Description": "制作「蜜汁香煎兔腿」所需的烹饪材料。",
+        "Time": "5",
+        "ImageFile": "调味剂-史诗-.png"
+      },
+      {
+        "Name": "蜜枣",
+        "Description": "制作「蜜汁香煎兔腿」所需的烹饪材料。",
+        "Time": "7",
+        "ImageFile": "蜜枣.png"
+      }
+    ]
+  },
+  {
+    "Name": "米斯特寿司",
+    "Category": "食物",
+    "Level": "25",
+    "Effect": "使用后获得最大生命值15%的护盾值，持续120秒",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "米斯特寿司.png",
+    "Ingredients": [
+      {
+        "Name": "香甜的糯米",
+        "Description": "制作「米斯特寿司」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "香甜的糯米.png"
+      },
+      {
+        "Name": "海笙花",
+        "Description": "制作「米斯特寿司」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "海笙花.png"
+      },
+      {
+        "Name": "调味剂[史诗]",
+        "Description": "制作「米斯特寿司」所需的烹饪材料。",
+        "Time": "6",
+        "ImageFile": "调味剂-史诗-.png"
+      },
+      {
+        "Name": "生狸肉",
+        "Description": "制作「米斯特寿司」所需的烹饪材料。",
+        "Time": "7",
+        "ImageFile": "生狸肉.png"
+      }
+    ]
+  },
+  {
+    "Name": "咖喱焗饭",
+    "Category": "食物",
+    "Level": "25",
+    "Effect": "使用后生命值增加6%但PVE伤害降低5%持续300秒",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "咖喱焗饭.png",
+    "Ingredients": [
+      {
+        "Name": "香甜的糯米",
+        "Description": "制作「咖喱焗饭」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "香甜的糯米.png"
+      },
+      {
+        "Name": "腌制的肉",
+        "Description": "制作「咖喱焗饭」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "腌制的肉.png"
+      },
+      {
+        "Name": "调味剂[史诗]",
+        "Description": "制作「咖喱焗饭」所需的烹饪材料。",
+        "Time": "5",
+        "ImageFile": "调味剂-史诗-.png"
+      },
+      {
+        "Name": "甜香草",
+        "Description": "制作「咖喱焗饭」所需的烹饪材料。",
+        "Time": "7",
+        "ImageFile": "甜香草.png"
+      }
+    ]
+  },
+  {
+    "Name": "露西亚风味肋排",
+    "Category": "食物",
+    "Level": "25",
+    "Effect": "使用后技能范围增加3%持续300秒",
+    "PerfectOutput": "",
+    "Note": "",
+    "ImageFile": "露西亚风味肋排.png",
+    "Ingredients": []
+  },
+  {
+    "Name": "奶油浓汤",
+    "Category": "食物",
+    "Level": "25",
+    "Effect": "使用后经验加成提升25%，持续3600秒",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "奶油浓汤.png",
+    "Ingredients": [
+      {
+        "Name": "淡奶油",
+        "Description": "制作「奶油浓汤」所需的烹饪材料。",
+        "Time": "0",
+        "ImageFile": "庆典严选淡奶油.png"
+      },
+      {
+        "Name": "星火花蜜",
+        "Description": "制作「奶油浓汤」所需的烹饪材料。",
+        "Time": "3",
+        "ImageFile": "星火花蜜.png"
+      },
+      {
+        "Name": "调味剂[史诗]",
+        "Description": "制作「奶油浓汤」所需的烹饪材料。",
+        "Time": "5",
+        "ImageFile": "调味剂-史诗-.png"
+      },
+      {
+        "Name": "腌制的肉",
+        "Description": "制作「奶油浓汤」所需的烹饪材料。",
+        "Time": "7",
+        "ImageFile": "腌制的肉.png"
+      }
+    ]
+  },
+  {
+    "Name": "盐烤焦糖布丁",
+    "Category": "食物",
+    "Level": "25",
+    "Effect": "使用后，普通怪物素材的掉落率提升3%(领主boss无效)，持续3600秒",
+    "PerfectOutput": "",
+    "Note": "",
+    "ImageFile": "盐烤焦糖布丁.png",
+    "Ingredients": []
+  },
+  {
+    "Name": "雪之回响",
+    "Category": "增益药水",
+    "Level": "8",
+    "Effect": "60s内提升44法术强度、提升36物理攻击、受到伤害提升10%",
+    "PerfectOutput": "4瓶",
+    "Note": "",
+    "ImageFile": "雪之回响.png",
+    "Ingredients": [
+      {
+        "Name": "香甜草",
+        "Description": "炼制「雪之回响」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "甜香草.png"
+      },
+      {
+        "Name": "雪之泪",
+        "Description": "炼制「雪之回响」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "雪之泪.png"
+      },
+      {
+        "Name": "岩脊兽的霜壳",
+        "Description": "炼制「雪之回响」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "岩脊兽的霜壳.png"
+      }
+    ]
+  },
+  {
+    "Name": "拉提亚的圣水",
+    "Category": "增益药水",
+    "Level": "15",
+    "Effect": "60s内提升5%PVE伤害、提升500生命值",
+    "PerfectOutput": "4瓶",
+    "Note": "",
+    "ImageFile": "拉提亚的圣水.png",
+    "Ingredients": [
+      {
+        "Name": "拉提亚的泉水",
+        "Description": "炼制「拉提亚的圣水」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "拉提亚的泉水.png"
+      },
+      {
+        "Name": "拉提亚的泉水",
+        "Description": "炼制「拉提亚的圣水」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "拉提亚的泉水.png"
+      },
+      {
+        "Name": "拉提亚的泉水",
+        "Description": "炼制「拉提亚的圣水」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "拉提亚的泉水.png"
+      },
+      {
+        "Name": "雪之精华",
+        "Description": "炼制「拉提亚的圣水」所需的炼药材料。",
+        "Time": "8",
+        "ImageFile": "雪之精华.png"
+      }
+    ]
+  },
+  {
+    "Name": "咕噜咕噜疯狂药水",
+    "Category": "增益药水",
+    "Level": "18",
+    "Effect": "60s内获得5%暴击率，10%暴击伤害，但是移除自身10%生命值",
+    "PerfectOutput": "6瓶",
+    "Note": "",
+    "ImageFile": "咕噜咕噜疯狂药水.png",
+    "Ingredients": [
+      {
+        "Name": "树妖之种",
+        "Description": "炼制「咕噜咕噜疯狂药水」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "树妖之种.png"
+      },
+      {
+        "Name": "鬼影草",
+        "Description": "炼制「咕噜咕噜疯狂药水」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "鬼影草.png"
+      },
+      {
+        "Name": "火龙涎",
+        "Description": "炼制「咕噜咕噜疯狂药水」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "火龙涎.png"
+      },
+      {
+        "Name": "鬼火草",
+        "Description": "炼制「咕噜咕噜疯狂药水」所需的炼药材料。",
+        "Time": "8",
+        "ImageFile": "鬼火草.png"
+      }
+    ]
+  },
+  {
+    "Name": "咕噜咕噜挨打药膏",
+    "Category": "增益药水",
+    "Level": "18",
+    "Effect": "60s内获得10%伤害减免，1000生命值",
+    "PerfectOutput": "6瓶",
+    "Note": "",
+    "ImageFile": "咕噜咕噜挨打药膏.png",
+    "Ingredients": [
+      {
+        "Name": "树妖枝干",
+        "Description": "炼制「咕噜咕噜挨打药膏」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "树妖枝干.png"
+      },
+      {
+        "Name": "怪虫粘液",
+        "Description": "炼制「咕噜咕噜挨打药膏」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "怪虫粘液.png"
+      },
+      {
+        "Name": "火龙涎",
+        "Description": "炼制「咕噜咕噜挨打药膏」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "火龙涎.png"
+      },
+      {
+        "Name": "鬼火草",
+        "Description": "炼制「咕噜咕噜挨打药膏」所需的炼药材料。",
+        "Time": "8",
+        "ImageFile": "鬼火草.png"
+      }
+    ]
+  },
+  {
+    "Name": "咕噜咕噜大补丸",
+    "Category": "增益药水",
+    "Level": "18",
+    "Effect": "60s内获得100物理伤害,120法术强度",
+    "PerfectOutput": "6瓶",
+    "Note": "",
+    "ImageFile": "咕噜咕噜大补丸.png",
+    "Ingredients": [
+      {
+        "Name": "木魔果",
+        "Description": "炼制「咕噜咕噜大补丸」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "木魔果.png"
+      },
+      {
+        "Name": "毒噬龙的毒血",
+        "Description": "炼制「咕噜咕噜大补丸」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "毒噬龙的毒血.png"
+      },
+      {
+        "Name": "火龙涎",
+        "Description": "炼制「咕噜咕噜大补丸」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "火龙涎.png"
+      },
+      {
+        "Name": "鬼火草",
+        "Description": "炼制「咕噜咕噜大补丸」所需的炼药材料。",
+        "Time": "8",
+        "ImageFile": "鬼火草.png"
+      }
+    ]
+  },
+  {
+    "Name": "咕噜咕噜速度喷雾",
+    "Category": "增益药水",
+    "Level": "18",
+    "Effect": "60s内获得20%移动速度，5%技能急速",
+    "PerfectOutput": "6瓶",
+    "Note": "",
+    "ImageFile": "咕噜咕噜速度喷雾.png",
+    "Ingredients": [
+      {
+        "Name": "鬼影草",
+        "Description": "炼制「咕噜咕噜速度喷雾」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "鬼影草.png"
+      },
+      {
+        "Name": "树妖之种",
+        "Description": "炼制「咕噜咕噜速度喷雾」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "树妖之种.png"
+      },
+      {
+        "Name": "火龙涎",
+        "Description": "炼制「咕噜咕噜速度喷雾」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "火龙涎.png"
+      },
+      {
+        "Name": "鬼火草",
+        "Description": "炼制「咕噜咕噜速度喷雾」所需的炼药材料。",
+        "Time": "8",
+        "ImageFile": "鬼火草.png"
+      }
+    ]
+  },
+  {
+    "Name": "棘甲药水[II]",
+    "Category": "增益药水",
+    "Level": "24",
+    "Effect": "在饮用后的300秒内，获得16点全元素抗性",
+    "PerfectOutput": "16瓶",
+    "Note": "",
+    "ImageFile": "棘甲药水.png",
+    "Ingredients": [
+      {
+        "Name": "沙虫的壳",
+        "Description": "炼制「棘甲药水[II]」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "沙虫的壳.png"
+      },
+      {
+        "Name": "红蟹的硬质壳",
+        "Description": "炼制「棘甲药水[II]」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "红蟹的硬质壳.png"
+      },
+      {
+        "Name": "浅色迷泽花",
+        "Description": "炼制「棘甲药水[II]」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "浅色迷泽花.png"
+      }
+    ]
+  },
+  {
+    "Name": "咒术药水[I]",
+    "Category": "增益药水",
+    "Level": "24",
+    "Effect": "在饮用后的300秒内，获得额外的4点全元素穿透",
+    "PerfectOutput": "6瓶",
+    "Note": "",
+    "ImageFile": "咒术药水.png",
+    "Ingredients": [
+      {
+        "Name": "鲶鱼滑液",
+        "Description": "炼制「咒术药水[I]」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "鲶鱼滑液.png"
+      },
+      {
+        "Name": "寄生孢子",
+        "Description": "炼制「咒术药水[I]」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "寄生孢子.png"
+      },
+      {
+        "Name": "浆浆果",
+        "Description": "炼制「咒术药水[I]」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "浆浆果.png"
+      }
+    ]
+  },
+  {
+    "Name": "咒术药水[II]",
+    "Category": "增益药水",
+    "Level": "24",
+    "Effect": "在饮用后的300秒内，获得额外的8点全元素穿透",
+    "PerfectOutput": "6瓶",
+    "Note": "",
+    "ImageFile": "咒术药水.png",
+    "Ingredients": [
+      {
+        "Name": "鲶鱼滑液",
+        "Description": "炼制「咒术药水[II]」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "鲶鱼滑液.png"
+      },
+      {
+        "Name": "带电的萤尘",
+        "Description": "炼制「咒术药水[II]」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "带电的萤尘.png"
+      },
+      {
+        "Name": "浆浆果",
+        "Description": "炼制「咒术药水[II]」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "浆浆果.png"
+      }
+    ]
+  },
+  {
+    "Name": "体魄药水[II]",
+    "Category": "增益药水",
+    "Level": "24",
+    "Effect": "在饮用后的300秒内，获得额外的24%额外法力值/架势上限",
+    "PerfectOutput": "6瓶",
+    "Note": "",
+    "ImageFile": "体魄药水.png",
+    "Ingredients": [
+      {
+        "Name": "鸵鸟肉",
+        "Description": "炼制「体魄药水[II]」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "鸵鸟肉.png"
+      },
+      {
+        "Name": "木魔果",
+        "Description": "炼制「体魄药水[II]」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "木魔果.png"
+      },
+      {
+        "Name": "甘草",
+        "Description": "炼制「体魄药水[II]」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "甘草.png"
+      }
+    ]
+  },
+  {
+    "Name": "感知药水[II]",
+    "Category": "增益药水",
+    "Level": "24",
+    "Effect": "在饮用后的300秒内，获得额外的10%技能范围",
+    "PerfectOutput": "16瓶",
+    "Note": "",
+    "ImageFile": "感知药水.png",
+    "Ingredients": [
+      {
+        "Name": "汲水兽的囊",
+        "Description": "炼制「感知药水[II]」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "汲水兽的囊.png"
+      },
+      {
+        "Name": "阿特拉斯之花",
+        "Description": "炼制「感知药水[II]」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "阿特拉斯之花.png"
+      },
+      {
+        "Name": "肉苁蓉",
+        "Description": "炼制「感知药水[II]」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "肉苁蓉.png"
+      }
+    ]
+  },
+  {
+    "Name": "疾风药水II",
+    "Category": "增益药水",
+    "Level": "24",
+    "Effect": "在饮用后的300秒内，闪避条上限提高10，闪避条回复速度提高40%",
+    "PerfectOutput": "6瓶",
+    "Note": "",
+    "ImageFile": "疾风药水.png",
+    "Ingredients": [
+      {
+        "Name": "岩鲨的鳍",
+        "Description": "炼制「疾风药水II」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "岩鲨的鳍.png"
+      },
+      {
+        "Name": "灵魂烈焰",
+        "Description": "炼制「疾风药水II」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "灵魂烈焰.png"
+      },
+      {
+        "Name": "迷泽花",
+        "Description": "炼制「疾风药水II」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "迷泽花.png"
+      }
+    ]
+  },
+  {
+    "Name": "认知药水[I]",
+    "Category": "认知药水",
+    "Level": "无",
+    "Effect": "抵御黑色以太诅咒的药水，饮用后将清除自身少量诅咒",
+    "PerfectOutput": "8瓶",
+    "Note": "",
+    "ImageFile": "认知药水.png",
+    "Ingredients": [
+      {
+        "Name": "受诅咒的血液样本",
+        "Description": "炼制「认知药水[I]」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "受诅咒的血液样本.png"
+      },
+      {
+        "Name": "迷泽花",
+        "Description": "炼制「认知药水[I]」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "迷泽花.png"
+      },
+      {
+        "Name": "雪莲",
+        "Description": "炼制「认知药水[I]」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "雪莲.png"
+      },
+      {
+        "Name": "拉提亚的泉水",
+        "Description": "炼制「认知药水[I]」所需的炼药材料。",
+        "Time": "7",
+        "ImageFile": "拉提亚的泉水.png"
+      }
+    ]
+  },
+  {
+    "Name": "认知药水[II]",
+    "Category": "认知药水",
+    "Level": "无",
+    "Effect": "抵御黑色以太诅咒的药水，饮用后将清除自身中量诅咒",
+    "PerfectOutput": "4瓶",
+    "Note": "",
+    "ImageFile": "认知药水.png",
+    "Ingredients": [
+      {
+        "Name": "受诅咒的血液样本",
+        "Description": "炼制「认知药水[II]」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "受诅咒的血液样本.png"
+      },
+      {
+        "Name": "迷泽花",
+        "Description": "炼制「认知药水[II]」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "迷泽花.png"
+      },
+      {
+        "Name": "雪莲",
+        "Description": "炼制「认知药水[II]」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "雪莲.png"
+      },
+      {
+        "Name": "半精灵泉水",
+        "Description": "炼制「认知药水[II]」所需的炼药材料。",
+        "Time": "7",
+        "ImageFile": "半精灵泉水.png"
+      }
+    ]
+  },
+  {
+    "Name": "认知药水（溅射型）[I]",
+    "Category": "认知药水",
+    "Level": "无",
+    "Effect": "抵御黑色以太诅咒的药水，饮用后将清除自身和周围队友少量诅咒",
+    "PerfectOutput": "6瓶",
+    "Note": "",
+    "ImageFile": "认知药水（喷溅型）.png",
+    "Ingredients": [
+      {
+        "Name": "诅咒能量",
+        "Description": "炼制「认知药水（溅射型）[I]」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "诅咒能量.png"
+      },
+      {
+        "Name": "迷泽花",
+        "Description": "炼制「认知药水（溅射型）[I]」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "迷泽花.png"
+      },
+      {
+        "Name": "雪莲",
+        "Description": "炼制「认知药水（溅射型）[I]」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "雪莲.png"
+      },
+      {
+        "Name": "拉提亚的泉水",
+        "Description": "炼制「认知药水（溅射型）[I]」所需的炼药材料。",
+        "Time": "7",
+        "ImageFile": "拉提亚的泉水.png"
+      }
+    ]
+  },
+  {
+    "Name": "认知药水（溅射型）[II]",
+    "Category": "认知药水",
+    "Level": "无",
+    "Effect": "抵御黑色以太诅咒的药水，饮用后将清除自身和周围队友中量诅咒",
+    "PerfectOutput": "4瓶",
+    "Note": "",
+    "ImageFile": "认知药水（喷溅型）.png",
+    "Ingredients": [
+      {
+        "Name": "诅咒能量",
+        "Description": "炼制「认知药水（溅射型）[II]」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "诅咒能量.png"
+      },
+      {
+        "Name": "迷泽花",
+        "Description": "炼制「认知药水（溅射型）[II]」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "迷泽花.png"
+      },
+      {
+        "Name": "雪莲",
+        "Description": "炼制「认知药水（溅射型）[II]」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "雪莲.png"
+      },
+      {
+        "Name": "半精灵泉水",
+        "Description": "炼制「认知药水（溅射型）[II]」所需的炼药材料。",
+        "Time": "7",
+        "ImageFile": "半精灵泉水.png"
+      }
+    ]
+  },
+  {
+    "Name": "诅咒药水[I",
+    "Category": "诅咒药水",
+    "Level": "24",
+    "Effect": "古老配方中记载的危险药剂，能为服用者带来可怕的诅咒，服用后增加少量诅咒",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "诅咒药水.png",
+    "Ingredients": [
+      {
+        "Name": "诅咒魔法样本",
+        "Description": "炼制「诅咒药水[I」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "诅咒魔法样本.png"
+      },
+      {
+        "Name": "受诅咒的血液样本",
+        "Description": "炼制「诅咒药水[I」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "受诅咒的血液样本.png"
+      },
+      {
+        "Name": "雪莲",
+        "Description": "炼制「诅咒药水[I」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "雪莲.png"
+      }
+    ]
+  },
+  {
+    "Name": "诅咒药水[II]",
+    "Category": "诅咒药水",
+    "Level": "24",
+    "Effect": "古老配方中记载的危险药剂，能为服用者带来可怕的诅咒，服用后增加中量诅咒",
+    "PerfectOutput": "6",
+    "Note": "",
+    "ImageFile": "诅咒药水.png",
+    "Ingredients": [
+      {
+        "Name": "诅咒魔法样本",
+        "Description": "炼制「诅咒药水[II]」所需的炼药材料。",
+        "Time": "0",
+        "ImageFile": "诅咒魔法样本.png"
+      },
+      {
+        "Name": "诅咒能量",
+        "Description": "炼制「诅咒药水[II]」所需的炼药材料。",
+        "Time": "3",
+        "ImageFile": "诅咒能量.png"
+      },
+      {
+        "Name": "雪莲",
+        "Description": "炼制「诅咒药水[II]」所需的炼药材料。",
+        "Time": "5",
+        "ImageFile": "雪莲.png"
+      }
+    ]
+  }
+]

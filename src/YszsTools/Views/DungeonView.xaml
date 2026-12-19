@@ -1,0 +1,73 @@
+<UserControl x:Class="YszsTools.Views.DungeonView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Margin="28,24,28,24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="副本机制练习" Style="{StaticResource PageTitleStyle}"/>
+            <TextBlock Text="机制反应训练，熟悉提示与操作节奏" Style="{StaticResource PageSubtitleStyle}" Margin="0,5,0,0"/>
+        </StackPanel>
+
+        <Border Grid.Row="1" Style="{StaticResource CardBorderStyle}" Margin="0,18,0,0">
+            <Grid Margin="28">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <Grid Grid.Row="0">
+                    <StackPanel Orientation="Horizontal">
+                        <Border Width="40" Height="40" CornerRadius="8" Background="{DynamicResource AccentLightBrush}">
+                            <TextBlock Text="&#xE7FC;" FontFamily="Segoe MDL2 Assets" FontSize="18" Foreground="{DynamicResource AccentBrush}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <StackPanel Margin="14,0,0,0" VerticalAlignment="Center">
+                            <TextBlock Text="方向反应训练" FontSize="17" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}"/>
+                            <TextBlock Text="观察方向提示，快速点击对应按键" FontSize="12" Foreground="{DynamicResource TextSecondaryBrush}" Margin="0,2,0,0"/>
+                        </StackPanel>
+                    </StackPanel>
+                    <Button x:Name="StartButton" Style="{StaticResource PrimaryButtonStyle}" HorizontalAlignment="Right" VerticalAlignment="Center" Click="Start_Click">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="▶" FontSize="12"/>
+                            <TextBlock Text="开始训练" Margin="8,0,0,0"/>
+                        </StackPanel>
+                    </Button>
+                </Grid>
+
+                <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,24,0,0">
+                    <StackPanel Margin="0,0,40,0">
+                        <TextBlock Text="得分" Style="{StaticResource FieldLabelStyle}"/>
+                        <TextBlock x:Name="ScoreText" Text="0" FontSize="22" FontWeight="SemiBold" Margin="0,4,0,0" Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    </StackPanel>
+                    <StackPanel Margin="0,0,40,0">
+                        <TextBlock Text="连击" Style="{StaticResource FieldLabelStyle}"/>
+                        <TextBlock x:Name="StreakText" Text="0" FontSize="22" FontWeight="SemiBold" Margin="0,4,0,0" Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <TextBlock Text="进度" Style="{StaticResource FieldLabelStyle}"/>
+                        <TextBlock x:Name="ProgressText" Text="0 / 10" FontSize="22" FontWeight="SemiBold" Margin="0,4,0,0" Foreground="{DynamicResource TextPrimaryBrush}"/>
+                    </StackPanel>
+                </StackPanel>
+
+                <Border Grid.Row="2" Margin="0,22,0,0" Background="{DynamicResource MutedSurfaceBrush}" BorderBrush="{DynamicResource SubtleLineBrush}" BorderThickness="1" CornerRadius="6">
+                    <StackPanel>
+                        <TextBlock x:Name="PromptGlyph" Text="←" FontSize="72" HorizontalAlignment="Center" Margin="20,26" Foreground="{DynamicResource AccentBrush}"/>
+                        <TextBlock x:Name="FeedbackText" FontSize="13" HorizontalAlignment="Center" Margin="0,0,0,18" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                    </StackPanel>
+                </Border>
+
+                <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,24,0,0">
+                    <Button Tag="Left" Content="←" Style="{StaticResource DirectionButtonStyle}" Click="Direction_Click"/>
+                    <Button Tag="Up" Content="↑" Style="{StaticResource DirectionButtonStyle}" Margin="12,0,0,0" Click="Direction_Click"/>
+                    <Button Tag="Down" Content="↓" Style="{StaticResource DirectionButtonStyle}" Margin="12,0,0,0" Click="Direction_Click"/>
+                    <Button Tag="Right" Content="→" Style="{StaticResource DirectionButtonStyle}" Margin="12,0,0,0" Click="Direction_Click"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

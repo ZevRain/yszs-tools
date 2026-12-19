@@ -1,0 +1,64 @@
+using System.IO;
+using System.Windows.Media.Imaging;
+
+namespace YszsTools.Services;
+
+public static class RecipeImageStore
+{
+    public static string ImagesDirectory { get; } = Path.Combine(RecipeStore.DataDirectory, "images");
+
+    public static string? Import(string sourcePath)
+    {
+        try
+        {
+            var extension = Path.GetExtension(sourcePath).ToLowerInvariant();
+            if (extension is not (".png" or ".jpg" or ".jpeg" or ".bmp" or ".gif" or ".tif" or ".tiff"))
+                return null;
+
+            Directory.CreateDirectory(ImagesDirectory);
+            var fileName = $"{Guid.NewGuid():N}{extension}";
+            File.Copy(sourcePath, Path.Combine(ImagesDirectory, fileName), overwrite: false);
+            return fileName;
+        }
+        catch
+        {
+            return null;
+        }
+    }
+
+    public static string? ResolvePath(string? fileName)
+    {
+        if (string.IsNullOrWhiteSpace(fileName))
+            return null;
+
+        var userPath = Path.Combine(ImagesDirectory, fileName);
+        if (File.Exists(userPath))
+            return userPath;
+
+        var bundledPath = Path.Combine(AppContext.BaseDirectory, "Assets", "RecipeIcons", fileName);
+        return File.Exists(bundledPath) ? bundledPath : null;
+    }
+
+    public static BitmapImage? Load(string? fileName)
+    {
+        var path = ResolvePath(fileName);
+        if (path is null)
+            return null;
+
+        try
+        {
+            var image = new BitmapImage();
+            image.BeginInit();
+            image.CacheOption = BitmapCacheOption.OnLoad;
+            image.DecodePixelWidth = 320;
+            image.UriSource = new Uri(path);
+            image.EndInit();
+            image.Freeze();
+            return image;
+        }
+        catch
+        {
+            return null;
+        }
+    }
+}
