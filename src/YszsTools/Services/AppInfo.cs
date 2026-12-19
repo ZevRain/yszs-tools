@@ -2,7 +2,7 @@ namespace YszsTools.Services;
 
 public static class AppInfo
 {
-    public const string AppName = "元素之诗工具";
+    public const string AppName = "元素之诗工具箱";
 
     public const string Version = "v0.2.0";
 

@@ -11,7 +11,6 @@ public partial class HomeView : UserControl
     {
         InitializeComponent();
         GitHubButtonText.Text = $"GitHub：{AppInfo.GitHubDisplay}";
-        AuthorText.Text = AppInfo.Author;
         AiStatementText.Text = AppInfo.AiStatement;
     }
 

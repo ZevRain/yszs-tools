@@ -1,4 +1,4 @@
-# 元素之诗工具 (YSZS Tools)
+# 元素之诗工具箱 (CALAMITY Tools)
 
 《我的世界》RPG 服务器「元素之诗」的桌面辅助工具，基于 **C# / WPF / .NET 10**。
 

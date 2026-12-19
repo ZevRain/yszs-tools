@@ -8,24 +8,39 @@
         </Grid.RowDefinitions>
 
         <StackPanel Grid.Row="0" HorizontalAlignment="Center" VerticalAlignment="Center">
-            <Grid Width="124" Height="124" HorizontalAlignment="Center">
-                <Border CornerRadius="30">
-                    <Border.Background>
-                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
-                            <GradientStop Color="#2F8FE0" Offset="0"/>
-                            <GradientStop Color="#005A9E" Offset="1"/>
-                        </LinearGradientBrush>
-                    </Border.Background>
-                </Border>
-                <Border Margin="6" CornerRadius="24" BorderBrush="#40FFFFFF" BorderThickness="1.5"/>
-                <TextBlock Text="元" FontFamily="Microsoft YaHei UI" FontSize="56" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,-6,0,0"/>
-                <Viewbox Width="22" Height="22" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,12,12,0">
-                    <Path Fill="#FFD166" Data="M12,0 L15,9 L24,12 L15,15 L12,24 L9,15 L0,12 L9,9 Z"/>
-                </Viewbox>
-            </Grid>
+            <Viewbox Width="380" Height="216" HorizontalAlignment="Center">
+                <Canvas Width="360" Height="204">
+                    <!-- 羽翼 -->
+                    <Path Fill="{DynamicResource LogoAccentBrush}" Data="M128,76 C106,52 80,40 44,44 C74,50 102,62 120,84 Z"/>
+                    <Path Fill="{DynamicResource LogoAccentBrush}" Opacity="0.85" Data="M120,86 C96,68 66,62 36,70 C66,72 94,80 116,96 Z"/>
+                    <Path Fill="{DynamicResource LogoAccentBrush}" Opacity="0.7" Data="M116,98 C92,88 64,90 40,104 C66,100 92,100 114,106 Z"/>
+                    <Path Fill="{DynamicResource LogoAccentBrush}" Data="M232,76 C254,52 280,40 316,44 C286,50 258,62 240,84 Z"/>
+                    <Path Fill="{DynamicResource LogoAccentBrush}" Opacity="0.85" Data="M240,86 C264,68 294,62 324,70 C294,72 266,80 244,96 Z"/>
+                    <Path Fill="{DynamicResource LogoAccentBrush}" Opacity="0.7" Data="M244,98 C268,88 296,90 320,104 C294,100 268,100 246,106 Z"/>
 
-            <TextBlock Text="元素之诗工具" FontSize="28" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" HorizontalAlignment="Center" Margin="0,22,0,0"/>
-            <TextBlock Text="Minecraft RPG 服务器桌面助手" FontSize="13" Foreground="{DynamicResource TextSecondaryBrush}" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+                    <!-- 横向装饰线 -->
+                    <Line X1="22" Y1="100" X2="104" Y2="100" Stroke="{DynamicResource LogoAccentBrush}" StrokeThickness="1.5" Opacity="0.5"/>
+                    <Line X1="256" Y1="100" X2="338" Y2="100" Stroke="{DynamicResource LogoAccentBrush}" StrokeThickness="1.5" Opacity="0.55"/>
+                    <Line X1="36" Y1="134" X2="324" Y2="134" Stroke="{DynamicResource LogoAccentBrush}" StrokeThickness="2.5" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+                    <Line X1="78" Y1="142" X2="126" Y2="142" Stroke="{DynamicResource LogoAccentBrush}" StrokeThickness="1.5" Opacity="0.55"/>
+                    <Line X1="234" Y1="142" X2="282" Y2="142" Stroke="{DynamicResource LogoAccentBrush}" StrokeThickness="1.5" Opacity="0.55"/>
+
+                    <!-- 圆环与星芒 -->
+                    <Ellipse Canvas.Left="133" Canvas.Top="53" Width="94" Height="94" Stroke="{DynamicResource LogoAccentBrush}" StrokeThickness="7"/>
+                    <Ellipse Canvas.Left="149" Canvas.Top="69" Width="62" Height="62" Stroke="{DynamicResource LogoAccentBrush}" StrokeThickness="2" Opacity="0.55"/>
+                    <Path Fill="{DynamicResource LogoAccentBrush}" Data="M180,72 L187,93 L208,100 L187,107 L180,128 L173,107 L152,100 L173,93 Z"/>
+                    <Path Fill="{DynamicResource LogoAccentBrush}" Data="M180,28 L187,56 L173,56 Z"/>
+                    <Path Fill="{DynamicResource LogoAccentBrush}" Data="M180,172 L187,144 L173,144 Z"/>
+                    <Path Fill="{DynamicResource LogoAccentBrush}" Data="M106,100 L130,93 L130,107 Z"/>
+                    <Path Fill="{DynamicResource LogoAccentBrush}" Data="M254,100 L230,93 L230,107 Z"/>
+
+                    <!-- 底部弧线 -->
+                    <Path Data="M148,160 C158,174 202,174 212,160" Stroke="{DynamicResource LogoAccentBrush}" StrokeThickness="2.5" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Opacity="0.7"/>
+                </Canvas>
+            </Viewbox>
+
+            <TextBlock Text="元素之诗工具箱" FontSize="28" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" HorizontalAlignment="Center" Margin="0,18,0,0"/>
+            <TextBlock Text="CALAMITY Tools" FontSize="14" FontWeight="SemiBold" Foreground="{DynamicResource LogoAccentBrush}" HorizontalAlignment="Center" Margin="0,8,0,0"/>
 
             <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
                 <Border Style="{StaticResource ChipStyle}" Padding="12,5">
@@ -59,12 +74,10 @@
                         <TextBlock Text="更新日志" Margin="8,0,0,0"/>
                     </StackPanel>
                 </Button>
-                <Border Style="{StaticResource ChipStyle}" Padding="12,7" Margin="12,0,0,0" VerticalAlignment="Center">
-                    <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="作者" FontSize="12" Foreground="{DynamicResource TextSecondaryBrush}" VerticalAlignment="Center"/>
-                        <TextBlock x:Name="AuthorText" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}" Margin="6,0,0,0" VerticalAlignment="Center"/>
-                    </StackPanel>
-                </Border>
+                <TextBlock Margin="14,0,0,0" VerticalAlignment="Center" FontSize="13">
+                    <Run Text="by " Foreground="{DynamicResource TextSecondaryBrush}"/>
+                    <Run Text="路小雨" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}"/>
+                </TextBlock>
             </StackPanel>
 
             <TextBlock x:Name="AiStatementText" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" HorizontalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" MaxWidth="680" Margin="0,14,0,0"/>

@@ -28,4 +28,5 @@
     <SolidColorBrush x:Key="DirectionPressedBrush" Color="#D7EAFB"/>
     <SolidColorBrush x:Key="LogRecruitBrush" Color="#7A5AB5"/>
     <SolidColorBrush x:Key="LogSystemBrush" Color="#00889A"/>
+    <SolidColorBrush x:Key="LogoAccentBrush" Color="#0E9BB0"/>
 </ResourceDictionary>
