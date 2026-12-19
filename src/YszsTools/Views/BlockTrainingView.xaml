@@ -5,9 +5,26 @@
         <Style x:Key="StopButtonStyle" TargetType="Button" BasedOn="{StaticResource SecondaryButtonStyle}">
             <Setter Property="Foreground" Value="{DynamicResource DangerBrush}"/>
         </Style>
+
+        <Style x:Key="ResizeThumbStyle" TargetType="Thumb">
+            <Setter Property="Cursor" Value="SizeNWSE"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Thumb">
+                        <Border Background="Transparent">
+                            <Path Data="M 15,5 L 5,15 M 15,10 L 10,15" Stroke="#F2FFFFFF" StrokeThickness="1.6" StrokeStartLineCap="Round" StrokeEndLineCap="Round" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,4,4">
+                                <Path.Effect>
+                                    <DropShadowEffect BlurRadius="3" ShadowDepth="1" Direction="315" Color="#000000" Opacity="0.85"/>
+                                </Path.Effect>
+                            </Path>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
     </UserControl.Resources>
 
-    <Grid Margin="28,24,28,24">
+    <Grid x:Name="RootGrid" Margin="28,24,28,24" SizeChanged="RootGrid_SizeChanged">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
@@ -46,20 +63,36 @@
                 </StackPanel>
             </Border>
 
-            <Border Grid.Column="1" Style="{StaticResource CardBorderStyle}" Width="360" Margin="16,0,0,0" Padding="12">
-                <StackPanel>
-                    <Grid>
+            <Border x:Name="VideoCard" Grid.Column="1" Style="{StaticResource CardBorderStyle}" Width="360" Margin="16,0,0,0" Padding="12">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0">
                         <TextBlock Text="视频预览" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}"/>
                         <TextBlock Text="demo.mp4" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" HorizontalAlignment="Right" VerticalAlignment="Center"/>
                     </Grid>
-                    <Border Margin="0,10,0,0" Height="190" Background="#000000" CornerRadius="6" ClipToBounds="True">
+
+                    <Border x:Name="VideoArea" Grid.Row="1" Margin="0,10,0,0" Height="190" Background="#000000" CornerRadius="6" ClipToBounds="True">
                         <Grid>
                             <MediaElement x:Name="TrainVideo" LoadedBehavior="Manual" UnloadedBehavior="Manual" IsMuted="True" Stretch="Uniform"
                                           MediaOpened="TrainVideo_MediaOpened" MediaFailed="TrainVideo_MediaFailed"/>
                             <TextBlock x:Name="VideoTip" Text="视频未加载" FontSize="12" Foreground="#A0A0A0" HorizontalAlignment="Center" VerticalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" Padding="12"/>
+                            <Thumb x:Name="VideoResizeThumb" Width="24" Height="24" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,2,2" Style="{StaticResource ResizeThumbStyle}" DragDelta="VideoResizeThumb_DragDelta" ToolTip="拖动调整视频大小"/>
                         </Grid>
                     </Border>
-                </StackPanel>
+
+                    <TextBlock Grid.Row="2" Margin="0,8,0,0" FontSize="10.5" Foreground="{DynamicResource TextTertiaryBrush}" TextWrapping="Wrap" LineHeight="15">
+                        <Run Text="素材来自视频【元素之诗-时之遗迹-古代科技回廊 宝藏格挡！】"/>
+                        <Hyperlink NavigateUri="https://www.bilibili.com/video/BV1Nxa269EsN/?share_source=copy_web&amp;vd_source=98ea00aa518b2ce56f5444cec0a494ab" RequestNavigate="Attribution_RequestNavigate" Foreground="{DynamicResource AccentBrush}">
+                            <Run Text="https://www.bilibili.com/video/BV1Nxa269EsN/"/>
+                        </Hyperlink>
+                        <Run Text="。若有侵权，立即删除。"/>
+                    </TextBlock>
+                </Grid>
             </Border>
         </Grid>
 

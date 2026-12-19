@@ -25,7 +25,7 @@
 - **格挡训练**
   - 完美格挡时序训练（贝库诺德 6 连击）：2s / 0.5s / 0.7s / 0.5s / 0.7s / 1.3s 攻击间隔
   - 可配置格挡容错窗口 `HOLD_MS`（默认 75ms），支持自定义格挡按键
-  - 视频演示同步播放、金色开场标题动画、时间轴印记、逐击误差与训练总结
+  - 视频演示同步播放（右下角可拖动调整大小）、金色开场标题动画、时间轴印记、逐击误差与训练总结
 - **其他**
   - 顶部悬浮计算器（Topmost，可拖动）
   - 主题偏好与金币数据自动保存
@@ -65,6 +65,14 @@ src/YszsTools/bin/Debug/net10.0-windows/YszsTools.exe
 ## GitHub
 
 <https://github.com/ZevRain/yszs-tools>
+
+## 素材声明
+
+格挡训练演示视频素材来自视频【元素之诗-时之遗迹-古代科技回廊 宝藏格挡！】：
+
+<https://www.bilibili.com/video/BV1Nxa269EsN/?share_source=copy_web&vd_source=98ea00aa518b2ce56f5444cec0a494ab>
+
+若有侵权，立即删除。
 
 ## AI 制作声明
 

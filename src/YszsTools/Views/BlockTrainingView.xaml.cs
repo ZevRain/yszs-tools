@@ -5,9 +5,11 @@ using System.Runtime.InteropServices;
 using System.Text;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Controls.Primitives;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Animation;
+using System.Windows.Navigation;
 using System.Windows.Threading;
 using YszsTools.Models;
 
@@ -132,6 +134,45 @@ public partial class BlockTrainingView : UserControl
     {
         _waitingKey = true;
         StatusText.Text = "请按下你想要设置的格挡按键";
+    }
+
+    private void VideoResizeThumb_DragDelta(object sender, DragDeltaEventArgs e)
+    {
+        var maxWidth = Math.Max(260, RootGrid.ActualWidth - 16 - 360);
+        var maxHeight = Math.Max(150, RootGrid.ActualHeight - 430);
+
+        VideoCard.Width = Math.Clamp(VideoCard.Width + e.HorizontalChange, 260, maxWidth);
+        VideoArea.Height = Math.Clamp(VideoArea.Height + e.VerticalChange, 150, maxHeight);
+    }
+
+    private void RootGrid_SizeChanged(object sender, SizeChangedEventArgs e)
+    {
+        if (!IsLoaded || VideoCard is null || VideoArea is null)
+            return;
+
+        var maxWidth = Math.Max(260, RootGrid.ActualWidth - 16 - 360);
+        var maxHeight = Math.Max(150, RootGrid.ActualHeight - 430);
+
+        if (VideoCard.Width > maxWidth)
+            VideoCard.Width = maxWidth;
+        if (VideoArea.Height > maxHeight)
+            VideoArea.Height = maxHeight;
+    }
+
+    private void Attribution_RequestNavigate(object sender, RequestNavigateEventArgs e)
+    {
+        try
+        {
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = e.Uri.AbsoluteUri,
+                UseShellExecute = true,
+            });
+            e.Handled = true;
+        }
+        catch
+        {
+        }
     }
 
     private void Start_Click(object sender, RoutedEventArgs e)
