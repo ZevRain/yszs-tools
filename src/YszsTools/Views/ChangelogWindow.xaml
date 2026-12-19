@@ -34,9 +34,26 @@
                         <StackPanel>
                             <StackPanel Orientation="Horizontal">
                                 <Border Style="{StaticResource AccentChipStyle}">
-                                    <TextBlock Text="v0.2.0" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}"/>
+                                    <TextBlock Text="v0.3.0" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}"/>
                                 </Border>
-                                <TextBlock Text="当前版本" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
+                                <TextBlock Text="当前版本 · 格挡训练" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
+                            </StackPanel>
+                            <TextBlock FontSize="13" Foreground="{DynamicResource TextPrimaryBrush}" TextWrapping="Wrap" LineHeight="22" Margin="0,10,0,0">
+                                • 将「副本机制」升级为「格挡训练」，作为独立版本发布<LineBreak/>
+                                • 复现完美格挡时序训练：贝库诺德 6 连击，支持 HOLD_MS 容错窗口与自定义格挡按键<LineBreak/>
+                                • 内置演示视频，右下角可拖动调整视频大小<LineBreak/>
+                                • 金色开场标题动画、时间轴判定印记、逐击误差条与训练总结<LineBreak/>
+                                • 新增视频素材来源与侵权删除声明
+                            </TextBlock>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource CardBorderStyle}" Padding="16" Margin="0,0,0,12">
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <Border Style="{StaticResource ChipStyle}" Padding="10,3">
+                                    <TextBlock Text="v0.2.0" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                                </Border>
                             </StackPanel>
                             <TextBlock FontSize="13" Foreground="{DynamicResource TextPrimaryBrush}" TextWrapping="Wrap" LineHeight="22" Margin="0,10,0,0">
                                 • 新增主页面：Logo、GitHub 仓库、作者、更新日志与 AI 制作声明<LineBreak/>
@@ -44,7 +61,6 @@
                                 • 完善日志分析：导入日志到 logs 文件夹，自动识别 GBK / UTF-8 / UTF-16，支持 .log.gz<LineBreak/>
                                 • 日志分类筛选：死亡、进退游戏、聊天、系统、招募、其他，支持多选同时显示<LineBreak/>
                                 • 完善炼药模块：自定义配方与图片，内置 Wiki 药水与食物配方，炼制时间轴<LineBreak/>
-                                • 副本机制升级为格挡训练：贝库诺德 6 连击时序、视频演示、按键绑定与成绩总结<LineBreak/>
                                 • 支持白天 / 黑夜主题切换、圆角窗口与过渡动画
                             </TextBlock>
                         </StackPanel>

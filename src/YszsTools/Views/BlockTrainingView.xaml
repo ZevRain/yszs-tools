@@ -31,10 +31,25 @@
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
-        <StackPanel Grid.Row="0">
-            <TextBlock Text="格挡训练" Style="{StaticResource PageTitleStyle}"/>
-            <TextBlock Text="完美格挡时序训练 · 贝库诺德 6 连击" Style="{StaticResource PageSubtitleStyle}" Margin="0,5,0,0"/>
-        </StackPanel>
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0">
+                <TextBlock Text="格挡训练" Style="{StaticResource PageTitleStyle}"/>
+                <TextBlock Text="完美格挡时序训练 · 贝库诺德 6 连击" Style="{StaticResource PageSubtitleStyle}" Margin="0,5,0,0"/>
+            </StackPanel>
+
+            <TextBlock Grid.Column="1" Margin="24,0,0,0" HorizontalAlignment="Right" VerticalAlignment="Center" MaxWidth="560" FontSize="10.5" Foreground="{DynamicResource TextTertiaryBrush}" TextWrapping="Wrap" TextAlignment="Right" LineHeight="15">
+                <Run Text="素材来自视频【元素之诗-时之遗迹-古代科技回廊 宝藏格挡！】"/>
+                <Hyperlink NavigateUri="https://www.bilibili.com/video/BV1Nxa269EsN/?share_source=copy_web&amp;vd_source=98ea00aa518b2ce56f5444cec0a494ab" RequestNavigate="Attribution_RequestNavigate" Foreground="{DynamicResource AccentBrush}">
+                    <Run Text="https://www.bilibili.com/video/BV1Nxa269EsN/"/>
+                </Hyperlink>
+                <Run Text="。若有侵权，立即删除。"/>
+            </TextBlock>
+        </Grid>
 
         <Grid Grid.Row="1" Margin="0,16,0,0">
             <Grid.ColumnDefinitions>
@@ -68,7 +83,6 @@
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto"/>
                         <RowDefinition Height="Auto"/>
-                        <RowDefinition Height="Auto"/>
                     </Grid.RowDefinitions>
 
                     <Grid Grid.Row="0">
@@ -84,14 +98,6 @@
                             <Thumb x:Name="VideoResizeThumb" Width="24" Height="24" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,2,2" Style="{StaticResource ResizeThumbStyle}" DragDelta="VideoResizeThumb_DragDelta" ToolTip="拖动调整视频大小"/>
                         </Grid>
                     </Border>
-
-                    <TextBlock Grid.Row="2" Margin="0,8,0,0" FontSize="10.5" Foreground="{DynamicResource TextTertiaryBrush}" TextWrapping="Wrap" LineHeight="15">
-                        <Run Text="素材来自视频【元素之诗-时之遗迹-古代科技回廊 宝藏格挡！】"/>
-                        <Hyperlink NavigateUri="https://www.bilibili.com/video/BV1Nxa269EsN/?share_source=copy_web&amp;vd_source=98ea00aa518b2ce56f5444cec0a494ab" RequestNavigate="Attribution_RequestNavigate" Foreground="{DynamicResource AccentBrush}">
-                            <Run Text="https://www.bilibili.com/video/BV1Nxa269EsN/"/>
-                        </Hyperlink>
-                        <Run Text="。若有侵权，立即删除。"/>
-                    </TextBlock>
                 </Grid>
             </Border>
         </Grid>

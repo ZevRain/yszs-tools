@@ -108,7 +108,7 @@
                         </RadioButton>
                     </StackPanel>
 
-                    <TextBlock x:Name="VersionText" Grid.Row="2" Text="v0.2.0" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" Margin="18,0,18,16"/>
+                    <TextBlock x:Name="VersionText" Grid.Row="2" Text="v0.3.0" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" Margin="18,0,18,16"/>
                 </Grid>
             </Border>
 
