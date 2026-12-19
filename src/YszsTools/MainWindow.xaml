@@ -88,6 +88,12 @@
                                 <TextBlock Text="金币计算" Margin="12,0,0,0" FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                         </RadioButton>
+                        <RadioButton x:Name="ExpectationNav" Style="{StaticResource NavRadioStyle}" Tag="Expectation" Checked="Nav_Checked">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="&#xE8EF;" FontFamily="Segoe MDL2 Assets" FontSize="15" VerticalAlignment="Center"/>
+                                <TextBlock Text="期望计算" Margin="12,0,0,0" FontSize="13" VerticalAlignment="Center"/>
+                            </StackPanel>
+                        </RadioButton>
                         <RadioButton x:Name="LogNav" Style="{StaticResource NavRadioStyle}" Tag="Log" Checked="Nav_Checked">
                             <StackPanel Orientation="Horizontal">
                                 <TextBlock Text="&#xE8A5;" FontFamily="Segoe MDL2 Assets" FontSize="15" VerticalAlignment="Center"/>
@@ -108,7 +114,7 @@
                         </RadioButton>
                     </StackPanel>
 
-                    <TextBlock x:Name="VersionText" Grid.Row="2" Text="v0.3.0" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" Margin="18,0,18,16"/>
+                    <TextBlock x:Name="VersionText" Grid.Row="2" Text="v0.4.0" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" Margin="18,0,18,16"/>
                 </Grid>
             </Border>
 

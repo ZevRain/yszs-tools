@@ -50,6 +50,7 @@ public partial class MainWindow : Window
         {
             "Home" => new HomeView(),
             "Gold" => new GoldView(),
+            "Expectation" => new ExpectationView(),
             "Recipe" => new RecipeView(),
             "Block" => new BlockTrainingView(),
             _ => new LogView(),
