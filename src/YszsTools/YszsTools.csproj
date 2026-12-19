@@ -16,6 +16,7 @@
     <Content Include="Assets\RecipeIcons\**\*.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Resource Include="Assets\logo.jpg" />
   </ItemGroup>
 
 </Project>
