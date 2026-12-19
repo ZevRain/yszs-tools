@@ -100,10 +100,10 @@
                                 <TextBlock Text="炼药配方" Margin="12,0,0,0" FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                         </RadioButton>
-                        <RadioButton x:Name="DungeonNav" Style="{StaticResource NavRadioStyle}" Tag="Dungeon" Checked="Nav_Checked">
+                        <RadioButton x:Name="DungeonNav" Style="{StaticResource NavRadioStyle}" Tag="Block" Checked="Nav_Checked">
                             <StackPanel Orientation="Horizontal">
                                 <TextBlock Text="&#xE7FC;" FontFamily="Segoe MDL2 Assets" FontSize="15" VerticalAlignment="Center"/>
-                                <TextBlock Text="副本机制" Margin="12,0,0,0" FontSize="13" VerticalAlignment="Center"/>
+                                <TextBlock Text="格挡训练" Margin="12,0,0,0" FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                         </RadioButton>
                     </StackPanel>

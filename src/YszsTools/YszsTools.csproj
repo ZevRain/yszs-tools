@@ -16,6 +16,9 @@
     <Content Include="Assets\RecipeIcons\**\*.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Assets\Video\demo.mp4">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Resource Include="Assets\logo.jpg" />
   </ItemGroup>
 

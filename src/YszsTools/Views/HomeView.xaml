@@ -32,7 +32,7 @@
                     <TextBlock Text="炼药配方" FontSize="12" Foreground="{DynamicResource TextSecondaryBrush}"/>
                 </Border>
                 <Border Style="{StaticResource ChipStyle}" Padding="12,5" Margin="8,0,0,0">
-                    <TextBlock Text="副本机制" FontSize="12" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                    <TextBlock Text="格挡训练" FontSize="12" Foreground="{DynamicResource TextSecondaryBrush}"/>
                 </Border>
             </StackPanel>
         </StackPanel>

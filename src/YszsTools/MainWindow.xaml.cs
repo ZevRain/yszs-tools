@@ -51,7 +51,7 @@ public partial class MainWindow : Window
             "Home" => new HomeView(),
             "Gold" => new GoldView(),
             "Recipe" => new RecipeView(),
-            "Dungeon" => new DungeonView(),
+            "Block" => new BlockTrainingView(),
             _ => new LogView(),
         };
 
