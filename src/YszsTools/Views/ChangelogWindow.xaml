@@ -34,9 +34,26 @@
                         <StackPanel>
                             <StackPanel Orientation="Horizontal">
                                 <Border Style="{StaticResource AccentChipStyle}">
-                                    <TextBlock Text="v0.4.0" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}"/>
+                                    <TextBlock Text="v0.5.0" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}"/>
                                 </Border>
-                                <TextBlock Text="当前版本 · 期望计算" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
+                                <TextBlock Text="当前版本 · 扩展包" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
+                            </StackPanel>
+                            <TextBlock FontSize="13" Foreground="{DynamicResource TextPrimaryBrush}" TextWrapping="Wrap" LineHeight="22" Margin="0,10,0,0">
+                                • 新增声明式扩展包机制：把 .yszext 或 .json 文件放入 extensions 目录即可新增栏目<LineBreak/>
+                                • 程序运行期间自动监测目录，放入、修改或删除扩展文件后侧边栏自动刷新<LineBreak/>
+                                • 扩展页面支持标题、图标、说明段落、要点列表与外部链接按钮<LineBreak/>
+                                • 主页新增「扩展目录」入口，扩展格式错误时在侧边栏给出提示
+                            </TextBlock>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource CardBorderStyle}" Padding="16" Margin="0,0,0,12">
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <Border Style="{StaticResource ChipStyle}" Padding="10,3">
+                                    <TextBlock Text="v0.4.0" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                                </Border>
+                                <TextBlock Text="期望计算" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
                             </StackPanel>
                             <TextBlock FontSize="13" Foreground="{DynamicResource TextPrimaryBrush}" TextWrapping="Wrap" LineHeight="22" Margin="0,10,0,0">
                                 • 新增「期望计算」模块：物理面板、暴击率、爆伤、PVE 增伤与副本伤害实时估算<LineBreak/>

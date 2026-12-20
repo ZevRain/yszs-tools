@@ -4,7 +4,7 @@ public static class AppInfo
 {
     public const string AppName = "元素之诗工具箱";
 
-    public const string Version = "v0.4.0";
+    public const string Version = "v0.5.0";
 
     public const string Author = "路小雨";
 

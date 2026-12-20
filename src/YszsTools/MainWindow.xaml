@@ -74,47 +74,70 @@
                         <TextBlock Text="服务器辅助工具" FontSize="11" Foreground="{DynamicResource TextSecondaryBrush}" Margin="0,3,0,0"/>
                     </StackPanel>
 
-                    <StackPanel Grid.Row="1">
+                    <ScrollViewer Grid.Row="1"
+                                  VerticalScrollBarVisibility="Auto"
+                                  HorizontalScrollBarVisibility="Disabled">
+                        <StackPanel x:Name="NavStack">
                         <TextBlock Text="功能" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" Margin="18,0,0,8"/>
-                        <RadioButton x:Name="HomeNav" Style="{StaticResource NavRadioStyle}" Tag="Home" Checked="Nav_Checked">
+                        <RadioButton x:Name="HomeNav" Style="{StaticResource NavRadioStyle}" GroupName="MainNav" Tag="Home" Checked="Nav_Checked">
                             <StackPanel Orientation="Horizontal">
                                 <TextBlock Text="&#xE80F;" FontFamily="Segoe MDL2 Assets" FontSize="15" VerticalAlignment="Center"/>
                                 <TextBlock Text="主页" Margin="12,0,0,0" FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                         </RadioButton>
-                        <RadioButton x:Name="GoldNav" Style="{StaticResource NavRadioStyle}" Tag="Gold" Checked="Nav_Checked">
+                        <RadioButton x:Name="GoldNav" Style="{StaticResource NavRadioStyle}" GroupName="MainNav" Tag="Gold" Checked="Nav_Checked">
                             <StackPanel Orientation="Horizontal">
                                 <TextBlock Text="&#xE825;" FontFamily="Segoe MDL2 Assets" FontSize="15" VerticalAlignment="Center"/>
                                 <TextBlock Text="金币计算" Margin="12,0,0,0" FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                         </RadioButton>
-                        <RadioButton x:Name="ExpectationNav" Style="{StaticResource NavRadioStyle}" Tag="Expectation" Checked="Nav_Checked">
+                        <RadioButton x:Name="ExpectationNav" Style="{StaticResource NavRadioStyle}" GroupName="MainNav" Tag="Expectation" Checked="Nav_Checked">
                             <StackPanel Orientation="Horizontal">
                                 <TextBlock Text="&#xE8EF;" FontFamily="Segoe MDL2 Assets" FontSize="15" VerticalAlignment="Center"/>
                                 <TextBlock Text="期望计算" Margin="12,0,0,0" FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                         </RadioButton>
-                        <RadioButton x:Name="LogNav" Style="{StaticResource NavRadioStyle}" Tag="Log" Checked="Nav_Checked">
+                        <RadioButton x:Name="LogNav" Style="{StaticResource NavRadioStyle}" GroupName="MainNav" Tag="Log" Checked="Nav_Checked">
                             <StackPanel Orientation="Horizontal">
                                 <TextBlock Text="&#xE8A5;" FontFamily="Segoe MDL2 Assets" FontSize="15" VerticalAlignment="Center"/>
                                 <TextBlock Text="日志分析" Margin="12,0,0,0" FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                         </RadioButton>
-                        <RadioButton x:Name="RecipeNav" Style="{StaticResource NavRadioStyle}" Tag="Recipe" Checked="Nav_Checked">
+                        <RadioButton x:Name="RecipeNav" Style="{StaticResource NavRadioStyle}" GroupName="MainNav" Tag="Recipe" Checked="Nav_Checked">
                             <StackPanel Orientation="Horizontal">
                                 <TextBlock Text="&#xE7C3;" FontFamily="Segoe MDL2 Assets" FontSize="15" VerticalAlignment="Center"/>
                                 <TextBlock Text="炼药配方" Margin="12,0,0,0" FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                         </RadioButton>
-                        <RadioButton x:Name="DungeonNav" Style="{StaticResource NavRadioStyle}" Tag="Block" Checked="Nav_Checked">
+                        <RadioButton x:Name="DungeonNav" Style="{StaticResource NavRadioStyle}" GroupName="MainNav" Tag="Block" Checked="Nav_Checked">
                             <StackPanel Orientation="Horizontal">
                                 <TextBlock Text="&#xE7FC;" FontFamily="Segoe MDL2 Assets" FontSize="15" VerticalAlignment="Center"/>
                                 <TextBlock Text="格挡训练" Margin="12,0,0,0" FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                         </RadioButton>
-                    </StackPanel>
 
-                    <TextBlock x:Name="VersionText" Grid.Row="2" Text="v0.4.0" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" Margin="18,0,18,16"/>
+                        <StackPanel x:Name="ExtensionNavSection"
+                                    Margin="0,8,0,0"
+                                    Visibility="Collapsed">
+                            <Border Height="1"
+                                    Background="{DynamicResource SubtleLineBrush}"
+                                    Margin="18,0,18,10"/>
+                            <TextBlock Text="扩展"
+                                       FontSize="11"
+                                       Foreground="{DynamicResource TextTertiaryBrush}"
+                                       Margin="18,0,0,8"/>
+                            <StackPanel x:Name="ExtensionNavItems"/>
+                            <TextBlock x:Name="ExtensionIssueText"
+                                       FontSize="10"
+                                       Foreground="{DynamicResource WarnBrush}"
+                                       TextWrapping="Wrap"
+                                       Margin="18,6,14,0"
+                                       Visibility="Collapsed"/>
+                        </StackPanel>
+                        </StackPanel>
+                    </ScrollViewer>
+
+                    <TextBlock x:Name="VersionText" Grid.Row="2" Text="v0.5.0" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" Margin="18,0,18,16"/>
                 </Grid>
             </Border>
 

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "example-extension",
+  "title": "示例扩展",
+  "subtitle": "把文件后缀改为 .yszext 后即可加载",
+  "icon": "★",
+  "enabled": true,
+  "sections": [
+    {
+      "title": "欢迎使用扩展包",
+      "content": "这是由扩展文件自动生成的栏目页面。你可以使用说明段落、要点和链接按钮来组织内容。",
+      "bullets": [
+        "放入 extensions 目录后，侧边栏会自动出现新栏目",
+        "修改文件内容会自动刷新页面和栏目标题",
+        "删除文件后对应栏目会自动移除"
+      ],
+      "links": [
+        {
+          "title": "元素之诗工具箱 GitHub",
+          "url": "https://github.com/ZevRain/yszs-tools"
+        }
+      ]
+    }
+  ]
+}

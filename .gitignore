@@ -4,3 +4,7 @@ obj/
 .vs/
 logs/*
 !logs/.gitkeep
+extensions/*
+!extensions/.gitkeep
+!extensions/README.md
+!extensions/example.yszext.example

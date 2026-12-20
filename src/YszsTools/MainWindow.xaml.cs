@@ -1,10 +1,13 @@
+using System.IO;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Interop;
 using System.Windows.Media;
 using System.Windows.Media.Animation;
+using System.Windows.Threading;
 using System.Runtime.InteropServices;
+using YszsTools.Models;
 using YszsTools.Services;
 using YszsTools.Views;
 
@@ -16,6 +19,13 @@ public partial class MainWindow : Window
     private const int DwmcpRound = 2;
 
     private CalculatorWindow? _calculator;
+    private readonly DispatcherTimer _extensionTimer = new()
+    {
+        Interval = TimeSpan.FromMilliseconds(1200),
+    };
+    private readonly Dictionary<string, LoadedExtension> _extensions = new(StringComparer.OrdinalIgnoreCase);
+    private string _extensionSignature = "\0";
+    private string? _selectedExtensionKey;
 
     [DllImport("dwmapi.dll")]
     private static extern int DwmSetWindowAttribute(IntPtr hwnd, int attribute, ref int value, int valueSize);
@@ -26,6 +36,10 @@ public partial class MainWindow : Window
         VersionText.Text = AppInfo.Version;
         HomeNav.IsChecked = true;
         RefreshThemeGlyph();
+        RefreshExtensions();
+        _extensionTimer.Tick += ExtensionTimer_Tick;
+        _extensionTimer.Start();
+        Closed += (_, _) => _extensionTimer.Stop();
     }
 
     protected override void OnSourceInitialized(EventArgs e)
@@ -40,8 +54,21 @@ public partial class MainWindow : Window
 
     private void Nav_Checked(object sender, RoutedEventArgs e)
     {
-        if (sender is FrameworkElement { Tag: string key })
-            Navigate(key);
+        if (sender is not FrameworkElement { Tag: string key })
+            return;
+
+        if (key.StartsWith("ext:", StringComparison.OrdinalIgnoreCase))
+        {
+            if (!_extensions.TryGetValue(key, out var extension))
+                return;
+
+            _selectedExtensionKey = key;
+            ShowView(new ExtensionView(extension));
+            return;
+        }
+
+        _selectedExtensionKey = null;
+        Navigate(key);
     }
 
     private void Navigate(string key)
@@ -56,6 +83,11 @@ public partial class MainWindow : Window
             _ => new LogView(),
         };
 
+        ShowView(view);
+    }
+
+    private void ShowView(UserControl view)
+    {
         var translate = new TranslateTransform(0, 10);
         view.RenderTransform = translate;
         view.Opacity = 0;
@@ -72,6 +104,108 @@ public partial class MainWindow : Window
 
         view.BeginAnimation(OpacityProperty, fade);
         translate.BeginAnimation(TranslateTransform.YProperty, slide);
+    }
+
+    private void ExtensionTimer_Tick(object? sender, EventArgs e)
+    {
+        RefreshExtensions();
+    }
+
+    private void RefreshExtensions()
+    {
+        var signature = ExtensionStorage.GetSignature();
+        if (signature == _extensionSignature)
+            return;
+
+        var scan = ExtensionStorage.Scan();
+        if (scan.Signature == _extensionSignature)
+            return;
+
+        _extensionSignature = scan.Signature;
+        var selectedKey = _selectedExtensionKey;
+
+        _extensions.Clear();
+        ExtensionNavItems.Children.Clear();
+
+        foreach (var extension in scan.Extensions)
+        {
+            _extensions[extension.Key] = extension;
+            var radio = CreateExtensionNavRadio(extension);
+            radio.Checked += Nav_Checked;
+            ExtensionNavItems.Children.Add(radio);
+        }
+
+        ExtensionNavSection.Visibility = scan.Extensions.Count > 0 || scan.Issues.Count > 0
+            ? Visibility.Visible
+            : Visibility.Collapsed;
+
+        if (scan.Issues.Count > 0)
+        {
+            ExtensionIssueText.Text = $"{scan.Issues.Count} 个扩展未加载";
+            ExtensionIssueText.ToolTip = string.Join(
+                "\n\n",
+                scan.Issues.Select(issue => $"{Path.GetFileName(issue.FilePath)}：{issue.Message}"));
+            ExtensionIssueText.Visibility = Visibility.Visible;
+        }
+        else
+        {
+            ExtensionIssueText.Text = string.Empty;
+            ExtensionIssueText.ToolTip = null;
+            ExtensionIssueText.Visibility = Visibility.Collapsed;
+        }
+
+        if (selectedKey is null)
+            return;
+
+        var selectedRadio = ExtensionNavItems.Children
+            .OfType<RadioButton>()
+            .FirstOrDefault(radio => string.Equals(radio.Tag as string, selectedKey, StringComparison.OrdinalIgnoreCase));
+
+        if (selectedRadio is not null)
+            selectedRadio.IsChecked = true;
+        else
+            HomeNav.IsChecked = true;
+    }
+
+    private RadioButton CreateExtensionNavRadio(LoadedExtension extension)
+    {
+        var manifest = extension.Manifest;
+        var icon = ExtensionIcon.Resolve(manifest.Icon);
+
+        var content = new StackPanel
+        {
+            Orientation = Orientation.Horizontal,
+        };
+        content.Children.Add(new TextBlock
+        {
+            Text = icon.Glyph,
+            FontFamily = icon.FontFamily,
+            FontSize = 15,
+            VerticalAlignment = VerticalAlignment.Center,
+        });
+        content.Children.Add(new TextBlock
+        {
+            Text = manifest.Title,
+            Margin = new Thickness(12, 0, 0, 0),
+            FontSize = 13,
+            MaxWidth = 130,
+            TextTrimming = TextTrimming.CharacterEllipsis,
+            VerticalAlignment = VerticalAlignment.Center,
+        });
+
+        var radio = new RadioButton
+        {
+            Style = (Style)FindResource("NavRadioStyle"),
+            GroupName = "MainNav",
+            Tag = extension.Key,
+            Content = content,
+        };
+
+        radio.ToolTip = string.IsNullOrWhiteSpace(manifest.Subtitle)
+            ? manifest.Title
+            : $"{manifest.Title}\n{manifest.Subtitle}";
+
+        return radio;
     }
 
     private void ThemeToggle_Click(object sender, RoutedEventArgs e)

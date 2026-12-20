@@ -25,6 +25,28 @@ public partial class HomeView : UserControl
         window.ShowDialog();
     }
 
+    private void Extensions_Click(object sender, RoutedEventArgs e)
+    {
+        try
+        {
+            System.IO.Directory.CreateDirectory(ExtensionStorage.ExtensionsDirectory);
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = ExtensionStorage.ExtensionsDirectory,
+                UseShellExecute = true,
+            });
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(
+                Window.GetWindow(this),
+                $"无法打开扩展目录：{ex.Message}",
+                "打开失败",
+                MessageBoxButton.OK,
+                MessageBoxImage.Warning);
+        }
+    }
+
     private static void OpenUrl(string url)
     {
         try

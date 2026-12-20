@@ -56,6 +56,12 @@
                         <TextBlock Text="更新日志" Margin="8,0,0,0"/>
                     </StackPanel>
                 </Button>
+                <Button Style="{StaticResource SecondaryButtonStyle}" Margin="10,0,0,0" Click="Extensions_Click" AutomationProperties.Name="扩展目录">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="&#xE838;" FontFamily="Segoe MDL2 Assets" FontSize="13"/>
+                        <TextBlock Text="扩展目录" Margin="8,0,0,0"/>
+                    </StackPanel>
+                </Button>
                 <TextBlock Margin="14,0,0,0" VerticalAlignment="Center" FontSize="13">
                     <Run Text="by " Foreground="{DynamicResource TextSecondaryBrush}"/>
                     <Run Text="路小雨" FontWeight="SemiBold" Foreground="{DynamicResource TextPrimaryBrush}"/>
