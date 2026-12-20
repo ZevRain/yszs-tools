@@ -7,7 +7,7 @@ namespace YszsTools.Services;
 
 public static class ForgeStore
 {
-    private const int CurrentSeedVersion = 1;
+    private const int CurrentSeedVersion = 2;
 
     private static readonly JsonSerializerOptions ReadOptions = new()
     {
@@ -41,8 +41,15 @@ public static class ForgeStore
             var seed = LoadSeed();
             foreach (var recipe in seed.Recipes)
             {
-                if (recipes.All(existing => existing.Id != recipe.Id))
+                var index = recipes.FindIndex(existing => existing.Id == recipe.Id);
+                if (index < 0)
+                {
                     recipes.Add(recipe);
+                }
+                else if (!recipes[index].IsCustom)
+                {
+                    recipes[index] = recipe;
+                }
             }
 
             SaveRecipes(recipes);
@@ -69,10 +76,17 @@ public static class ForgeStore
             var seed = LoadSeed();
             foreach (var material in seed.Materials)
             {
-                if (materials.All(existing =>
-                        !string.Equals(existing.Name, material.Name, StringComparison.OrdinalIgnoreCase)))
+                var existing = materials.FirstOrDefault(item =>
+                    string.Equals(item.Name, material.Name, StringComparison.OrdinalIgnoreCase));
+                if (existing is null)
                 {
                     materials.Add(material);
+                }
+                else if (!existing.IsCustom &&
+                         string.IsNullOrWhiteSpace(existing.ImageFile) &&
+                         !string.IsNullOrWhiteSpace(material.ImageFile))
+                {
+                    existing.ImageFile = material.ImageFile;
                 }
             }
 

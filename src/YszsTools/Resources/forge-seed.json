@@ -78,7 +78,7 @@
           "name": "灰铁",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "灰铁.png"
         }
       ],
       "isCustom": false,
@@ -118,13 +118,13 @@
           "name": "青蚀木",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "青蚀木.png"
         },
         {
           "name": "灰铁",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "灰铁.png"
         }
       ],
       "isCustom": false,
@@ -208,19 +208,19 @@
           "name": "精灵泉水",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "精灵泉水.png"
         },
         {
           "name": "陨钢",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "陨钢.png"
         },
         {
           "name": "梧桐木",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "梧桐木.png"
         }
       ],
       "isCustom": false,
@@ -242,7 +242,7 @@
           "name": "墨塔斯的金刚甲片",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "墨塔斯的金刚甲片.png"
         },
         {
           "name": "岩砂木",
@@ -276,7 +276,7 @@
           "name": "死灵魔法气息",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "死灵魔法气息.png"
         },
         {
           "name": "魔晶矿",
@@ -344,7 +344,7 @@
           "name": "罗刹之魄",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "罗刹之魄.png"
         },
         {
           "name": "岩耀黑木",
@@ -378,7 +378,7 @@
           "name": "完美人偶的关节",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "完美人偶的关节.png"
         },
         {
           "name": "岩曜黑木",
@@ -406,13 +406,13 @@
           "name": "玄木碎晶",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "玄木碎晶.png"
         },
         {
           "name": "树刚之金",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "树刚之金.png"
         }
       ],
       "isCustom": false,
@@ -474,13 +474,13 @@
           "name": "冰晶铁矿",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "冰晶铁矿.png"
         },
         {
           "name": "试炼铁矿",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "试炼铁矿.png"
         }
       ],
       "isCustom": false,
@@ -493,7 +493,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "碧蓝结晶.png",
       "containsMagicEssence": false,
       "magicEssenceTier": "",
       "magicEssenceQuantity": 0,
@@ -521,7 +521,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "雪怪的坚椎骨.png",
       "containsMagicEssence": false,
       "magicEssenceTier": "",
       "magicEssenceQuantity": 0,
@@ -543,7 +543,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "雪怪的厚毛皮.png",
       "containsMagicEssence": false,
       "magicEssenceTier": "",
       "magicEssenceQuantity": 0,
@@ -565,7 +565,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "岩脊兽的重霜壳.png",
       "containsMagicEssence": false,
       "magicEssenceTier": "",
       "magicEssenceQuantity": 0,
@@ -609,7 +609,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "黑角.png",
       "containsMagicEssence": false,
       "magicEssenceTier": "",
       "magicEssenceQuantity": 0,
@@ -631,7 +631,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "上等鞣制皮.png",
       "containsMagicEssence": true,
       "magicEssenceTier": "普通级",
       "magicEssenceQuantity": 1,
@@ -640,7 +640,7 @@
           "name": "米诺陶的皮",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "米诺陶的皮.png"
         }
       ],
       "isCustom": false,
@@ -653,7 +653,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "树魔之核.png",
       "containsMagicEssence": true,
       "magicEssenceTier": "普通级",
       "magicEssenceQuantity": 30,
@@ -687,7 +687,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "陨钢.png",
       "containsMagicEssence": false,
       "magicEssenceTier": "",
       "magicEssenceQuantity": 0,
@@ -696,19 +696,19 @@
           "name": "易燃树根",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "易燃树根.png"
         },
         {
           "name": "黄铁矿",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "黄铁矿.png"
         },
         {
           "name": "火焰粉尘",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "火焰粉尘.png"
         }
       ],
       "isCustom": false,
@@ -721,7 +721,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "梧桐木.png",
       "containsMagicEssence": false,
       "magicEssenceTier": "",
       "magicEssenceQuantity": 0,
@@ -730,13 +730,13 @@
           "name": "焦木",
           "quantity": "10",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "焦木.png"
         },
         {
           "name": "精灵泉水",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "精灵泉水.png"
         },
         {
           "name": "星火花蜜",
@@ -777,7 +777,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "精灵泉水.png",
       "containsMagicEssence": false,
       "magicEssenceTier": "",
       "magicEssenceQuantity": 0,
@@ -808,7 +808,7 @@
           "name": "毒之以太",
           "quantity": "10",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "毒之以太.png"
         },
         {
           "name": "富集聚合物",
@@ -854,7 +854,7 @@
           "name": "钛晶矿",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "钛晶矿.png"
         },
         {
           "name": "鬼影草",
@@ -866,7 +866,7 @@
           "name": "毒之以太",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "毒之以太.png"
         }
       ],
       "isCustom": false,
@@ -910,7 +910,7 @@
           "name": "汲水兽的厚质壳",
           "quantity": "12",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "汲水兽的厚质壳.png"
         }
       ],
       "isCustom": false,
@@ -923,7 +923,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "雷玉.png",
       "containsMagicEssence": true,
       "magicEssenceTier": "普通级",
       "magicEssenceQuantity": 30,
@@ -945,7 +945,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "海绵质水囊.png",
       "containsMagicEssence": true,
       "magicEssenceTier": "普通级",
       "magicEssenceQuantity": 30,
@@ -976,19 +976,19 @@
           "name": "流沙木",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "流沙木.png"
         },
         {
           "name": "岩铁矿",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩铁矿.png"
         },
         {
           "name": "不朽骨粉",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "不朽骨粉.png"
         }
       ],
       "isCustom": false,
@@ -1010,13 +1010,13 @@
           "name": "岩铁矿",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩铁矿.png"
         },
         {
           "name": "暗铁碎片",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "暗铁碎片.png"
         }
       ],
       "isCustom": false,
@@ -1038,7 +1038,7 @@
           "name": "岩铁矿",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩铁矿.png"
         },
         {
           "name": "诅咒能量",
@@ -1088,13 +1088,13 @@
           "name": "岩木",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩木.png"
         },
         {
           "name": "逸散的天灾气息",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "逸散的天灾气息.png"
         },
         {
           "name": "晶铁矿",
@@ -1163,7 +1163,7 @@
       "category": "进阶材料",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
-      "imageFile": "",
+      "imageFile": "树刚之金.png",
       "containsMagicEssence": false,
       "magicEssenceTier": "",
       "magicEssenceQuantity": 0,
@@ -1178,13 +1178,13 @@
           "name": "原初之金",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "原初之金.png"
         },
         {
           "name": "腐化魔法树根",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "腐化魔法树根.png"
         }
       ],
       "isCustom": false,
@@ -1228,7 +1228,7 @@
           "name": "上等鞣制皮",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "上等鞣制皮.png"
         },
         {
           "name": "史莱姆变色油墨",
@@ -1246,7 +1246,7 @@
           "name": "霜龙重尾",
           "quantity": "20",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "霜龙重尾.png"
         },
         {
           "name": "霜龙利爪",
@@ -1258,7 +1258,7 @@
           "name": "霜龙硬制皮",
           "quantity": "20",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "霜龙硬制皮.png"
         }
       ],
       "isCustom": false,
@@ -1280,7 +1280,7 @@
           "name": "钢爪兽的毛皮",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "钢爪兽的毛皮.png"
         },
         {
           "name": "史莱姆变色油墨",
@@ -1292,7 +1292,7 @@
           "name": "火龙之心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "火龙之心.png"
         }
       ],
       "isCustom": false,
@@ -1314,7 +1314,7 @@
           "name": "上等鞣制皮",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "上等鞣制皮.png"
         },
         {
           "name": "史莱姆变色油墨",
@@ -1326,13 +1326,13 @@
           "name": "贪欲恶魔之眼",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之眼.png"
         },
         {
           "name": "贪欲恶魔之爪",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之爪.png"
         }
       ],
       "isCustom": false,
@@ -1354,13 +1354,13 @@
           "name": "火结晶器官",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "火结晶器官.png"
         },
         {
           "name": "冰结晶器官",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "冰结晶器官.png"
         },
         {
           "name": "魔法溶熔浆",
@@ -1388,13 +1388,13 @@
           "name": "亡魂之骨",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之骨.png"
         },
         {
           "name": "亡魂之泪",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之泪.png"
         },
         {
           "name": "魔法溶熔浆",
@@ -1450,19 +1450,19 @@
           "name": "波德尔的甲壳",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "波德尔的甲壳.png"
         },
         {
           "name": "拉纳克的利爪",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "拉纳克的利爪.png"
         },
         {
           "name": "魔法树脂",
           "quantity": "10",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "魔法树脂.png"
         }
       ],
       "isCustom": false,
@@ -1490,7 +1490,7 @@
           "name": "魔法树脂",
           "quantity": "10",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "魔法树脂.png"
         }
       ],
       "isCustom": false,
@@ -1512,19 +1512,19 @@
           "name": "沉岩之鳞",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "沉岩之鳞.png"
         },
         {
           "name": "岩峰龙的壳",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩峰龙的壳.png"
         },
         {
           "name": "魔法树脂",
           "quantity": "10",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "魔法树脂.png"
         }
       ],
       "isCustom": false,
@@ -1558,7 +1558,7 @@
           "name": "魔法树脂",
           "quantity": "10",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "魔法树脂.png"
         },
         {
           "name": "魔法溶熔浆",
@@ -1644,7 +1644,7 @@
           "name": "野猪的锐牙",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "野猪的锐牙.png"
         },
         {
           "name": "白桦木",
@@ -1696,13 +1696,13 @@
           "name": "青蚀木",
           "quantity": "12",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "青蚀木.png"
         },
         {
           "name": "灰铁",
           "quantity": "12",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "灰铁.png"
         }
       ],
       "isCustom": false,
@@ -1736,13 +1736,13 @@
           "name": "雪怪的坚锥骨",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "雪怪的坚锥骨.png"
         },
         {
           "name": "岩脊兽的厚霜壳",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩脊兽的厚霜壳.png"
         },
         {
           "name": "寒烈精铁",
@@ -1754,13 +1754,13 @@
           "name": "青蚀木",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "青蚀木.png"
         },
         {
           "name": "灰铁",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "灰铁.png"
         }
       ],
       "isCustom": false,
@@ -1782,7 +1782,7 @@
           "name": "碧蓝结晶",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "碧蓝结晶.png"
         },
         {
           "name": "精纯灰铁",
@@ -1800,7 +1800,7 @@
           "name": "试炼铁矿",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "试炼铁矿.png"
         }
       ],
       "isCustom": false,
@@ -1822,19 +1822,19 @@
           "name": "温迪戈之角",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "温迪戈之角.png"
         },
         {
           "name": "毒噬龙的月牙骨",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "毒噬龙的月牙骨.png"
         },
         {
           "name": "污染之核",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "污染之核.png"
         },
         {
           "name": "精纯的毒之以太",
@@ -1852,7 +1852,7 @@
           "name": "树魔之核",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "树魔之核.png"
         }
       ],
       "isCustom": false,
@@ -1886,13 +1886,13 @@
           "name": "火焰粉尘",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "火焰粉尘.png"
         },
         {
           "name": "火龙之心",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "火龙之心.png"
         },
         {
           "name": "火龙涎",
@@ -1904,13 +1904,13 @@
           "name": "梧桐木",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "梧桐木.png"
         },
         {
           "name": "陨钢",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "陨钢.png"
         }
       ],
       "isCustom": false,
@@ -1932,7 +1932,7 @@
           "name": "污染之核",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "污染之核.png"
         },
         {
           "name": "恩佐的钢爪",
@@ -1950,7 +1950,7 @@
           "name": "墨塔斯的金刚甲片",
           "quantity": "32",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "墨塔斯的金刚甲片.png"
         },
         {
           "name": "岩砂木",
@@ -1996,13 +1996,13 @@
           "name": "不熄的恶灵之火",
           "quantity": "64",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "不熄的恶灵之火.png"
         },
         {
           "name": "受诅咒的恶灵之心",
           "quantity": "64",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "受诅咒的恶灵之心.png"
         },
         {
           "name": "魔晶矿",
@@ -2048,13 +2048,13 @@
           "name": "索拉斯的鳞片",
           "quantity": "32",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "索拉斯的鳞片.png"
         },
         {
           "name": "索拉斯的能量宝石",
           "quantity": "32",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "索拉斯的能量宝石.png"
         },
         {
           "name": "充能钢锭",
@@ -2112,13 +2112,13 @@
           "name": "黑魔之种",
           "quantity": "32",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "黑魔之种.png"
         },
         {
           "name": "树刚之金",
           "quantity": "40",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "树刚之金.png"
         }
       ],
       "isCustom": false,
@@ -2244,7 +2244,7 @@
           "name": "野猪的硬纸皮",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "野猪的硬纸皮.png"
         },
         {
           "name": "白桦木",
@@ -2290,7 +2290,7 @@
           "name": "野猪的利牙",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "野猪的利牙.png"
         },
         {
           "name": "白桦木",
@@ -2342,13 +2342,13 @@
           "name": "青蚀木",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "青蚀木.png"
         },
         {
           "name": "灰铁",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "灰铁.png"
         }
       ],
       "isCustom": false,
@@ -2388,13 +2388,13 @@
           "name": "青蚀木",
           "quantity": "6",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "青蚀木.png"
         },
         {
           "name": "灰铁",
           "quantity": "6",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "灰铁.png"
         }
       ],
       "isCustom": false,
@@ -2434,13 +2434,13 @@
           "name": "青蚀木",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "青蚀木.png"
         },
         {
           "name": "灰铁",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "灰铁.png"
         }
       ],
       "isCustom": false,
@@ -2480,19 +2480,19 @@
           "name": "岩脊兽的厚霜壳",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩脊兽的厚霜壳.png"
         },
         {
           "name": "青蚀木",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "青蚀木.png"
         },
         {
           "name": "灰铁",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "灰铁.png"
         }
       ],
       "isCustom": false,
@@ -2514,7 +2514,7 @@
           "name": "碧蓝结晶",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "碧蓝结晶.png"
         },
         {
           "name": "精纯灰铁",
@@ -2532,7 +2532,7 @@
           "name": "试炼铁矿",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "试炼铁矿.png"
         }
       ],
       "isCustom": false,
@@ -2554,13 +2554,13 @@
           "name": "毒噬龙的月牙骨",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "毒噬龙的月牙骨.png"
         },
         {
           "name": "污染之核",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "污染之核.png"
         },
         {
           "name": "精纯的毒之以太",
@@ -2578,7 +2578,7 @@
           "name": "树魔之核",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "树魔之核.png"
         }
       ],
       "isCustom": false,
@@ -2612,31 +2612,31 @@
           "name": "烈火之羽",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "烈火之羽.png"
         },
         {
           "name": "火龙之心",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "火龙之心.png"
         },
         {
           "name": "威卡德的具翅",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "威卡德的具翅.png"
         },
         {
           "name": "考克莱丝之鳞",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "考克莱丝之鳞.png"
         },
         {
           "name": "陨钢",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "陨钢.png"
         }
       ],
       "isCustom": false,
@@ -2670,13 +2670,13 @@
           "name": "火焰粉尘",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "火焰粉尘.png"
         },
         {
           "name": "火龙之心",
           "quantity": "2",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "火龙之心.png"
         },
         {
           "name": "火龙涎",
@@ -2688,13 +2688,13 @@
           "name": "梧桐木",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "梧桐木.png"
         },
         {
           "name": "陨钢",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "陨钢.png"
         }
       ],
       "isCustom": false,
@@ -2716,7 +2716,7 @@
           "name": "污染之核",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "污染之核.png"
         },
         {
           "name": "恩佐的钢爪",
@@ -2734,7 +2734,7 @@
           "name": "墨塔斯的金刚甲片",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "墨塔斯的金刚甲片.png"
         },
         {
           "name": "岩砂木",
@@ -2780,13 +2780,13 @@
           "name": "不熄的恶灵之火",
           "quantity": "32",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "不熄的恶灵之火.png"
         },
         {
           "name": "受诅咒的恶灵之心",
           "quantity": "32",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "受诅咒的恶灵之心.png"
         },
         {
           "name": "魔晶矿",
@@ -2832,13 +2832,13 @@
           "name": "索拉斯的鳞片",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "索拉斯的鳞片.png"
         },
         {
           "name": "索拉斯的能量宝石",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "索拉斯的能量宝石.png"
         },
         {
           "name": "充能钢锭",
@@ -2896,13 +2896,13 @@
           "name": "黑魔之种",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "黑魔之种.png"
         },
         {
           "name": "树刚之金",
           "quantity": "20",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "树刚之金.png"
         }
       ],
       "isCustom": false,
@@ -2924,25 +2924,25 @@
           "name": "黑角",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "黑角.png"
         },
         {
           "name": "雪怪的坚锥骨",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "雪怪的坚锥骨.png"
         },
         {
           "name": "青蚀木",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "青蚀木.png"
         },
         {
           "name": "灰铁",
           "quantity": "8",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "灰铁.png"
         }
       ],
       "isCustom": false,
@@ -2964,13 +2964,13 @@
           "name": "岩脊兽的重霜壳",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩脊兽的重霜壳.png"
         },
         {
           "name": "雪怪的厚皮毛",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "雪怪的厚皮毛.png"
         },
         {
           "name": "寒铁",
@@ -2998,7 +2998,7 @@
           "name": "凝华以太",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "凝华以太.png"
         },
         {
           "name": "风暴兽的霜耳",
@@ -3106,7 +3106,7 @@
           "name": "光磷石",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "光磷石.png"
         },
         {
           "name": "精纯灰铁",
@@ -3146,7 +3146,7 @@
           "name": "光磷石",
           "quantity": "4",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "光磷石.png"
         },
         {
           "name": "精纯灰铁",
@@ -3180,7 +3180,7 @@
           "name": "浮石核心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "浮石核心.png"
         },
         {
           "name": "唤潮石",
@@ -3226,7 +3226,7 @@
           "name": "地狱之眼",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "地狱之眼.png"
         },
         {
           "name": "山丘灵气",
@@ -3300,13 +3300,13 @@
           "name": "树魔之核",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "树魔之核.png"
         },
         {
           "name": "霜龙逆鳞",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "霜龙逆鳞.png"
         },
         {
           "name": "精纯灰铁",
@@ -3346,13 +3346,13 @@
           "name": "树魔之核",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "树魔之核.png"
         },
         {
           "name": "霜龙逆鳞",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "霜龙逆鳞.png"
         },
         {
           "name": "精纯灰铁",
@@ -3392,13 +3392,13 @@
           "name": "树魔之核",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "树魔之核.png"
         },
         {
           "name": "霜龙逆鳞",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "霜龙逆鳞.png"
         },
         {
           "name": "精纯灰铁",
@@ -3466,31 +3466,31 @@
           "name": "雷玉",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "雷玉.png"
         },
         {
           "name": "贪欲恶魔之魂",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之魂.png"
         },
         {
           "name": "岩铁矿",
           "quantity": "64",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩铁矿.png"
         },
         {
           "name": "贪欲恶魔之眼",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之眼.png"
         },
         {
           "name": "贪欲恶魔之爪",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之爪.png"
         }
       ],
       "isCustom": false,
@@ -3518,31 +3518,31 @@
           "name": "海绵质水囊",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "海绵质水囊.png"
         },
         {
           "name": "贪欲恶魔之魂",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之魂.png"
         },
         {
           "name": "岩铁矿",
           "quantity": "64",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩铁矿.png"
         },
         {
           "name": "贪欲恶魔之眼",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之眼.png"
         },
         {
           "name": "贪欲恶魔之爪",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之爪.png"
         }
       ],
       "isCustom": false,
@@ -3570,31 +3570,31 @@
           "name": "海绵质水囊",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "海绵质水囊.png"
         },
         {
           "name": "贪欲恶魔之魂",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之魂.png"
         },
         {
           "name": "岩铁矿",
           "quantity": "64",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩铁矿.png"
         },
         {
           "name": "贪欲恶魔之眼",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之眼.png"
         },
         {
           "name": "贪欲恶魔之爪",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之爪.png"
         }
       ],
       "isCustom": false,
@@ -3622,31 +3622,31 @@
           "name": "海绵质水囊",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "海绵质水囊.png"
         },
         {
           "name": "贪欲恶魔之魂",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之魂.png"
         },
         {
           "name": "岩铁矿",
           "quantity": "64",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩铁矿.png"
         },
         {
           "name": "贪欲恶魔之眼",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之眼.png"
         },
         {
           "name": "贪欲恶魔之爪",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "贪欲恶魔之爪.png"
         }
       ],
       "isCustom": false,
@@ -3674,13 +3674,13 @@
           "name": "幽魂骑士之心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "幽魂骑士之心.png"
         },
         {
           "name": "古代琥珀",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "古代琥珀.png"
         },
         {
           "name": "魔晶矿",
@@ -3692,13 +3692,13 @@
           "name": "亡魂之骨",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之骨.png"
         },
         {
           "name": "亡魂之泪",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之泪.png"
         }
       ],
       "isCustom": false,
@@ -3726,13 +3726,13 @@
           "name": "幽魂骑士之心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "幽魂骑士之心.png"
         },
         {
           "name": "古代琥珀",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "古代琥珀.png"
         },
         {
           "name": "魔晶矿",
@@ -3744,13 +3744,13 @@
           "name": "亡魂之骨",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之骨.png"
         },
         {
           "name": "亡魂之泪",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之泪.png"
         }
       ],
       "isCustom": false,
@@ -3778,13 +3778,13 @@
           "name": "幽魂骑士之心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "幽魂骑士之心.png"
         },
         {
           "name": "古代琥珀",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "古代琥珀.png"
         },
         {
           "name": "魔晶矿",
@@ -3796,13 +3796,13 @@
           "name": "亡魂之骨",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之骨.png"
         },
         {
           "name": "亡魂之泪",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之泪.png"
         }
       ],
       "isCustom": false,
@@ -3830,13 +3830,13 @@
           "name": "幽魂骑士之心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "幽魂骑士之心.png"
         },
         {
           "name": "古代琥珀",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "古代琥珀.png"
         },
         {
           "name": "魔晶矿",
@@ -3848,13 +3848,13 @@
           "name": "亡魂之骨",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之骨.png"
         },
         {
           "name": "亡魂之泪",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之泪.png"
         }
       ],
       "isCustom": false,
@@ -3888,7 +3888,7 @@
           "name": "古代琥珀",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "古代琥珀.png"
         },
         {
           "name": "魔晶矿",
@@ -3928,7 +3928,7 @@
           "name": "古代琥珀",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "古代琥珀.png"
         },
         {
           "name": "魔晶矿",
@@ -3968,7 +3968,7 @@
           "name": "狂雷核心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "狂雷核心.png"
         },
         {
           "name": "魔晶矿",
@@ -3980,13 +3980,13 @@
           "name": "岩峰龙的壳",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩峰龙的壳.png"
         },
         {
           "name": "沉岩之鳞",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "沉岩之鳞.png"
         }
       ],
       "isCustom": false,
@@ -4020,7 +4020,7 @@
           "name": "狂雷核心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "狂雷核心.png"
         },
         {
           "name": "魔晶矿",
@@ -4032,13 +4032,13 @@
           "name": "岩峰龙的壳",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩峰龙的壳.png"
         },
         {
           "name": "沉岩之鳞",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "沉岩之鳞.png"
         }
       ],
       "isCustom": false,
@@ -4072,7 +4072,7 @@
           "name": "狂雷核心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "狂雷核心.png"
         },
         {
           "name": "魔晶矿",
@@ -4084,13 +4084,13 @@
           "name": "岩峰龙的壳",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩峰龙的壳.png"
         },
         {
           "name": "沉岩之鳞",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "沉岩之鳞.png"
         }
       ],
       "isCustom": false,
@@ -4124,7 +4124,7 @@
           "name": "狂雷核心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "狂雷核心.png"
         },
         {
           "name": "魔晶矿",
@@ -4136,13 +4136,13 @@
           "name": "岩峰龙的壳",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "岩峰龙的壳.png"
         },
         {
           "name": "沉岩之鳞",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "沉岩之鳞.png"
         }
       ],
       "isCustom": false,
@@ -4176,7 +4176,7 @@
           "name": "狂雷核心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "狂雷核心.png"
         },
         {
           "name": "充能钢锭",
@@ -4216,7 +4216,7 @@
           "name": "狂雷核心",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "狂雷核心.png"
         },
         {
           "name": "充能钢锭",
@@ -4250,7 +4250,7 @@
           "name": "墨塔斯的金刚甲片",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "墨塔斯的金刚甲片.png"
         },
         {
           "name": "岩砂木",
@@ -4324,13 +4324,13 @@
           "name": "芙蕾莉亚的泪滴",
           "quantity": "1",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "芙蕾莉亚的泪滴.png"
         },
         {
           "name": "完美人偶的关节",
           "quantity": "16",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "完美人偶的关节.png"
         },
         {
           "name": "岩曜黑木",
@@ -4364,7 +4364,7 @@
           "name": "死灵魔法气息",
           "quantity": "20",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "死灵魔法气息.png"
         },
         {
           "name": "魔晶矿",
@@ -4398,13 +4398,13 @@
           "name": "亡魂之骨",
           "quantity": "20",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之骨.png"
         },
         {
           "name": "亡魂之泪",
           "quantity": "20",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "亡魂之泪.png"
         },
         {
           "name": "魔晶矿",
@@ -4438,7 +4438,7 @@
           "name": "罗刹之魄",
           "quantity": "20",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "罗刹之魄.png"
         },
         {
           "name": "充能钢锭",
@@ -4478,13 +4478,13 @@
           "name": "玄木碎晶",
           "quantity": "20",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "玄木碎晶.png"
         },
         {
           "name": "树刚之金",
           "quantity": "40",
           "description": "锻造所需材料。",
-          "imageFile": ""
+          "imageFile": "树刚之金.png"
         }
       ],
       "isCustom": false,
@@ -4504,7 +4504,7 @@
       "id": "5a6f679a-b87f-40f2-994e-562e4b24e1e5",
       "name": "暗铁碎片",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "暗铁碎片.png",
       "isCustom": false
     },
     {
@@ -4525,7 +4525,7 @@
       "id": "6b935d45-370a-4d6e-9dc7-b9bd488f8dd6",
       "name": "冰结晶器官",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "冰结晶器官.png",
       "isCustom": false
     },
     {
@@ -4539,28 +4539,28 @@
       "id": "cdee059b-52b6-4943-bda5-04dfd6840963",
       "name": "冰晶铁矿",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "冰晶铁矿.png",
       "isCustom": false
     },
     {
       "id": "c8c8d10d-73db-489e-ba7b-f00d68f324dc",
       "name": "波德尔的甲壳",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "波德尔的甲壳.png",
       "isCustom": false
     },
     {
       "id": "db03557a-deff-4a9b-8e76-574211fcd5de",
       "name": "不熄的恶灵之火",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "不熄的恶灵之火.png",
       "isCustom": false
     },
     {
       "id": "a44f6495-46ca-4bb1-acb0-70645e5ba429",
       "name": "不朽骨粉",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "不朽骨粉.png",
       "isCustom": false
     },
     {
@@ -4581,7 +4581,7 @@
       "id": "ee1f7301-4cd2-4334-96ff-fd3ccd1c3368",
       "name": "沉岩之鳞",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "沉岩之鳞.png",
       "isCustom": false
     },
     {
@@ -4602,7 +4602,7 @@
       "id": "1e1f7c14-d6a1-4006-9321-92d9629c74de",
       "name": "地狱之眼",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "地狱之眼.png",
       "isCustom": false
     },
     {
@@ -4623,14 +4623,14 @@
       "id": "58b60244-9cee-4f91-9c1d-ef5cb9220b51",
       "name": "毒噬龙的月牙骨",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "毒噬龙的月牙骨.png",
       "isCustom": false
     },
     {
       "id": "7c56594c-7416-411f-b8df-ded3c1f23d0b",
       "name": "毒之以太",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "毒之以太.png",
       "isCustom": false
     },
     {
@@ -4658,14 +4658,14 @@
       "id": "9782626c-9e6c-42ce-bef5-11544606dbe0",
       "name": "芙蕾莉亚的泪滴",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "芙蕾莉亚的泪滴.png",
       "isCustom": false
     },
     {
       "id": "27e92275-a9c1-4686-b000-644c25a2a872",
       "name": "浮石核心",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "浮石核心.png",
       "isCustom": false
     },
     {
@@ -4679,7 +4679,7 @@
       "id": "7b72ac92-7a33-4128-8407-5649df26903a",
       "name": "腐化魔法树根",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "腐化魔法树根.png",
       "isCustom": false
     },
     {
@@ -4693,7 +4693,7 @@
       "id": "c066e99f-4785-4e6b-8b8d-c1a109e03a31",
       "name": "钢爪兽的毛皮",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "钢爪兽的毛皮.png",
       "isCustom": false
     },
     {
@@ -4714,7 +4714,7 @@
       "id": "f40b0c45-f2ba-47cd-8fed-b5deaf7394c0",
       "name": "古代琥珀",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "古代琥珀.png",
       "isCustom": false
     },
     {
@@ -4728,7 +4728,7 @@
       "id": "13ece285-f369-4f3e-a678-ea75886505fe",
       "name": "光磷石",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "光磷石.png",
       "isCustom": false
     },
     {
@@ -4756,7 +4756,7 @@
       "id": "daf52773-c0d2-4f83-a042-d3688ce2086c",
       "name": "黑魔之种",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "黑魔之种.png",
       "isCustom": false
     },
     {
@@ -4784,21 +4784,21 @@
       "id": "a96701f1-eaed-4c98-b394-90c4de694deb",
       "name": "黄铁矿",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "黄铁矿.png",
       "isCustom": false
     },
     {
       "id": "519919b6-a7b7-4d03-bc26-c82996ffe5b3",
       "name": "灰铁",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "灰铁.png",
       "isCustom": false
     },
     {
       "id": "e55cf366-e028-4e1e-b1fb-687f5263c35c",
       "name": "火结晶器官",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "火结晶器官.png",
       "isCustom": false
     },
     {
@@ -4812,28 +4812,28 @@
       "id": "9f4c2599-7437-4041-a690-a480fef2c69b",
       "name": "火龙之心",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "火龙之心.png",
       "isCustom": false
     },
     {
       "id": "b36ba65d-6d67-4971-b3f9-c1bda39e6576",
       "name": "火焰粉尘",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "火焰粉尘.png",
       "isCustom": false
     },
     {
       "id": "d6ff0418-4c53-41b5-8125-6c44adb94510",
       "name": "汲水兽的厚质壳",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "汲水兽的厚质壳.png",
       "isCustom": false
     },
     {
       "id": "1a385a21-b4b4-45ea-a06f-b371dc0d314a",
       "name": "焦木",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "焦木.png",
       "isCustom": false
     },
     {
@@ -4861,7 +4861,7 @@
       "id": "7a865d5a-88f1-40cc-8fb5-ef8bcfac61d4",
       "name": "考克莱丝之鳞",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "考克莱丝之鳞.png",
       "isCustom": false
     },
     {
@@ -4875,21 +4875,21 @@
       "id": "4c76fb09-8408-4b57-b1fc-d6a02937c47a",
       "name": "狂雷核心",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "狂雷核心.png",
       "isCustom": false
     },
     {
       "id": "2a4108da-41a3-4ef4-bf52-80729383b7eb",
       "name": "拉纳克的利爪",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "拉纳克的利爪.png",
       "isCustom": false
     },
     {
       "id": "89449f1b-8d24-4eab-a8b7-4d2d0cb39ab5",
       "name": "烈火之羽",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "烈火之羽.png",
       "isCustom": false
     },
     {
@@ -4903,7 +4903,7 @@
       "id": "f7f8f70b-54c6-45ef-8865-000d720d628a",
       "name": "流沙木",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "流沙木.png",
       "isCustom": false
     },
     {
@@ -4924,14 +4924,14 @@
       "id": "27872250-d248-4570-baea-3415c50bfb15",
       "name": "罗刹之魄",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "罗刹之魄.png",
       "isCustom": false
     },
     {
       "id": "507852b4-b14d-4706-a701-6d79fd46a3fc",
       "name": "米诺陶的皮",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "米诺陶的皮.png",
       "isCustom": false
     },
     {
@@ -4945,14 +4945,14 @@
       "id": "7b6b6089-6183-4ebb-8393-c870122bb136",
       "name": "魔法树脂",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "魔法树脂.png",
       "isCustom": false
     },
     {
       "id": "11403d2d-442c-45a3-9624-b2d77933cafc",
       "name": "墨塔斯的金刚甲片",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "墨塔斯的金刚甲片.png",
       "isCustom": false
     },
     {
@@ -4973,7 +4973,7 @@
       "id": "31403bda-edcb-4645-914c-610aa0d5ba71",
       "name": "凝华以太",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "凝华以太.png",
       "isCustom": false
     },
     {
@@ -5029,7 +5029,7 @@
       "id": "a3bf3ed1-d0ee-4660-9a4f-a97db9f52965",
       "name": "青蚀木",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "青蚀木.png",
       "isCustom": false
     },
     {
@@ -5064,14 +5064,14 @@
       "id": "80d13868-1895-4ad7-b6b6-b6921babdf93",
       "name": "试炼铁矿",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "试炼铁矿.png",
       "isCustom": false
     },
     {
       "id": "f82c2847-a6e0-4a82-8aa6-42b9e7f95a14",
       "name": "受诅咒的恶灵之心",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "受诅咒的恶灵之心.png",
       "isCustom": false
     },
     {
@@ -5092,21 +5092,21 @@
       "id": "8fdf69ed-ecc8-477c-b691-621ecb2cdbba",
       "name": "霜龙逆鳞",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "霜龙逆鳞.png",
       "isCustom": false
     },
     {
       "id": "ff8fa246-5c65-4bd8-b09f-52880e08f271",
       "name": "霜龙硬制皮",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "霜龙硬制皮.png",
       "isCustom": false
     },
     {
       "id": "5df7eb28-1127-4ef3-91d1-f639ec5917c6",
       "name": "霜龙重尾",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "霜龙重尾.png",
       "isCustom": false
     },
     {
@@ -5169,7 +5169,7 @@
       "id": "19264e6f-5d02-4203-aa85-ad3b068217c9",
       "name": "死灵魔法气息",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "死灵魔法气息.png",
       "isCustom": false
     },
     {
@@ -5183,42 +5183,42 @@
       "id": "fc1cdb1a-4a0f-409a-b548-766b6c6b65c8",
       "name": "索拉斯的鳞片",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "索拉斯的鳞片.png",
       "isCustom": false
     },
     {
       "id": "53189ee2-5928-45ff-a56d-98a4ab4d32da",
       "name": "索拉斯的能量宝石",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "索拉斯的能量宝石.png",
       "isCustom": false
     },
     {
       "id": "282aa30a-2cd6-47e5-831a-93fa240831c9",
       "name": "钛晶矿",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "钛晶矿.png",
       "isCustom": false
     },
     {
       "id": "ba54bdaf-62ee-49b7-a59f-b781b979fb08",
       "name": "贪欲恶魔之魂",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "贪欲恶魔之魂.png",
       "isCustom": false
     },
     {
       "id": "97d81733-8fd5-4197-a75f-1f9190616ffc",
       "name": "贪欲恶魔之眼",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "贪欲恶魔之眼.png",
       "isCustom": false
     },
     {
       "id": "261fd369-a702-4d80-87b8-83d1d91b7c24",
       "name": "贪欲恶魔之爪",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "贪欲恶魔之爪.png",
       "isCustom": false
     },
     {
@@ -5246,35 +5246,35 @@
       "id": "0d444599-6599-44c1-8623-807f6dbe0346",
       "name": "完美人偶的关节",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "完美人偶的关节.png",
       "isCustom": false
     },
     {
       "id": "f6ed5497-e716-4334-a63b-c4844442a6a0",
       "name": "亡魂之骨",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "亡魂之骨.png",
       "isCustom": false
     },
     {
       "id": "7e0b159c-53a0-4d5b-ace4-2a3abb8df973",
       "name": "亡魂之泪",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "亡魂之泪.png",
       "isCustom": false
     },
     {
       "id": "567a6bdd-53b2-40aa-87ab-be326a7097aa",
       "name": "威卡德的具翅",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "威卡德的具翅.png",
       "isCustom": false
     },
     {
       "id": "08a4790a-2b1c-4709-9631-b11072c635d8",
       "name": "温迪戈之角",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "温迪戈之角.png",
       "isCustom": false
     },
     {
@@ -5288,7 +5288,7 @@
       "id": "b5b99367-ff21-4b8a-9a0f-9baa0c6db9dd",
       "name": "污染之核",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "污染之核.png",
       "isCustom": false
     },
     {
@@ -5309,21 +5309,21 @@
       "id": "e4dcfb26-ab6e-4883-af78-5b12169da9ce",
       "name": "玄木碎晶",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "玄木碎晶.png",
       "isCustom": false
     },
     {
       "id": "3a342b6b-51cb-446c-8055-cbb31dd6d412",
       "name": "雪怪的厚皮毛",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "雪怪的厚皮毛.png",
       "isCustom": false
     },
     {
       "id": "e9a5691e-0b3c-49e9-8745-3f9c47ee84a3",
       "name": "雪怪的坚锥骨",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "雪怪的坚锥骨.png",
       "isCustom": false
     },
     {
@@ -5351,7 +5351,7 @@
       "id": "88acd245-0289-40a6-ba9f-fe6a28198501",
       "name": "岩峰龙的壳",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "岩峰龙的壳.png",
       "isCustom": false
     },
     {
@@ -5372,7 +5372,7 @@
       "id": "6289478f-a6a8-4110-a735-390cb6c09be2",
       "name": "岩脊兽的厚霜壳",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "岩脊兽的厚霜壳.png",
       "isCustom": false
     },
     {
@@ -5393,14 +5393,14 @@
       "id": "eaf9e13c-1827-4783-81e8-eda4bdaa5c5e",
       "name": "岩木",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "岩木.png",
       "isCustom": false
     },
     {
       "id": "0dc81dfb-d122-40fb-9410-4f5c873ee3ac",
       "name": "岩铁矿",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "岩铁矿.png",
       "isCustom": false
     },
     {
@@ -5414,7 +5414,7 @@
       "id": "72a802e5-0914-4960-a9c0-15ea8cd0d05a",
       "name": "野猪的利牙",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "野猪的利牙.png",
       "isCustom": false
     },
     {
@@ -5428,14 +5428,14 @@
       "id": "525b668a-e8aa-4611-ac95-f01d540f9aea",
       "name": "野猪的锐牙",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "野猪的锐牙.png",
       "isCustom": false
     },
     {
       "id": "fa2623a7-5819-4219-b272-b20556fcf8cd",
       "name": "野猪的硬纸皮",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "野猪的硬纸皮.png",
       "isCustom": false
     },
     {
@@ -5449,28 +5449,28 @@
       "id": "759813cc-5619-41f9-af01-e6dd230f7dd5",
       "name": "易燃树根",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "易燃树根.png",
       "isCustom": false
     },
     {
       "id": "92c9c3a8-c523-46ed-8e26-7881e97682fd",
       "name": "逸散的天灾气息",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "逸散的天灾气息.png",
       "isCustom": false
     },
     {
       "id": "910bb4dc-60dc-4311-9e4d-d768afc3b8de",
       "name": "幽魂骑士之心",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "幽魂骑士之心.png",
       "isCustom": false
     },
     {
       "id": "62c651f1-72ac-433f-8389-b14fce657185",
       "name": "原初之金",
       "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
-      "imageFile": "",
+      "imageFile": "原初之金.png",
       "isCustom": false
     },
     {
