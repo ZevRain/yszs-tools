@@ -1,0 +1,5368 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "8788919d-1fd9-425d-8a86-fa13bfcc5871",
+      "name": "初级强化石",
+      "category": "强化石",
+      "price": "20赫勒",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "岩脊兽的壳",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "c2f28e75-e2ba-4d59-8cf5-b41804f07cc0",
+      "name": "高阶强化石[一阶](1-6级)",
+      "category": "强化石",
+      "price": "50赫勒",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "斯伯努克的利齿",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "斯伯努克的外骨骼",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "斯伯努克的丝",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩钢",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "58c7fa3f-61af-4b38-a441-f87cc3bf782e",
+      "name": "高阶强化石[二阶](7-12级)",
+      "category": "强化石",
+      "price": "60赫勒",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "灰铁",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "27659073-91d7-4e94-8cd8-f3e0c34086df",
+      "name": "史诗魔魂石[10级]",
+      "category": "强化石",
+      "price": "100赫勒",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "灵魂烈焰",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "灵魂烈焰.png"
+        },
+        {
+          "name": "传承宝珠",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "寒烈精铁",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "青蚀木",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "灰铁",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "b376533a-3dda-4355-8c31-c99d81452d15",
+      "name": "史诗魔魂石[15级]",
+      "category": "强化石",
+      "price": "500赫勒",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "唤潮石",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": "唤潮石.png"
+        },
+        {
+          "name": "潮汐鳞片",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": "潮汐鳞片.png"
+        },
+        {
+          "name": "精纯灰铁",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "冰晶石",
+          "quantity": "3",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "ff0ac9ba-2602-40e2-a6d4-e8a83ac051d9",
+      "name": "史诗魔魂石[21级]",
+      "category": "强化石",
+      "price": "1000赫勒",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "钛晶",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "9c65c330-7f43-4688-bb5d-b548116ba7ab",
+      "name": "传说魔魂石[21级]",
+      "category": "强化石",
+      "price": "2500赫勒",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "精灵泉水",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "陨钢",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "梧桐木",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "eccfe712-a61b-4f0b-9b5c-f31294a81738",
+      "name": "史诗魔魂石[25/27级]",
+      "category": "强化石",
+      "price": "50砂金/乌金",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "墨塔斯的金刚甲片",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩砂木",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "暗铁钢锭",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "c8b8b46d-da07-46c7-b79e-73d5fa04770a",
+      "name": "传说魔魂石[25/27级]",
+      "category": "强化石",
+      "price": "200砂金/乌金",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "死灵魔法气息",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩砂木",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "91523332-04c1-4e12-ba85-709bc30a43ee",
+      "name": "史诗魔魂石[28/30级]",
+      "category": "强化石",
+      "price": "100砂金/乌金",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "斯波尔之骨",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩耀黑木",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "充能钢锭",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "81715352-ab78-4c5f-aabe-2a9b20ae925f",
+      "name": "传说魔魂石[28/30级]",
+      "category": "强化石",
+      "price": "500砂金/乌金",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "罗刹之魄",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩耀黑木",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "充能钢锭",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "f35ce360-6d41-466f-9be5-f0dc8395db79",
+      "name": "史诗魔魂石[32/33级]",
+      "category": "强化石",
+      "price": "200砂金/乌金",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "完美人偶的关节",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩曜黑木",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "a7049705-7ac5-4701-9213-8c6a37938ce5",
+      "name": "传说魔魂石[32/33级]",
+      "category": "强化石",
+      "price": "1000砂金/乌金",
+      "description": "用于装备强化的消耗材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "玄木碎晶",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "树刚之金",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "a638f4e7-2ddf-4b23-9520-fb054e7a8f6d",
+      "name": "寒烈精铁",
+      "category": "进阶材料",
+      "price": "150赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "寒铁",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "雪之精华",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "雪之精华.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "dd286db8-5dd3-4e61-9315-c6fad03a59ef",
+      "name": "冰晶原铁",
+      "category": "进阶材料",
+      "price": "400赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "海妖之心",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "海妖之心.png"
+        },
+        {
+          "name": "深海触须",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "深海触须.png"
+        },
+        {
+          "name": "冰晶铁矿",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "试炼铁矿",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "386ba4d2-f0cf-42b6-8873-adafe584744b",
+      "name": "碧蓝结晶",
+      "category": "进阶材料",
+      "price": "3000赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "唤潮石",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": "唤潮石.png"
+        },
+        {
+          "name": "潮汐碎片",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "c394c2af-06cd-4d73-b5bb-2c8a51f4476a",
+      "name": "雪怪的坚椎骨",
+      "category": "进阶材料",
+      "price": "200赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "雪怪的尾椎骨",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "88aa0d47-9e38-486d-a1cd-224722175d05",
+      "name": "雪怪的厚毛皮",
+      "category": "进阶材料",
+      "price": "200赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "雪怪的毛皮",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "44573989-15fc-45c0-ada6-fbfa101885bc",
+      "name": "岩脊兽的重霜壳",
+      "category": "进阶材料",
+      "price": "200赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "岩脊兽的霜壳",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": "岩脊兽的霜壳.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "617ffc67-ec84-4e53-a710-d2265f4059c5",
+      "name": "黑山羊的绒皮",
+      "category": "进阶材料",
+      "price": "200赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "高原羊毛",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "98ece235-f196-413f-a215-b24e05df1984",
+      "name": "黑角",
+      "category": "进阶材料",
+      "price": "500赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "高原羊的角",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "0261422c-36d9-4a28-b5e6-6736ddc0103b",
+      "name": "上等鞣制皮",
+      "category": "进阶材料",
+      "price": "400赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "普通级",
+      "magicEssenceQuantity": 1,
+      "ingredients": [
+        {
+          "name": "米诺陶的皮",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "0e6d2b35-0017-476d-bf86-c7518f092d29",
+      "name": "树魔之核",
+      "category": "进阶材料",
+      "price": "50000赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "普通级",
+      "magicEssenceQuantity": 30,
+      "ingredients": [
+        {
+          "name": "木魔果",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": "木魔果.png"
+        },
+        {
+          "name": "普亚斯的魔法枝干",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": "普亚斯的魔法枝干.png"
+        },
+        {
+          "name": "普亚斯的魔法藤条",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": "普亚斯的魔法藤条.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "d4f41747-e3dc-4457-8732-f9b9b755665d",
+      "name": "陨钢",
+      "category": "进阶材料",
+      "price": "500赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "易燃树根",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "黄铁矿",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火焰粉尘",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "688d8b00-2fd2-406b-8cff-3195af00cdd2",
+      "name": "梧桐木",
+      "category": "进阶材料",
+      "price": "500赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "焦木",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "精灵泉水",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "星火花蜜",
+          "quantity": "3",
+          "description": "锻造所需材料。",
+          "imageFile": "星火花蜜.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "38ac8662-2755-4774-a392-86b3a65efab2",
+      "name": "火焰权柄",
+      "category": "进阶材料",
+      "price": "20000赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "破碎的权柄",
+          "quantity": "25",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "aa7a0574-84db-4802-aab8-b613b79f3949",
+      "name": "精灵泉水",
+      "category": "进阶材料",
+      "price": "200赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "半精灵泉水",
+          "quantity": "6",
+          "description": "锻造所需材料。",
+          "imageFile": "半精灵泉水.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "a94aca53-5162-4adb-8621-a3ffd5e14c1b",
+      "name": "精纯的毒之以太",
+      "category": "进阶材料",
+      "price": "150赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "毒之以太",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "富集聚合物",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": "富集聚合物.png"
+        },
+        {
+          "name": "污染淤泥",
+          "quantity": "3",
+          "description": "锻造所需材料。",
+          "imageFile": "污染淤泥.png"
+        },
+        {
+          "name": "巨型蛞蝓的粘液",
+          "quantity": "3",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "毒噬龙的毒血",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": "毒噬龙的毒血.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "8c863967-5c2a-4889-9d67-bd3b4c0524af",
+      "name": "钛晶",
+      "category": "进阶材料",
+      "price": "250赫勒",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "钛晶矿",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "鬼影草",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "鬼影草.png"
+        },
+        {
+          "name": "毒之以太",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "3b51b15b-1613-431a-a851-9a57a503f067",
+      "name": "破碎的雷玉",
+      "category": "进阶材料",
+      "price": "10砂金/乌金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "古代黄金碎片",
+          "quantity": "12",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "4545abba-a5e3-4e1d-9f18-f193e977059d",
+      "name": "海绵质结块",
+      "category": "进阶材料",
+      "price": "10砂金/乌金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "汲水兽的厚质壳",
+          "quantity": "12",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "1c248579-3bbf-4e33-b41d-96d7f6950349",
+      "name": "雷玉",
+      "category": "进阶材料",
+      "price": "500砂金/乌金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "普通级",
+      "magicEssenceQuantity": 30,
+      "ingredients": [
+        {
+          "name": "破碎的雷玉",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "e1746bc2-3d37-4695-9a36-75dfae16cba2",
+      "name": "海绵质水囊",
+      "category": "进阶材料",
+      "price": "500砂金/乌金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "普通级",
+      "magicEssenceQuantity": 30,
+      "ingredients": [
+        {
+          "name": "海绵质结块",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "692117e0-0eea-4381-ab6a-6c12801aa056",
+      "name": "岩砂木",
+      "category": "进阶材料",
+      "price": "20砂金/乌金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "流沙木",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩铁矿",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "不朽骨粉",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "d890d5d9-ed67-4fec-bb77-abf96ab5064b",
+      "name": "暗铁钢锭",
+      "category": "进阶材料",
+      "price": "20砂金/乌金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "岩铁矿",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "暗铁碎片",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "b2d06577-8373-4321-8398-60d48ed4cd56",
+      "name": "魔晶矿",
+      "category": "进阶材料",
+      "price": "7500赫勒、50砂金/乌金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "岩铁矿",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "诅咒能量",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "诅咒能量.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "4d8b360b-1af7-40b8-aca1-4c1ee5858746",
+      "name": "诅咒之源",
+      "category": "进阶材料",
+      "price": "500砂金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "破碎的诅咒之源",
+          "quantity": "50",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "1e7ce157-cd1a-4cdc-840d-98465a7f4ee2",
+      "name": "岩耀黑木",
+      "category": "进阶材料",
+      "price": "50砂金/乌金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "岩木",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "逸散的天灾气息",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "晶铁矿",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "f9c4f4f5-76af-4c64-be07-8b593a936129",
+      "name": "充能钢锭",
+      "category": "进阶材料",
+      "price": "50砂金/乌金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "晶铁矿",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "天灾之砂",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "fc89a2d2-e26b-45a6-9d94-be1d33ea2b25",
+      "name": "罗刹之眼",
+      "category": "进阶材料",
+      "price": "500砂金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "破碎的罗刹之眼",
+          "quantity": "50",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "d74a1cb3-a042-4da1-bfe2-6922bafd268f",
+      "name": "树刚之金",
+      "category": "进阶材料",
+      "price": "100砂金/乌金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "枯玄木",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "原初之金",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "腐化魔法树根",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "588e57bc-9b63-4bbc-bcca-cc4e0239c1c4",
+      "name": "玄木核心",
+      "category": "进阶材料",
+      "price": "1000砂金",
+      "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "破碎的玄木核心",
+          "quantity": "50",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "242f321e-62c6-4af3-afbe-c5928871fd45",
+      "name": "【蓝图】冰寒系列饰品",
+      "category": "图纸制作",
+      "price": "1000赫勒",
+      "description": "用于解锁对应系列装备锻造的蓝图。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "上等鞣制皮",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "史莱姆变色油墨",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "霜龙鳞片",
+          "quantity": "24",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "霜龙重尾",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "霜龙利爪",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "霜龙硬制皮",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "0db2cf46-8432-4599-93d8-b6b75aa0fa8a",
+      "name": "【蓝图】焱祭系列装备",
+      "category": "图纸制作",
+      "price": "10000赫勒",
+      "description": "用于解锁对应系列装备锻造的蓝图。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "钢爪兽的毛皮",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "史莱姆变色油墨",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火龙之心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "423c1e6a-d123-42a0-aeb4-da6635f67643",
+      "name": "【蓝图】恶魔系列饰品",
+      "category": "图纸制作",
+      "price": "100砂金",
+      "description": "用于解锁对应系列装备锻造的蓝图。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "上等鞣制皮",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "史莱姆变色油墨",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之眼",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之爪",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "c21949b3-647f-4901-8007-5d0f920e0509",
+      "name": "【蓝图】劫影系列装备",
+      "category": "图纸制作",
+      "price": "100砂金",
+      "description": "用于解锁对应系列装备锻造的蓝图。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "火结晶器官",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "冰结晶器官",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔法溶熔浆",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "406de255-9a7a-4b9b-b0f9-7f2798b2053b",
+      "name": "【蓝图】幽魂骑士系列饰品",
+      "category": "图纸制作",
+      "price": "200砂金",
+      "description": "用于解锁对应系列装备锻造的蓝图。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "亡魂之骨",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "亡魂之泪",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔法溶熔浆",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "16e633c9-968d-48b1-97f2-8fd89950377c",
+      "name": "【蓝图】灾厄之影系列饰品",
+      "category": "图纸制作",
+      "price": "200砂金",
+      "description": "用于解锁对应系列装备锻造的蓝图。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "黑雾碎片",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔法溶熔浆",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "9a94c569-a73a-4ff9-ac2a-538fda12c967",
+      "name": "【蓝图】天灾系列装备",
+      "category": "图纸制作",
+      "price": "1200砂金",
+      "description": "用于解锁对应系列装备锻造的蓝图。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "波德尔的甲壳",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "拉纳克的利爪",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔法树脂",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "4a4dacf2-513a-48fc-8064-acb8fa0baa25",
+      "name": "【蓝图】噬咒系列饰品",
+      "category": "图纸制作",
+      "price": "1000砂金",
+      "description": "用于解锁对应系列装备锻造的蓝图。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "罗刹之核碎片",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔法树脂",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "25bf1f97-0a52-47d2-a271-dc10313cba4a",
+      "name": "【蓝图】岩龙系列饰品",
+      "category": "图纸制作",
+      "price": "1000砂金",
+      "description": "用于解锁对应系列装备锻造的蓝图。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "沉岩之鳞",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩峰龙的壳",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔法树脂",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "a42c71cd-43e8-44d7-b0d1-008f5004093c",
+      "name": "【蓝图】古藤系列装备",
+      "category": "图纸制作",
+      "price": "2500砂金",
+      "description": "用于解锁对应系列装备锻造的蓝图。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "噩梦粉尘",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "史莱姆变色油墨",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔法树脂",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔法溶熔浆",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "af55e8c4-5dd7-453f-87a9-f55efa8e02c2",
+      "name": "岩钢系列",
+      "category": "武器锻造",
+      "price": "0赫勒",
+      "description": "可在铁匠处锻造的武器系列配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "野猪牙",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩钢",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩钢兽的壳",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "磁铁粉",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": "磁铁粉.png"
+        },
+        {
+          "name": "白桦木",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": "白桦木.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "e4ea1dea-a40a-40fa-a6ef-6949c624ab36",
+      "name": "网缚系列",
+      "category": "武器锻造",
+      "price": "0赫勒",
+      "description": "可在铁匠处锻造的武器系列配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "斯伯努科的外骨骼",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "斯伯努科的利牙",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "野猪的锐牙",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "白桦木",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": "白桦木.png"
+        },
+        {
+          "name": "磁铁粉",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": "磁铁粉.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "b590506f-edcd-457b-93ff-8064b8aa606f",
+      "name": "山脉系列",
+      "category": "武器锻造",
+      "price": "200赫勒",
+      "description": "可在铁匠处锻造的武器系列配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "寒铁",
+          "quantity": "6",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "雪怪的尾椎骨",
+          "quantity": "6",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "高原羊的角",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "青蚀木",
+          "quantity": "12",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "灰铁",
+          "quantity": "12",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "3115e3aa-68ea-4a81-8c75-2d9f9b7a81f7",
+      "name": "哥布林系列",
+      "category": "武器锻造",
+      "price": "2000赫勒",
+      "description": "可在铁匠处锻造的武器系列配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "灵魂烈焰",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": "灵魂烈焰.png"
+        },
+        {
+          "name": "传承宝珠",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "雪怪的坚锥骨",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩脊兽的厚霜壳",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "寒烈精铁",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "青蚀木",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "灰铁",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "9feef22d-4b18-4907-b1f8-e992cd632772",
+      "name": "海妖系列",
+      "category": "武器锻造",
+      "price": "10000赫勒",
+      "description": "可在铁匠处锻造的武器系列配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "普通级",
+      "magicEssenceQuantity": 2,
+      "ingredients": [
+        {
+          "name": "碧蓝结晶",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "精纯灰铁",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "冰晶石",
+          "quantity": "24",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "试炼铁矿",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "30477298-54fb-4139-8bff-e0c4c355b9db",
+      "name": "黑钢系列",
+      "category": "武器锻造",
+      "price": "80000赫勒",
+      "description": "可在铁匠处锻造的武器系列配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "普通级",
+      "magicEssenceQuantity": 8,
+      "ingredients": [
+        {
+          "name": "温迪戈之角",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "毒噬龙的月牙骨",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "污染之核",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "精纯的毒之以太",
+          "quantity": "12",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "钛晶",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "树魔之核",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "b4ca92bb-84f4-45f0-a2a6-f39fa055e0f0",
+      "name": "焱祭系列",
+      "category": "武器锻造",
+      "price": "150000赫勒",
+      "description": "可在铁匠处锻造的武器系列配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 2,
+      "ingredients": [
+        {
+          "name": "【蓝图】焱祭系列主手",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火焰权柄",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火焰粉尘",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火龙之心",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火龙涎",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": "火龙涎.png"
+        },
+        {
+          "name": "梧桐木",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "陨钢",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "98d00d6f-cdbd-44e5-8eb0-b3d0a3bd4067",
+      "name": "骸骨系列",
+      "category": "武器锻造",
+      "price": "2000砂金",
+      "description": "可在铁匠处锻造的武器系列配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "污染之核",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "恩佐的钢爪",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "墨塔斯的巨大骸骨",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "墨塔斯的金刚甲片",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩砂木",
+          "quantity": "40",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "暗铁钢锭",
+          "quantity": "40",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "a1456a9d-53dd-4b23-a6d7-37d90e9abb66",
+      "name": "劫影系列",
+      "category": "武器锻造",
+      "price": "5000砂金",
+      "description": "可在铁匠处锻造的武器系列配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 8,
+      "ingredients": [
+        {
+          "name": "【蓝图】劫影系列主手",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "诅咒之源",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "不熄的恶灵之火",
+          "quantity": "64",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "受诅咒的恶灵之心",
+          "quantity": "64",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "40",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩砂木",
+          "quantity": "40",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "b49d8c1f-297a-453d-a4ef-4ed84a2e11b1",
+      "name": "天灾系列",
+      "category": "武器锻造",
+      "price": "20000砂金",
+      "description": "可在铁匠处锻造的武器系列配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 20,
+      "ingredients": [
+        {
+          "name": "【蓝图】天灾系列主手",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "罗刹之眼",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "索拉斯的鳞片",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "索拉斯的能量宝石",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "充能钢锭",
+          "quantity": "40",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩曜黑木",
+          "quantity": "40",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "41474209-4890-4bec-8db6-a1cf411a97ef",
+      "name": "古藤系列",
+      "category": "武器锻造",
+      "price": "30000砂金",
+      "description": "可在铁匠处锻造的武器系列配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 24,
+      "ingredients": [
+        {
+          "name": "【蓝图】古藤系列主手",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "玄木核心",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "凝结的暗影精华",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "蚀刻龙牙",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "黑魔之种",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "树刚之金",
+          "quantity": "40",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "c7bffa51-70a9-4f5a-beb0-6efec6f8eaec",
+      "name": "岩钢系列防具",
+      "category": "副手/防具锻造",
+      "price": "0赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "岩钢",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩钢兽的壳",
+          "quantity": "3",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "野猪的皮",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "白桦木",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "白桦木.png"
+        },
+        {
+          "name": "磁铁粉",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "磁铁粉.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "120cc224-6326-45e7-9faa-dbe3f6e92eae",
+      "name": "岩钢系列副手",
+      "category": "副手/防具锻造",
+      "price": "0赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "野猪牙",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩钢",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩钢兽的壳",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "磁铁粉",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "磁铁粉.png"
+        },
+        {
+          "name": "白桦木",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "白桦木.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "45afbdb9-618f-4075-8102-a9a10e6a3436",
+      "name": "网缚系列防具",
+      "category": "副手/防具锻造",
+      "price": "0赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "斯伯努科的丝",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "洞穴蛛丝",
+          "quantity": "12",
+          "description": "锻造所需材料。",
+          "imageFile": "洞穴蛛丝.png"
+        },
+        {
+          "name": "野猪的硬纸皮",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "白桦木",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": "白桦木.png"
+        },
+        {
+          "name": "磁铁粉",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": "磁铁粉.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "10b022cb-db6a-4c6d-9dcb-de54180a3953",
+      "name": "网缚系列副手",
+      "category": "副手/防具锻造",
+      "price": "0赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "斯伯努科的外骨骼",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "斯伯努科的利牙",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "野猪的利牙",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "白桦木",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": "白桦木.png"
+        },
+        {
+          "name": "磁铁粉",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": "磁铁粉.png"
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "e83f73ed-0ffd-425b-9595-05afb6971abc",
+      "name": "山脉系列防具",
+      "category": "副手/防具锻造",
+      "price": "500赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "寒铁",
+          "quantity": "3",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩脊兽的霜壳",
+          "quantity": "3",
+          "description": "锻造所需材料。",
+          "imageFile": "岩脊兽的霜壳.png"
+        },
+        {
+          "name": "雪怪的毛皮",
+          "quantity": "3",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "青蚀木",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "灰铁",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "7741dc53-5132-448e-9c9b-599bc8db2243",
+      "name": "山脉系列副手",
+      "category": "副手/防具锻造",
+      "price": "100赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "寒铁",
+          "quantity": "3",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "雪怪的尾椎骨",
+          "quantity": "3",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "高原羊的角",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "青蚀木",
+          "quantity": "6",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "灰铁",
+          "quantity": "6",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "d3814f53-3ebf-4cf2-b9cb-f26d34f1bc25",
+      "name": "哥布林系列防具",
+      "category": "副手/防具锻造",
+      "price": "200赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "灵魂烈焰",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": "灵魂烈焰.png"
+        },
+        {
+          "name": "传承宝珠",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "寒烈精铁",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "青蚀木",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "灰铁",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "baeaba4f-53a8-48d1-bf0c-d06913f9bb1c",
+      "name": "哥布林系列副手",
+      "category": "副手/防具锻造",
+      "price": "200赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "灵魂烈焰",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": "灵魂烈焰.png"
+        },
+        {
+          "name": "传承宝珠",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "寒烈精铁",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩脊兽的厚霜壳",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "青蚀木",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "灰铁",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "e3dad7c1-3b0c-4d59-af60-ce02959595cb",
+      "name": "海妖系列防具/副手",
+      "category": "副手/防具锻造",
+      "price": "5000赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "碧蓝结晶",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "精纯灰铁",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "冰晶石",
+          "quantity": "12",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "试炼铁矿",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "9ce522ba-c467-4037-a0de-419e6031ddd4",
+      "name": "黑钢系列防具/副手",
+      "category": "副手/防具锻造",
+      "price": "20000赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "普通级",
+      "magicEssenceQuantity": 4,
+      "ingredients": [
+        {
+          "name": "毒噬龙的月牙骨",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "污染之核",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "精纯的毒之以太",
+          "quantity": "6",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "钛晶",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "树魔之核",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "b1c1f94f-1a70-4a0c-9758-b1c43079453c",
+      "name": "焱祭系列防具",
+      "category": "副手/防具锻造",
+      "price": "75000赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 1,
+      "ingredients": [
+        {
+          "name": "【蓝图】焱祭系列防具",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火焰权柄",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "烈火之羽",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火龙之心",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "威卡德的具翅",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "考克莱丝之鳞",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "陨钢",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "9114117c-76ef-4500-84c8-b79809d18756",
+      "name": "焱祭系列副手",
+      "category": "副手/防具锻造",
+      "price": "75000赫勒",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 1,
+      "ingredients": [
+        {
+          "name": "【蓝图】焱祭系列副手",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火焰权柄",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火焰粉尘",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火龙之心",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "火龙涎",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": "火龙涎.png"
+        },
+        {
+          "name": "梧桐木",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "陨钢",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "fdd5e3ca-7642-465c-a8ab-2350678ed7fb",
+      "name": "骸骨系列防具/副手",
+      "category": "副手/防具锻造",
+      "price": "1000砂金",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "污染之核",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "恩佐的钢爪",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "墨塔斯的巨大骸骨",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "墨塔斯的金刚甲片",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩砂木",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "暗铁钢锭",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "af730fa9-197b-4a88-a5c6-3bda0e629be2",
+      "name": "劫影系列防具/副手",
+      "category": "副手/防具锻造",
+      "price": "2500砂金",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 4,
+      "ingredients": [
+        {
+          "name": "【蓝图】劫影系列防具/副手",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "诅咒之源",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "不熄的恶灵之火",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "受诅咒的恶灵之心",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩砂木",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "b15fb12f-ef30-4d2d-a257-8c7b3d4abaa5",
+      "name": "天灾系列防具/副手",
+      "category": "副手/防具锻造",
+      "price": "10000砂金",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 10,
+      "ingredients": [
+        {
+          "name": "【蓝图】天灾防具/副手",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "罗刹之眼",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "索拉斯的鳞片",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "索拉斯的能量宝石",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "充能钢锭",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩曜黑木",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "eb08a410-4db1-437d-8d24-c0154a72b6ac",
+      "name": "古藤系列副手",
+      "category": "副手/防具锻造",
+      "price": "15000砂金",
+      "description": "可在铁匠处锻造的防具或副手单件配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 12,
+      "ingredients": [
+        {
+          "name": "【蓝图】古藤副手",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "玄木核心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "凝结的暗影精华",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "蚀刻龙牙",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "黑魔之种",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "树刚之金",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "5a2bc35f-516d-47ca-8473-4badd5a9bf3c",
+      "name": "黑山羊吊坠",
+      "category": "饰品制作",
+      "price": "1000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "黑角",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "雪怪的坚锥骨",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "青蚀木",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "灰铁",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "174bc29a-4038-4830-bed8-73a42c10b71c",
+      "name": "初雪",
+      "category": "饰品制作",
+      "price": "1000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "岩脊兽的重霜壳",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "雪怪的厚皮毛",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "寒铁",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "20f448f5-6649-4ee4-92b9-82c03e3b0b2e",
+      "name": "终雪",
+      "category": "饰品制作",
+      "price": "5000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "凝华以太",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "风暴兽的霜耳",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "寒烈精铁",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "4b0713ee-b43c-45cf-8668-8d156634f327",
+      "name": "祭司头饰",
+      "category": "饰品制作",
+      "price": "1000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "灵魂烈焰",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": "灵魂烈焰.png"
+        },
+        {
+          "name": "传承宝珠",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "寒烈精铁",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "243084d5-c70b-4845-bafc-eb027712d762",
+      "name": "狂雷之章",
+      "category": "饰品制作",
+      "price": "1000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "灵魂烈焰",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": "灵魂烈焰.png"
+        },
+        {
+          "name": "传承宝珠",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "寒烈精铁",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "077a07a9-db4c-410b-8eaa-e63a1ed805f8",
+      "name": "浮石项链",
+      "category": "饰品制作",
+      "price": "5000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "浮石碎块",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "光磷石",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "精纯灰铁",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "冰晶石",
+          "quantity": "6",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "147055cd-12ae-4813-9145-4f781aa6dc82",
+      "name": "浮石戒指",
+      "category": "饰品制作",
+      "price": "5000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "浮石碎块",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "光磷石",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "精纯灰铁",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "冰晶石",
+          "quantity": "6",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "00400e60-08f0-44e0-8533-ac4bc2820858",
+      "name": "幽色幻想",
+      "category": "饰品制作",
+      "price": "5000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "浮石核心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "唤潮石",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "唤潮石.png"
+        },
+        {
+          "name": "潮汐鳞片",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": "潮汐鳞片.png"
+        },
+        {
+          "name": "精纯灰铁",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "冰晶石",
+          "quantity": "6",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "09cd888c-dc0e-4bd1-9f91-8ba36d40371c",
+      "name": "地狱的嚎哭",
+      "category": "饰品制作",
+      "price": "5000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "地狱之眼",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "山丘灵气",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "虹之影",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "1a3c2589-52b2-4fe6-9e07-31db02d62301",
+      "name": "天堂的回音",
+      "category": "饰品制作",
+      "price": "5000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "天堂之眼",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "山丘灵气",
+          "quantity": "4",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "虹之影",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "a016e9b6-7b39-49b9-866d-6a47c5ba713e",
+      "name": "寒潮降临之时",
+      "category": "饰品制作",
+      "price": "20000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "Wiki 未标注魔素数量。",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "【蓝图】寒潮降临之时",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "树魔之核",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "霜龙逆鳞",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "精纯灰铁",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "冰晶石",
+          "quantity": "30",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "810bdeb6-3d51-4a2f-8eab-d428e553a1b1",
+      "name": "永恒霜冻的回响",
+      "category": "饰品制作",
+      "price": "20000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "Wiki 未标注魔素数量。",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "【蓝图】永恒霜冻的回响",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "树魔之核",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "霜龙逆鳞",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "精纯灰铁",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "冰晶石",
+          "quantity": "30",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "fbbd4fda-d1b6-4923-a309-901bf247f38c",
+      "name": "冰寒的审判",
+      "category": "饰品制作",
+      "price": "20000赫勒",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "Wiki 未标注魔素数量。",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "【蓝图】冰寒的审判",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "树魔之核",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "霜龙逆鳞",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "精纯灰铁",
+          "quantity": "10",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "冰晶石",
+          "quantity": "30",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "e3fbf9e7-9a8c-430d-b1f9-868d75938e3b",
+      "name": "埃瑞拉沙漏",
+      "category": "饰品制作",
+      "price": "250砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "损坏的埃瑞拉沙漏",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "阿特拉斯沙",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "4f17eb49-6a4a-41b9-b3b4-be3d06e95d51",
+      "name": "炼狱指环",
+      "category": "饰品制作",
+      "price": "2500砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 4,
+      "ingredients": [
+        {
+          "name": "【蓝图】炼狱指环",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "雷玉",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之魂",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩铁矿",
+          "quantity": "64",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之眼",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之爪",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "0ca9eae7-66d4-4a92-a648-532a496e9468",
+      "name": "幽暗残响",
+      "category": "饰品制作",
+      "price": "2500砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 4,
+      "ingredients": [
+        {
+          "name": "【蓝图】幽暗残响",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "海绵质水囊",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之魂",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩铁矿",
+          "quantity": "64",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之眼",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之爪",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "80a6dc6b-8d78-4cf9-949f-2db4105ef332",
+      "name": "炼狱吊坠",
+      "category": "饰品制作",
+      "price": "2500砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 4,
+      "ingredients": [
+        {
+          "name": "【蓝图】炼狱吊坠",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "海绵质水囊",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之魂",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩铁矿",
+          "quantity": "64",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之眼",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之爪",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "a6b34b75-0ffb-4784-9dce-2a1abc5500b8",
+      "name": "烛之泪",
+      "category": "饰品制作",
+      "price": "2500砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 4,
+      "ingredients": [
+        {
+          "name": "【蓝图】烛之泪",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "海绵质水囊",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之魂",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩铁矿",
+          "quantity": "64",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之眼",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "贪欲恶魔之爪",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "6f4c4520-9012-4536-8a9e-eb7340c02941",
+      "name": "收割者",
+      "category": "饰品制作",
+      "price": "20000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 16,
+      "ingredients": [
+        {
+          "name": "【蓝图】收割者",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "幽魂骑士之心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "古代琥珀",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "亡魂之骨",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "亡魂之泪",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "ecab1941-2a11-49fb-830a-143086e43f10",
+      "name": "往昔枷锁",
+      "category": "饰品制作",
+      "price": "20000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 16,
+      "ingredients": [
+        {
+          "name": "【蓝图】往昔枷锁",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "幽魂骑士之心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "古代琥珀",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "亡魂之骨",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "亡魂之泪",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "6f725566-1d10-4521-b6b2-5e5c8a71240e",
+      "name": "消逝的勇气",
+      "category": "饰品制作",
+      "price": "20000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 16,
+      "ingredients": [
+        {
+          "name": "【蓝图】消逝的勇气",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "幽魂骑士之心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "古代琥珀",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "亡魂之骨",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "亡魂之泪",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "f70e77cf-da84-4d97-bc74-d6ec04d93d8a",
+      "name": "双生幽影",
+      "category": "饰品制作",
+      "price": "20000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 16,
+      "ingredients": [
+        {
+          "name": "【蓝图】双生幽影",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "幽魂骑士之心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "古代琥珀",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "亡魂之骨",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "亡魂之泪",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "7501d61f-8cb3-4714-b4f4-22fd4f892d2a",
+      "name": "诅咒之影",
+      "category": "饰品制作",
+      "price": "20000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 16,
+      "ingredients": [
+        {
+          "name": "【蓝图】诅咒之影",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "黑雾碎片",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "古代琥珀",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "e1621e5e-5f5b-452e-a408-fc3afd77b1d6",
+      "name": "禁忌之灵",
+      "category": "饰品制作",
+      "price": "20000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 16,
+      "ingredients": [
+        {
+          "name": "【蓝图】禁忌之灵",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "黑雾碎片",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "古代琥珀",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "bba51d96-17fb-4801-90e4-f2bdfa85a7dc",
+      "name": "岩眠之戒",
+      "category": "饰品制作",
+      "price": "30000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 24,
+      "ingredients": [
+        {
+          "name": "【蓝图】岩眠之戒",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "息石之核",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "狂雷核心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩峰龙的壳",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "沉岩之鳞",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "0f8a0c84-a95d-4ecb-9e0c-827d3161df58",
+      "name": "岩息之链",
+      "category": "饰品制作",
+      "price": "30000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 24,
+      "ingredients": [
+        {
+          "name": "【蓝图】岩息之链",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "息石之核",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "狂雷核心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩峰龙的壳",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "沉岩之鳞",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "3dd0f649-3c07-4d61-8d2f-3422f4699c75",
+      "name": "磐息守护",
+      "category": "饰品制作",
+      "price": "30000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 24,
+      "ingredients": [
+        {
+          "name": "【蓝图】磐息守护",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "息石之核",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "狂雷核心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩峰龙的壳",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "沉岩之鳞",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "2bcabb5f-b293-47ee-bce8-53c82e0758a8",
+      "name": "尘谧之语",
+      "category": "饰品制作",
+      "price": "30000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 24,
+      "ingredients": [
+        {
+          "name": "【蓝图】尘谧之语",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "息石之核",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "狂雷核心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩峰龙的壳",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "沉岩之鳞",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "1477dc3c-0e30-47aa-8ef3-72e9fe5987cd",
+      "name": "殁魂之链",
+      "category": "饰品制作",
+      "price": "30000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 24,
+      "ingredients": [
+        {
+          "name": "【蓝图】殁魂之链",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "罗刹之核",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "狂雷核心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "充能钢锭",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "762ccebf-1e38-4adf-854e-fc4fec22d036",
+      "name": "噬咒之环",
+      "category": "饰品制作",
+      "price": "30000砂金",
+      "description": "可在铁匠处制作的饰品配方。",
+      "note": "",
+      "imageFile": "",
+      "containsMagicEssence": true,
+      "magicEssenceTier": "上级",
+      "magicEssenceQuantity": 24,
+      "ingredients": [
+        {
+          "name": "【蓝图】噬咒之环",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "罗刹之核",
+          "quantity": "2",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "狂雷核心",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "充能钢锭",
+          "quantity": "32",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "533acd59-0523-45b3-9c2e-539f8ec960c8",
+      "name": "骸骨腰带/护手",
+      "category": "腰带/护手制作",
+      "price": "500砂金",
+      "description": "可在铁匠处制作的腰带与护手配方。",
+      "note": "该配方同时对应同系列腰带与护手。",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "墨塔斯的巨大骸骨",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "墨塔斯的金刚甲片",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩砂木",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "暗铁钢锭",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "a3a4607d-1fcb-48c5-add8-d40ebe35da79",
+      "name": "血渊腰带/护手",
+      "category": "腰带/护手制作",
+      "price": "1500砂金",
+      "description": "可在铁匠处制作的腰带与护手配方。",
+      "note": "该配方同时对应同系列腰带与护手。",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "天灾结核",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "斯波尔之心",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩曜黑木",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "暗铁钢锭",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "cd16c9e9-3029-43b7-bc20-c51fa96695b0",
+      "name": "百骸腰带/护手",
+      "category": "腰带/护手制作",
+      "price": "2250砂金",
+      "description": "可在铁匠处制作的腰带与护手配方。",
+      "note": "该配方同时对应同系列腰带与护手。",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "芙蕾莉亚的泪滴",
+          "quantity": "1",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "完美人偶的关节",
+          "quantity": "16",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩曜黑木",
+          "quantity": "40",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "df4cb173-039c-4e59-bee2-273bf358d8ad",
+      "name": "灾厄腰带/护手",
+      "category": "腰带/护手制作",
+      "price": "1500砂金",
+      "description": "可在铁匠处制作的腰带与护手配方。",
+      "note": "该配方同时对应同系列腰带与护手。",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "破碎的诅咒之源",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "死灵魔法气息",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩砂木",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "bde64add-6048-4c11-b18c-865994794d3a",
+      "name": "幽魂腰带/护手",
+      "category": "腰带/护手制作",
+      "price": "5000砂金",
+      "description": "可在铁匠处制作的腰带与护手配方。",
+      "note": "该配方同时对应同系列腰带与护手。",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "亡魂之骨",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "亡魂之泪",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "魔晶矿",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "efae52eb-eaf3-4145-9a5b-604b9d8498cf",
+      "name": "天灾腰带/护手",
+      "category": "腰带/护手制作",
+      "price": "5000砂金",
+      "description": "可在铁匠处制作的腰带与护手配方。",
+      "note": "该配方同时对应同系列腰带与护手。",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "破碎的罗刹之眼",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "罗刹之魄",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "充能钢锭",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "岩曜黑木",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    },
+    {
+      "id": "0bd592e2-caac-4c8a-86f9-603addfd6353",
+      "name": "古藤腰带/护手",
+      "category": "腰带/护手制作",
+      "price": "7500砂金",
+      "description": "可在铁匠处制作的腰带与护手配方。",
+      "note": "该配方同时对应同系列腰带与护手。",
+      "imageFile": "",
+      "containsMagicEssence": false,
+      "magicEssenceTier": "",
+      "magicEssenceQuantity": 0,
+      "ingredients": [
+        {
+          "name": "破碎的玄木核心",
+          "quantity": "8",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "玄木碎晶",
+          "quantity": "20",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        },
+        {
+          "name": "树刚之金",
+          "quantity": "40",
+          "description": "锻造所需材料。",
+          "imageFile": ""
+        }
+      ],
+      "isCustom": false
+    }
+  ],
+  "materials": [
+    {
+      "id": "d0084657-8da5-4353-9284-d04ed550aa2a",
+      "name": "阿特拉斯沙",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "5a6f679a-b87f-40f2-994e-562e4b24e1e5",
+      "name": "暗铁碎片",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "4656897b-a8fd-4a97-88ed-fdd2d25536e0",
+      "name": "白桦木",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "白桦木.png",
+      "isCustom": false
+    },
+    {
+      "id": "e8a2bdc6-12a9-47ee-9d76-0d56bdae4e8c",
+      "name": "半精灵泉水",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "半精灵泉水.png",
+      "isCustom": false
+    },
+    {
+      "id": "6b935d45-370a-4d6e-9dc7-b9bd488f8dd6",
+      "name": "冰结晶器官",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "06de2a50-88cf-4a78-8382-fc49c9e65d63",
+      "name": "冰晶石",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "cdee059b-52b6-4943-bda5-04dfd6840963",
+      "name": "冰晶铁矿",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "c8c8d10d-73db-489e-ba7b-f00d68f324dc",
+      "name": "波德尔的甲壳",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "db03557a-deff-4a9b-8e76-574211fcd5de",
+      "name": "不熄的恶灵之火",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "a44f6495-46ca-4bb1-acb0-70645e5ba429",
+      "name": "不朽骨粉",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "d99b1bbe-d49e-4158-8b8d-be5c74b6816a",
+      "name": "潮汐鳞片",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "潮汐鳞片.png",
+      "isCustom": false
+    },
+    {
+      "id": "839a90ed-61fa-40fa-bb6e-455fa930d336",
+      "name": "潮汐碎片",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "ee1f7301-4cd2-4334-96ff-fd3ccd1c3368",
+      "name": "沉岩之鳞",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "38aec06a-321b-4d22-9b98-93b3e39a3c5a",
+      "name": "传承宝珠",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "7ae8120b-69e1-45ea-b3f0-f6da2c787303",
+      "name": "磁铁粉",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "磁铁粉.png",
+      "isCustom": false
+    },
+    {
+      "id": "1e1f7c14-d6a1-4006-9321-92d9629c74de",
+      "name": "地狱之眼",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "e4d3cbaf-afee-4b72-b486-2d8190eafbe6",
+      "name": "洞穴蛛丝",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "洞穴蛛丝.png",
+      "isCustom": false
+    },
+    {
+      "id": "2f3cbc9d-a730-414f-84b4-7e3922da2109",
+      "name": "毒噬龙的毒血",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "毒噬龙的毒血.png",
+      "isCustom": false
+    },
+    {
+      "id": "58b60244-9cee-4f91-9c1d-ef5cb9220b51",
+      "name": "毒噬龙的月牙骨",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "7c56594c-7416-411f-b8df-ded3c1f23d0b",
+      "name": "毒之以太",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "d34b7f28-e089-446b-9b25-3679cac55a81",
+      "name": "噩梦粉尘",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "e2383a3e-d480-4daa-a809-2e603211b19a",
+      "name": "恩佐的钢爪",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "7418d3a0-9a5d-4ec1-94da-c2d9c761c613",
+      "name": "风暴兽的霜耳",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "9782626c-9e6c-42ce-bef5-11544606dbe0",
+      "name": "芙蕾莉亚的泪滴",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "27e92275-a9c1-4686-b000-644c25a2a872",
+      "name": "浮石核心",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "310a36fe-91a9-4990-a019-5fdabb74bb55",
+      "name": "浮石碎块",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "7b72ac92-7a33-4128-8407-5649df26903a",
+      "name": "腐化魔法树根",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "9cfbac4d-ac6a-4417-87fc-ba78446ffedf",
+      "name": "富集聚合物",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "富集聚合物.png",
+      "isCustom": false
+    },
+    {
+      "id": "c066e99f-4785-4e6b-8b8d-c1a109e03a31",
+      "name": "钢爪兽的毛皮",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "09fc6837-93f3-41bc-a080-630dab2e88d5",
+      "name": "高原羊的角",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "dbd22e6d-9ba2-4f5d-9e57-257991cd518d",
+      "name": "高原羊毛",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "f40b0c45-f2ba-47cd-8fed-b5deaf7394c0",
+      "name": "古代琥珀",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "cb6a03c7-2b9d-4b28-8992-3873413ee6d7",
+      "name": "古代黄金碎片",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "13ece285-f369-4f3e-a678-ea75886505fe",
+      "name": "光磷石",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "7ee2783f-5331-4b44-a45d-04636f4ff41e",
+      "name": "鬼影草",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "鬼影草.png",
+      "isCustom": false
+    },
+    {
+      "id": "861354c8-e9dc-42d1-b80a-47acc0e0064d",
+      "name": "海妖之心",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "海妖之心.png",
+      "isCustom": false
+    },
+    {
+      "id": "b81fc1bb-d99f-45be-9d59-8a4ca99919e6",
+      "name": "寒铁",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "daf52773-c0d2-4f83-a042-d3688ce2086c",
+      "name": "黑魔之种",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "1cfc280f-89ae-4da3-a2e9-99aa160b474d",
+      "name": "黑雾碎片",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "3484230f-749a-44c6-a92a-af68031774b1",
+      "name": "虹之影",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "8817d939-6a9e-496e-b79f-8aabf49607b0",
+      "name": "唤潮石",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "唤潮石.png",
+      "isCustom": false
+    },
+    {
+      "id": "a96701f1-eaed-4c98-b394-90c4de694deb",
+      "name": "黄铁矿",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "519919b6-a7b7-4d03-bc26-c82996ffe5b3",
+      "name": "灰铁",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "e55cf366-e028-4e1e-b1fb-687f5263c35c",
+      "name": "火结晶器官",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "eb4dc0d4-a5e3-4ef9-9f84-621c37e51f44",
+      "name": "火龙涎",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "火龙涎.png",
+      "isCustom": false
+    },
+    {
+      "id": "9f4c2599-7437-4041-a690-a480fef2c69b",
+      "name": "火龙之心",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "b36ba65d-6d67-4971-b3f9-c1bda39e6576",
+      "name": "火焰粉尘",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "d6ff0418-4c53-41b5-8125-6c44adb94510",
+      "name": "汲水兽的厚质壳",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "1a385a21-b4b4-45ea-a06f-b371dc0d314a",
+      "name": "焦木",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "3ea5970d-789f-47f7-bae6-78fd9a66d5c8",
+      "name": "晶铁矿",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "f648c56d-31a1-4dc6-89a3-d732eb45de7d",
+      "name": "精纯灰铁",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "800e2976-65f3-486d-afc1-b2eabe1200e1",
+      "name": "巨型蛞蝓的粘液",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "7a865d5a-88f1-40cc-8fb5-ef8bcfac61d4",
+      "name": "考克莱丝之鳞",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "d4e28292-2bac-4e4c-8ab9-5c8dd04a97e5",
+      "name": "枯玄木",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "4c76fb09-8408-4b57-b1fc-d6a02937c47a",
+      "name": "狂雷核心",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "2a4108da-41a3-4ef4-bf52-80729383b7eb",
+      "name": "拉纳克的利爪",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "89449f1b-8d24-4eab-a8b7-4d2d0cb39ab5",
+      "name": "烈火之羽",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "b0d162c1-ce91-4ab6-9d3f-89f0ea4a14d6",
+      "name": "灵魂烈焰",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "灵魂烈焰.png",
+      "isCustom": false
+    },
+    {
+      "id": "f7f8f70b-54c6-45ef-8865-000d720d628a",
+      "name": "流沙木",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "bf0c7948-48d3-451f-afb4-0429987294f0",
+      "name": "罗刹之核",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "dde04e36-e5cb-4868-bd5c-636a9aaa5316",
+      "name": "罗刹之核碎片",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "27872250-d248-4570-baea-3415c50bfb15",
+      "name": "罗刹之魄",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "507852b4-b14d-4706-a701-6d79fd46a3fc",
+      "name": "米诺陶的皮",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "51e2417f-d26f-427a-82f8-e088a218e575",
+      "name": "魔法溶熔浆",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "7b6b6089-6183-4ebb-8393-c870122bb136",
+      "name": "魔法树脂",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "11403d2d-442c-45a3-9624-b2d77933cafc",
+      "name": "墨塔斯的金刚甲片",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "1e938933-37b1-4850-88a4-3150a2f597f2",
+      "name": "墨塔斯的巨大骸骨",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "b3232294-0c79-4826-b106-800e4a6104a2",
+      "name": "木魔果",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "木魔果.png",
+      "isCustom": false
+    },
+    {
+      "id": "31403bda-edcb-4645-914c-610aa0d5ba71",
+      "name": "凝华以太",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "048d4769-ae3f-43d4-a50b-abcd26b86265",
+      "name": "凝结的暗影精华",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "5dac3291-6d53-41a8-88da-50d37cd3b471",
+      "name": "破碎的罗刹之眼",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "04a40d01-7753-40b4-9aa0-1fffd57f1d9a",
+      "name": "破碎的权柄",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "3397548c-78a6-45b2-a180-550169963ac5",
+      "name": "破碎的玄木核心",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "d0077826-5912-4603-a010-a3854a9cb377",
+      "name": "破碎的诅咒之源",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "f9df4b4e-5b70-4983-8d7b-dac9d4ed3e80",
+      "name": "普亚斯的魔法藤条",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "普亚斯的魔法藤条.png",
+      "isCustom": false
+    },
+    {
+      "id": "d3660345-0179-4079-8735-890f5e8351a4",
+      "name": "普亚斯的魔法枝干",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "普亚斯的魔法枝干.png",
+      "isCustom": false
+    },
+    {
+      "id": "a3bf3ed1-d0ee-4660-9a4f-a97db9f52965",
+      "name": "青蚀木",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "a0ff17ac-a84e-483c-8982-3e71766fdee8",
+      "name": "山丘灵气",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "4857ca29-65ae-44bb-8bb2-2c7d9280fc16",
+      "name": "深海触须",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "深海触须.png",
+      "isCustom": false
+    },
+    {
+      "id": "d361bcd1-2bfd-4292-83d7-b7cf4463b8fb",
+      "name": "蚀刻龙牙",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "8666eb61-2cf6-4e50-99d6-1019f239d884",
+      "name": "史莱姆变色油墨",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "80d13868-1895-4ad7-b6b6-b6921babdf93",
+      "name": "试炼铁矿",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "f82c2847-a6e0-4a82-8aa6-42b9e7f95a14",
+      "name": "受诅咒的恶灵之心",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "c71032dc-bd2f-4ed3-928f-f177460f177d",
+      "name": "霜龙利爪",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "c3c66cbe-9f8f-4159-8dc6-69a3b0505b85",
+      "name": "霜龙鳞片",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "8fdf69ed-ecc8-477c-b691-621ecb2cdbba",
+      "name": "霜龙逆鳞",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "ff8fa246-5c65-4bd8-b09f-52880e08f271",
+      "name": "霜龙硬制皮",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "5df7eb28-1127-4ef3-91d1-f639ec5917c6",
+      "name": "霜龙重尾",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "686f7b7d-9689-4e76-86b7-4c7f11ae4ae0",
+      "name": "斯波尔之骨",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "a871d80b-cbde-46de-b7af-873965ab75b2",
+      "name": "斯波尔之心",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "bc0c9565-d261-4e56-ac7d-6c7b6662c2ab",
+      "name": "斯伯努科的利牙",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "5279111c-4954-4ba7-b100-528ed3b0ef8d",
+      "name": "斯伯努科的丝",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "a1dc46bc-8a9b-4cdb-90d3-04669fa60a42",
+      "name": "斯伯努科的外骨骼",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "62dfc084-8f55-41e3-a153-0125c611e4a3",
+      "name": "斯伯努克的利齿",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "a82158df-f77d-46bf-bad5-373e06c5b0b5",
+      "name": "斯伯努克的丝",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "5bbdc118-a650-473c-9c14-756925603ae4",
+      "name": "斯伯努克的外骨骼",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "19264e6f-5d02-4203-aa85-ad3b068217c9",
+      "name": "死灵魔法气息",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "5c60f142-13ce-4e95-9602-37e70633fba4",
+      "name": "损坏的埃瑞拉沙漏",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "fc1cdb1a-4a0f-409a-b548-766b6c6b65c8",
+      "name": "索拉斯的鳞片",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "53189ee2-5928-45ff-a56d-98a4ab4d32da",
+      "name": "索拉斯的能量宝石",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "282aa30a-2cd6-47e5-831a-93fa240831c9",
+      "name": "钛晶矿",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "ba54bdaf-62ee-49b7-a59f-b781b979fb08",
+      "name": "贪欲恶魔之魂",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "97d81733-8fd5-4197-a75f-1f9190616ffc",
+      "name": "贪欲恶魔之眼",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "261fd369-a702-4d80-87b8-83d1d91b7c24",
+      "name": "贪欲恶魔之爪",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "7c218752-c28e-418c-8351-c0dc9642e301",
+      "name": "天堂之眼",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "33bcc9a6-8b87-4655-8a77-19a55c051bcb",
+      "name": "天灾结核",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "31584d5f-aff5-40c5-aa2a-29c21fa5eb7a",
+      "name": "天灾之砂",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "0d444599-6599-44c1-8623-807f6dbe0346",
+      "name": "完美人偶的关节",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "f6ed5497-e716-4334-a63b-c4844442a6a0",
+      "name": "亡魂之骨",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "7e0b159c-53a0-4d5b-ace4-2a3abb8df973",
+      "name": "亡魂之泪",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "567a6bdd-53b2-40aa-87ab-be326a7097aa",
+      "name": "威卡德的具翅",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "08a4790a-2b1c-4709-9631-b11072c635d8",
+      "name": "温迪戈之角",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "f087dd21-1a88-40d3-97d0-380991de2de3",
+      "name": "污染淤泥",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "污染淤泥.png",
+      "isCustom": false
+    },
+    {
+      "id": "b5b99367-ff21-4b8a-9a0f-9baa0c6db9dd",
+      "name": "污染之核",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "97b6ed7e-3de6-49b2-a07f-ecf0b06c174d",
+      "name": "息石之核",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "7ddbd726-8af8-4f99-bd17-f19d3e0e6175",
+      "name": "星火花蜜",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "星火花蜜.png",
+      "isCustom": false
+    },
+    {
+      "id": "e4dcfb26-ab6e-4883-af78-5b12169da9ce",
+      "name": "玄木碎晶",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "3a342b6b-51cb-446c-8055-cbb31dd6d412",
+      "name": "雪怪的厚皮毛",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "e9a5691e-0b3c-49e9-8745-3f9c47ee84a3",
+      "name": "雪怪的坚锥骨",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "ff59f07c-7144-45e7-893e-b473f8844333",
+      "name": "雪怪的毛皮",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "9d0cec4a-59f9-440c-8883-627e4d01b39c",
+      "name": "雪怪的尾椎骨",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "08aef4ab-5205-433d-8936-2dab41f7d530",
+      "name": "雪之精华",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "雪之精华.png",
+      "isCustom": false
+    },
+    {
+      "id": "88acd245-0289-40a6-ba9f-fe6a28198501",
+      "name": "岩峰龙的壳",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "c280e6bc-ead6-4d98-b528-7703b8c96343",
+      "name": "岩钢",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "2d546d70-1252-49b5-8438-d96afd15ddaa",
+      "name": "岩钢兽的壳",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "6289478f-a6a8-4110-a735-390cb6c09be2",
+      "name": "岩脊兽的厚霜壳",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "2471afd8-58a8-441c-9c45-a6b45747c370",
+      "name": "岩脊兽的壳",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "a21ff0be-b4f2-47c5-83e9-952c7a03e47c",
+      "name": "岩脊兽的霜壳",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "岩脊兽的霜壳.png",
+      "isCustom": false
+    },
+    {
+      "id": "eaf9e13c-1827-4783-81e8-eda4bdaa5c5e",
+      "name": "岩木",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "0dc81dfb-d122-40fb-9410-4f5c873ee3ac",
+      "name": "岩铁矿",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "ca5beceb-33fb-4d9a-a403-d5b853f2f547",
+      "name": "岩曜黑木",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "72a802e5-0914-4960-a9c0-15ea8cd0d05a",
+      "name": "野猪的利牙",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "bbbef1f0-8169-4b9d-bc89-b211044614f9",
+      "name": "野猪的皮",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "525b668a-e8aa-4611-ac95-f01d540f9aea",
+      "name": "野猪的锐牙",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "fa2623a7-5819-4219-b272-b20556fcf8cd",
+      "name": "野猪的硬纸皮",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "c6fb284d-3174-4f06-9d1f-27c8f3b55855",
+      "name": "野猪牙",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "759813cc-5619-41f9-af01-e6dd230f7dd5",
+      "name": "易燃树根",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "92c9c3a8-c523-46ed-8e26-7881e97682fd",
+      "name": "逸散的天灾气息",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "910bb4dc-60dc-4311-9e4d-d768afc3b8de",
+      "name": "幽魂骑士之心",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "62c651f1-72ac-433f-8389-b14fce657185",
+      "name": "原初之金",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "",
+      "isCustom": false
+    },
+    {
+      "id": "897eae4c-6441-4f37-874b-f0f534d784ea",
+      "name": "诅咒能量",
+      "description": "基础锻造材料，可通过采集、怪物掉落或商人获取，也可在材料库中继续扩展。",
+      "imageFile": "诅咒能量.png",
+      "isCustom": false
+    }
+  ]
+}

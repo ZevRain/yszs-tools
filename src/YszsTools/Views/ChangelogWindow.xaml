@@ -34,9 +34,27 @@
                         <StackPanel>
                             <StackPanel Orientation="Horizontal">
                                 <Border Style="{StaticResource AccentChipStyle}">
-                                    <TextBlock Text="v0.5.0" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}"/>
+                                    <TextBlock Text="v0.6.0" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}"/>
                                 </Border>
-                                <TextBlock Text="当前版本 · 扩展包" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
+                                <TextBlock Text="当前版本 · 图鉴锻造" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
+                            </StackPanel>
+                            <TextBlock FontSize="13" Foreground="{DynamicResource TextPrimaryBrush}" TextWrapping="Wrap" LineHeight="22" Margin="0,10,0,0">
+                                • 新增「图鉴」多栏目模块：当前开放「锻造」栏目，后续可继续添加纹章等栏目<LineBreak/>
+                                • 锻造栏目内置 Wiki 的 116 条锻造、材料、武器、防具、饰品和腰带/护手配方<LineBreak/>
+                                • 自定义锻造配方支持图片、介绍、价格、材料数量与编辑删除<LineBreak/>
+                                • 配方可独立选择是否含魔素，并显示最下级等价、材料金与向下取整的解构手续费<LineBreak/>
+                                • 内置 141 种初级材料库，可在材料库中新增、修改介绍与图片，并在配方编辑器下拉选取
+                            </TextBlock>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource CardBorderStyle}" Padding="16" Margin="0,0,0,12">
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <Border Style="{StaticResource ChipStyle}" Padding="10,3">
+                                    <TextBlock Text="v0.5.0" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                                </Border>
+                                <TextBlock Text="扩展包" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
                             </StackPanel>
                             <TextBlock FontSize="13" Foreground="{DynamicResource TextPrimaryBrush}" TextWrapping="Wrap" LineHeight="22" Margin="0,10,0,0">
                                 • 新增声明式扩展包机制：把 .yszext 或 .json 文件放入 extensions 目录即可新增栏目<LineBreak/>

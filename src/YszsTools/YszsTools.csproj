@@ -13,6 +13,7 @@
 
   <ItemGroup>
     <EmbeddedResource Include="Resources\brew-seed.json" />
+    <EmbeddedResource Include="Resources\forge-seed.json" />
     <Content Include="Assets\RecipeIcons\**\*.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>

@@ -29,6 +29,9 @@
                     <TextBlock Text="期望计算" FontSize="12" Foreground="{DynamicResource TextSecondaryBrush}"/>
                 </Border>
                 <Border Style="{StaticResource ChipStyle}" Padding="12,5" Margin="8,0,0,0">
+                    <TextBlock Text="装备图鉴" FontSize="12" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                </Border>
+                <Border Style="{StaticResource ChipStyle}" Padding="12,5" Margin="8,0,0,0">
                     <TextBlock Text="日志分析" FontSize="12" Foreground="{DynamicResource TextSecondaryBrush}"/>
                 </Border>
                 <Border Style="{StaticResource ChipStyle}" Padding="12,5" Margin="8,0,0,0">
