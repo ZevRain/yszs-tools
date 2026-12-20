@@ -116,10 +116,24 @@
                                               Margin="0,6,0,0"/>
                                 </StackPanel>
                                 <StackPanel Grid.Column="1" Margin="12,0,0,0">
-                                    <TextBlock Text="锻造价格" Style="{StaticResource FieldLabelStyle}"/>
-                                    <TextBox x:Name="PriceBox"
-                                             Style="{StaticResource SearchTextBoxStyle}"
-                                             Margin="0,6,0,0"/>
+                                    <TextBlock Text="锻造价格（数字）" Style="{StaticResource FieldLabelStyle}"/>
+                                    <Grid Margin="0,6,0,0">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="96"/>
+                                        </Grid.ColumnDefinitions>
+                                        <TextBox x:Name="PriceBox"
+                                                 Grid.Column="0"
+                                                 Style="{StaticResource SearchTextBoxStyle}"
+                                                 MaxLength="12"
+                                                 TextChanged="PriceBox_TextChanged"
+                                                 AutomationProperties.Name="锻造价格数字"/>
+                                        <ComboBox x:Name="PriceCurrencyBox"
+                                                  Grid.Column="1"
+                                                  Style="{StaticResource SearchComboBoxStyle}"
+                                                  Margin="8,0,0,0"
+                                                  AutomationProperties.Name="锻造价格货币"/>
+                                    </Grid>
                                 </StackPanel>
                             </Grid>
 

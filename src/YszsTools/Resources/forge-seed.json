@@ -5,7 +5,6 @@
       "id": "8788919d-1fd9-425d-8a86-fa13bfcc5871",
       "name": "初级强化石",
       "category": "强化石",
-      "price": "20赫勒",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -20,13 +19,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "c2f28e75-e2ba-4d59-8cf5-b41804f07cc0",
       "name": "高阶强化石[一阶](1-6级)",
       "category": "强化石",
-      "price": "50赫勒",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -59,13 +59,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "50",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "58c7fa3f-61af-4b38-a441-f87cc3bf782e",
       "name": "高阶强化石[二阶](7-12级)",
       "category": "强化石",
-      "price": "60赫勒",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -80,13 +81,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "60",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "27659073-91d7-4e94-8cd8-f3e0c34086df",
       "name": "史诗魔魂石[10级]",
       "category": "强化石",
-      "price": "100赫勒",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -125,13 +127,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "100",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "b376533a-3dda-4355-8c31-c99d81452d15",
       "name": "史诗魔魂石[15级]",
       "category": "强化石",
-      "price": "500赫勒",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -164,13 +167,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "500",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "ff0ac9ba-2602-40e2-a6d4-e8a83ac051d9",
       "name": "史诗魔魂石[21级]",
       "category": "强化石",
-      "price": "1000赫勒",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -185,13 +189,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "9c65c330-7f43-4688-bb5d-b548116ba7ab",
       "name": "传说魔魂石[21级]",
       "category": "强化石",
-      "price": "2500赫勒",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -218,13 +223,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "2500",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "eccfe712-a61b-4f0b-9b5c-f31294a81738",
       "name": "史诗魔魂石[25/27级]",
       "category": "强化石",
-      "price": "50砂金/乌金",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -251,13 +257,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "50",
+      "priceCurrency": "乌金"
     },
     {
       "id": "c8b8b46d-da07-46c7-b79e-73d5fa04770a",
       "name": "传说魔魂石[25/27级]",
       "category": "强化石",
-      "price": "200砂金/乌金",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -284,13 +291,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "乌金"
     },
     {
       "id": "91523332-04c1-4e12-ba85-709bc30a43ee",
       "name": "史诗魔魂石[28/30级]",
       "category": "强化石",
-      "price": "100砂金/乌金",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -317,13 +325,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "100",
+      "priceCurrency": "乌金"
     },
     {
       "id": "81715352-ab78-4c5f-aabe-2a9b20ae925f",
       "name": "传说魔魂石[28/30级]",
       "category": "强化石",
-      "price": "500砂金/乌金",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -350,13 +359,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "f35ce360-6d41-466f-9be5-f0dc8395db79",
       "name": "史诗魔魂石[32/33级]",
       "category": "强化石",
-      "price": "200砂金/乌金",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -377,13 +387,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "乌金"
     },
     {
       "id": "a7049705-7ac5-4701-9213-8c6a37938ce5",
       "name": "传说魔魂石[32/33级]",
       "category": "强化石",
-      "price": "1000砂金/乌金",
       "description": "用于装备强化的消耗材料。",
       "note": "",
       "imageFile": "",
@@ -404,13 +415,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "a638f4e7-2ddf-4b23-9520-fb054e7a8f6d",
       "name": "寒烈精铁",
       "category": "进阶材料",
-      "price": "150赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -431,13 +443,14 @@
           "imageFile": "雪之精华.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "150",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "dd286db8-5dd3-4e61-9315-c6fad03a59ef",
       "name": "冰晶原铁",
       "category": "进阶材料",
-      "price": "400赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -470,13 +483,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "400",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "386ba4d2-f0cf-42b6-8873-adafe584744b",
       "name": "碧蓝结晶",
       "category": "进阶材料",
-      "price": "3000赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -497,13 +511,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "3000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "c394c2af-06cd-4d73-b5bb-2c8a51f4476a",
       "name": "雪怪的坚椎骨",
       "category": "进阶材料",
-      "price": "200赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -518,13 +533,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "88aa0d47-9e38-486d-a1cd-224722175d05",
       "name": "雪怪的厚毛皮",
       "category": "进阶材料",
-      "price": "200赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -539,13 +555,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "44573989-15fc-45c0-ada6-fbfa101885bc",
       "name": "岩脊兽的重霜壳",
       "category": "进阶材料",
-      "price": "200赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -560,13 +577,14 @@
           "imageFile": "岩脊兽的霜壳.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "617ffc67-ec84-4e53-a710-d2265f4059c5",
       "name": "黑山羊的绒皮",
       "category": "进阶材料",
-      "price": "200赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -581,13 +599,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "98ece235-f196-413f-a215-b24e05df1984",
       "name": "黑角",
       "category": "进阶材料",
-      "price": "500赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -602,13 +621,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "500",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "0261422c-36d9-4a28-b5e6-6736ddc0103b",
       "name": "上等鞣制皮",
       "category": "进阶材料",
-      "price": "400赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -623,13 +643,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "400",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "0e6d2b35-0017-476d-bf86-c7518f092d29",
       "name": "树魔之核",
       "category": "进阶材料",
-      "price": "50000赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -656,13 +677,14 @@
           "imageFile": "普亚斯的魔法藤条.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "50000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "d4f41747-e3dc-4457-8732-f9b9b755665d",
       "name": "陨钢",
       "category": "进阶材料",
-      "price": "500赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -689,13 +711,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "500",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "688d8b00-2fd2-406b-8cff-3195af00cdd2",
       "name": "梧桐木",
       "category": "进阶材料",
-      "price": "500赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -722,13 +745,14 @@
           "imageFile": "星火花蜜.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "500",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "38ac8662-2755-4774-a392-86b3a65efab2",
       "name": "火焰权柄",
       "category": "进阶材料",
-      "price": "20000赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -743,13 +767,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "aa7a0574-84db-4802-aab8-b613b79f3949",
       "name": "精灵泉水",
       "category": "进阶材料",
-      "price": "200赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -764,13 +789,14 @@
           "imageFile": "半精灵泉水.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "a94aca53-5162-4adb-8621-a3ffd5e14c1b",
       "name": "精纯的毒之以太",
       "category": "进阶材料",
-      "price": "150赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -809,13 +835,14 @@
           "imageFile": "毒噬龙的毒血.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "150",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "8c863967-5c2a-4889-9d67-bd3b4c0524af",
       "name": "钛晶",
       "category": "进阶材料",
-      "price": "250赫勒",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -842,13 +869,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "250",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "3b51b15b-1613-431a-a851-9a57a503f067",
       "name": "破碎的雷玉",
       "category": "进阶材料",
-      "price": "10砂金/乌金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -863,13 +891,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "10",
+      "priceCurrency": "乌金"
     },
     {
       "id": "4545abba-a5e3-4e1d-9f18-f193e977059d",
       "name": "海绵质结块",
       "category": "进阶材料",
-      "price": "10砂金/乌金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -884,13 +913,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "10",
+      "priceCurrency": "乌金"
     },
     {
       "id": "1c248579-3bbf-4e33-b41d-96d7f6950349",
       "name": "雷玉",
       "category": "进阶材料",
-      "price": "500砂金/乌金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -905,13 +935,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "e1746bc2-3d37-4695-9a36-75dfae16cba2",
       "name": "海绵质水囊",
       "category": "进阶材料",
-      "price": "500砂金/乌金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -926,13 +957,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "692117e0-0eea-4381-ab6a-6c12801aa056",
       "name": "岩砂木",
       "category": "进阶材料",
-      "price": "20砂金/乌金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -959,13 +991,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20",
+      "priceCurrency": "乌金"
     },
     {
       "id": "d890d5d9-ed67-4fec-bb77-abf96ab5064b",
       "name": "暗铁钢锭",
       "category": "进阶材料",
-      "price": "20砂金/乌金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -986,15 +1019,16 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20",
+      "priceCurrency": "乌金"
     },
     {
       "id": "b2d06577-8373-4321-8398-60d48ed4cd56",
       "name": "魔晶矿",
       "category": "进阶材料",
-      "price": "7500赫勒、50砂金/乌金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
-      "note": "",
+      "note": "Wiki 原价：7500赫勒、50砂金/乌金。",
       "imageFile": "",
       "containsMagicEssence": false,
       "magicEssenceTier": "",
@@ -1013,13 +1047,14 @@
           "imageFile": "诅咒能量.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "50",
+      "priceCurrency": "乌金"
     },
     {
       "id": "4d8b360b-1af7-40b8-aca1-4c1ee5858746",
       "name": "诅咒之源",
       "category": "进阶材料",
-      "price": "500砂金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -1034,13 +1069,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "1e7ce157-cd1a-4cdc-840d-98465a7f4ee2",
       "name": "岩耀黑木",
       "category": "进阶材料",
-      "price": "50砂金/乌金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -1067,13 +1103,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "50",
+      "priceCurrency": "乌金"
     },
     {
       "id": "f9c4f4f5-76af-4c64-be07-8b593a936129",
       "name": "充能钢锭",
       "category": "进阶材料",
-      "price": "50砂金/乌金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -1094,13 +1131,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "50",
+      "priceCurrency": "乌金"
     },
     {
       "id": "fc89a2d2-e26b-45a6-9d94-be1d33ea2b25",
       "name": "罗刹之眼",
       "category": "进阶材料",
-      "price": "500砂金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -1115,13 +1153,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "d74a1cb3-a042-4da1-bfe2-6922bafd268f",
       "name": "树刚之金",
       "category": "进阶材料",
-      "price": "100砂金/乌金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -1148,13 +1187,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "100",
+      "priceCurrency": "乌金"
     },
     {
       "id": "588e57bc-9b63-4bbc-bcca-cc4e0239c1c4",
       "name": "玄木核心",
       "category": "进阶材料",
-      "price": "1000砂金",
       "description": "用于高阶装备、图纸或强化石制作的进阶材料。",
       "note": "",
       "imageFile": "",
@@ -1169,13 +1209,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "242f321e-62c6-4af3-afbe-c5928871fd45",
       "name": "【蓝图】冰寒系列饰品",
       "category": "图纸制作",
-      "price": "1000赫勒",
       "description": "用于解锁对应系列装备锻造的蓝图。",
       "note": "",
       "imageFile": "",
@@ -1220,13 +1261,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "0db2cf46-8432-4599-93d8-b6b75aa0fa8a",
       "name": "【蓝图】焱祭系列装备",
       "category": "图纸制作",
-      "price": "10000赫勒",
       "description": "用于解锁对应系列装备锻造的蓝图。",
       "note": "",
       "imageFile": "",
@@ -1253,13 +1295,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "10000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "423c1e6a-d123-42a0-aeb4-da6635f67643",
       "name": "【蓝图】恶魔系列饰品",
       "category": "图纸制作",
-      "price": "100砂金",
       "description": "用于解锁对应系列装备锻造的蓝图。",
       "note": "",
       "imageFile": "",
@@ -1292,13 +1335,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "100",
+      "priceCurrency": "乌金"
     },
     {
       "id": "c21949b3-647f-4901-8007-5d0f920e0509",
       "name": "【蓝图】劫影系列装备",
       "category": "图纸制作",
-      "price": "100砂金",
       "description": "用于解锁对应系列装备锻造的蓝图。",
       "note": "",
       "imageFile": "",
@@ -1325,13 +1369,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "100",
+      "priceCurrency": "乌金"
     },
     {
       "id": "406de255-9a7a-4b9b-b0f9-7f2798b2053b",
       "name": "【蓝图】幽魂骑士系列饰品",
       "category": "图纸制作",
-      "price": "200砂金",
       "description": "用于解锁对应系列装备锻造的蓝图。",
       "note": "",
       "imageFile": "",
@@ -1358,13 +1403,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "乌金"
     },
     {
       "id": "16e633c9-968d-48b1-97f2-8fd89950377c",
       "name": "【蓝图】灾厄之影系列饰品",
       "category": "图纸制作",
-      "price": "200砂金",
       "description": "用于解锁对应系列装备锻造的蓝图。",
       "note": "",
       "imageFile": "",
@@ -1385,13 +1431,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "乌金"
     },
     {
       "id": "9a94c569-a73a-4ff9-ac2a-538fda12c967",
       "name": "【蓝图】天灾系列装备",
       "category": "图纸制作",
-      "price": "1200砂金",
       "description": "用于解锁对应系列装备锻造的蓝图。",
       "note": "",
       "imageFile": "",
@@ -1418,13 +1465,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1200",
+      "priceCurrency": "乌金"
     },
     {
       "id": "4a4dacf2-513a-48fc-8064-acb8fa0baa25",
       "name": "【蓝图】噬咒系列饰品",
       "category": "图纸制作",
-      "price": "1000砂金",
       "description": "用于解锁对应系列装备锻造的蓝图。",
       "note": "",
       "imageFile": "",
@@ -1445,13 +1493,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "25bf1f97-0a52-47d2-a271-dc10313cba4a",
       "name": "【蓝图】岩龙系列饰品",
       "category": "图纸制作",
-      "price": "1000砂金",
       "description": "用于解锁对应系列装备锻造的蓝图。",
       "note": "",
       "imageFile": "",
@@ -1478,13 +1527,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "a42c71cd-43e8-44d7-b0d1-008f5004093c",
       "name": "【蓝图】古藤系列装备",
       "category": "图纸制作",
-      "price": "2500砂金",
       "description": "用于解锁对应系列装备锻造的蓝图。",
       "note": "",
       "imageFile": "",
@@ -1517,13 +1567,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "2500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "af55e8c4-5dd7-453f-87a9-f55efa8e02c2",
       "name": "岩钢系列",
       "category": "武器锻造",
-      "price": "0赫勒",
       "description": "可在铁匠处锻造的武器系列配方。",
       "note": "",
       "imageFile": "",
@@ -1562,13 +1613,14 @@
           "imageFile": "白桦木.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "0",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "e4ea1dea-a40a-40fa-a6ef-6949c624ab36",
       "name": "网缚系列",
       "category": "武器锻造",
-      "price": "0赫勒",
       "description": "可在铁匠处锻造的武器系列配方。",
       "note": "",
       "imageFile": "",
@@ -1607,13 +1659,14 @@
           "imageFile": "磁铁粉.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "0",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "b590506f-edcd-457b-93ff-8064b8aa606f",
       "name": "山脉系列",
       "category": "武器锻造",
-      "price": "200赫勒",
       "description": "可在铁匠处锻造的武器系列配方。",
       "note": "",
       "imageFile": "",
@@ -1652,13 +1705,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "3115e3aa-68ea-4a81-8c75-2d9f9b7a81f7",
       "name": "哥布林系列",
       "category": "武器锻造",
-      "price": "2000赫勒",
       "description": "可在铁匠处锻造的武器系列配方。",
       "note": "",
       "imageFile": "",
@@ -1709,13 +1763,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "2000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "9feef22d-4b18-4907-b1f8-e992cd632772",
       "name": "海妖系列",
       "category": "武器锻造",
-      "price": "10000赫勒",
       "description": "可在铁匠处锻造的武器系列配方。",
       "note": "",
       "imageFile": "",
@@ -1748,13 +1803,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "10000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "30477298-54fb-4139-8bff-e0c4c355b9db",
       "name": "黑钢系列",
       "category": "武器锻造",
-      "price": "80000赫勒",
       "description": "可在铁匠处锻造的武器系列配方。",
       "note": "",
       "imageFile": "",
@@ -1799,13 +1855,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "80000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "b4ca92bb-84f4-45f0-a2a6-f39fa055e0f0",
       "name": "焱祭系列",
       "category": "武器锻造",
-      "price": "150000赫勒",
       "description": "可在铁匠处锻造的武器系列配方。",
       "note": "",
       "imageFile": "",
@@ -1856,13 +1913,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "150000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "98d00d6f-cdbd-44e5-8eb0-b3d0a3bd4067",
       "name": "骸骨系列",
       "category": "武器锻造",
-      "price": "2000砂金",
       "description": "可在铁匠处锻造的武器系列配方。",
       "note": "",
       "imageFile": "",
@@ -1907,13 +1965,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "2000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "a1456a9d-53dd-4b23-a6d7-37d90e9abb66",
       "name": "劫影系列",
       "category": "武器锻造",
-      "price": "5000砂金",
       "description": "可在铁匠处锻造的武器系列配方。",
       "note": "",
       "imageFile": "",
@@ -1958,13 +2017,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "5000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "b49d8c1f-297a-453d-a4ef-4ed84a2e11b1",
       "name": "天灾系列",
       "category": "武器锻造",
-      "price": "20000砂金",
       "description": "可在铁匠处锻造的武器系列配方。",
       "note": "",
       "imageFile": "",
@@ -2009,13 +2069,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "41474209-4890-4bec-8db6-a1cf411a97ef",
       "name": "古藤系列",
       "category": "武器锻造",
-      "price": "30000砂金",
       "description": "可在铁匠处锻造的武器系列配方。",
       "note": "",
       "imageFile": "",
@@ -2060,13 +2121,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "30000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "c7bffa51-70a9-4f5a-beb0-6efec6f8eaec",
       "name": "岩钢系列防具",
       "category": "副手/防具锻造",
-      "price": "0赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2105,13 +2167,14 @@
           "imageFile": "磁铁粉.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "0",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "120cc224-6326-45e7-9faa-dbe3f6e92eae",
       "name": "岩钢系列副手",
       "category": "副手/防具锻造",
-      "price": "0赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2150,13 +2213,14 @@
           "imageFile": "白桦木.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "0",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "45afbdb9-618f-4075-8102-a9a10e6a3436",
       "name": "网缚系列防具",
       "category": "副手/防具锻造",
-      "price": "0赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2195,13 +2259,14 @@
           "imageFile": "磁铁粉.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "0",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "10b022cb-db6a-4c6d-9dcb-de54180a3953",
       "name": "网缚系列副手",
       "category": "副手/防具锻造",
-      "price": "0赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2240,13 +2305,14 @@
           "imageFile": "磁铁粉.png"
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "0",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "e83f73ed-0ffd-425b-9595-05afb6971abc",
       "name": "山脉系列防具",
       "category": "副手/防具锻造",
-      "price": "500赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2285,13 +2351,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "500",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "7741dc53-5132-448e-9c9b-599bc8db2243",
       "name": "山脉系列副手",
       "category": "副手/防具锻造",
-      "price": "100赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2330,13 +2397,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "100",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "d3814f53-3ebf-4cf2-b9cb-f26d34f1bc25",
       "name": "哥布林系列防具",
       "category": "副手/防具锻造",
-      "price": "200赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2375,13 +2443,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "baeaba4f-53a8-48d1-bf0c-d06913f9bb1c",
       "name": "哥布林系列副手",
       "category": "副手/防具锻造",
-      "price": "200赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2426,13 +2495,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "200",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "e3dad7c1-3b0c-4d59-af60-ce02959595cb",
       "name": "海妖系列防具/副手",
       "category": "副手/防具锻造",
-      "price": "5000赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2465,13 +2535,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "5000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "9ce522ba-c467-4037-a0de-419e6031ddd4",
       "name": "黑钢系列防具/副手",
       "category": "副手/防具锻造",
-      "price": "20000赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2510,13 +2581,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "b1c1f94f-1a70-4a0c-9758-b1c43079453c",
       "name": "焱祭系列防具",
       "category": "副手/防具锻造",
-      "price": "75000赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2567,13 +2639,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "75000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "9114117c-76ef-4500-84c8-b79809d18756",
       "name": "焱祭系列副手",
       "category": "副手/防具锻造",
-      "price": "75000赫勒",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2624,13 +2697,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "75000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "fdd5e3ca-7642-465c-a8ab-2350678ed7fb",
       "name": "骸骨系列防具/副手",
       "category": "副手/防具锻造",
-      "price": "1000砂金",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2675,13 +2749,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "af730fa9-197b-4a88-a5c6-3bda0e629be2",
       "name": "劫影系列防具/副手",
       "category": "副手/防具锻造",
-      "price": "2500砂金",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2726,13 +2801,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "2500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "b15fb12f-ef30-4d2d-a257-8c7b3d4abaa5",
       "name": "天灾系列防具/副手",
       "category": "副手/防具锻造",
-      "price": "10000砂金",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2777,13 +2853,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "10000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "eb08a410-4db1-437d-8d24-c0154a72b6ac",
       "name": "古藤系列副手",
       "category": "副手/防具锻造",
-      "price": "15000砂金",
       "description": "可在铁匠处锻造的防具或副手单件配方。",
       "note": "",
       "imageFile": "",
@@ -2828,13 +2905,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "15000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "5a2bc35f-516d-47ca-8473-4badd5a9bf3c",
       "name": "黑山羊吊坠",
       "category": "饰品制作",
-      "price": "1000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -2867,13 +2945,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "174bc29a-4038-4830-bed8-73a42c10b71c",
       "name": "初雪",
       "category": "饰品制作",
-      "price": "1000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -2900,13 +2979,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "20f448f5-6649-4ee4-92b9-82c03e3b0b2e",
       "name": "终雪",
       "category": "饰品制作",
-      "price": "5000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -2933,13 +3013,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "5000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "4b0713ee-b43c-45cf-8668-8d156634f327",
       "name": "祭司头饰",
       "category": "饰品制作",
-      "price": "1000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -2966,13 +3047,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "243084d5-c70b-4845-bafc-eb027712d762",
       "name": "狂雷之章",
       "category": "饰品制作",
-      "price": "1000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -2999,13 +3081,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "077a07a9-db4c-410b-8eaa-e63a1ed805f8",
       "name": "浮石项链",
       "category": "饰品制作",
-      "price": "5000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3038,13 +3121,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "5000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "147055cd-12ae-4813-9145-4f781aa6dc82",
       "name": "浮石戒指",
       "category": "饰品制作",
-      "price": "5000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3077,13 +3161,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "5000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "00400e60-08f0-44e0-8533-ac4bc2820858",
       "name": "幽色幻想",
       "category": "饰品制作",
-      "price": "5000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3122,13 +3207,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "5000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "09cd888c-dc0e-4bd1-9f91-8ba36d40371c",
       "name": "地狱的嚎哭",
       "category": "饰品制作",
-      "price": "5000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3155,13 +3241,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "5000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "1a3c2589-52b2-4fe6-9e07-31db02d62301",
       "name": "天堂的回音",
       "category": "饰品制作",
-      "price": "5000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3188,13 +3275,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "5000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "a016e9b6-7b39-49b9-866d-6a47c5ba713e",
       "name": "寒潮降临之时",
       "category": "饰品制作",
-      "price": "20000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "Wiki 未标注魔素数量。",
       "imageFile": "",
@@ -3233,13 +3321,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "810bdeb6-3d51-4a2f-8eab-d428e553a1b1",
       "name": "永恒霜冻的回响",
       "category": "饰品制作",
-      "price": "20000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "Wiki 未标注魔素数量。",
       "imageFile": "",
@@ -3278,13 +3367,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "fbbd4fda-d1b6-4923-a309-901bf247f38c",
       "name": "冰寒的审判",
       "category": "饰品制作",
-      "price": "20000赫勒",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "Wiki 未标注魔素数量。",
       "imageFile": "",
@@ -3323,13 +3413,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "赫勒"
     },
     {
       "id": "e3fbf9e7-9a8c-430d-b1f9-868d75938e3b",
       "name": "埃瑞拉沙漏",
       "category": "饰品制作",
-      "price": "250砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3350,13 +3441,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "250",
+      "priceCurrency": "乌金"
     },
     {
       "id": "4f17eb49-6a4a-41b9-b3b4-be3d06e95d51",
       "name": "炼狱指环",
       "category": "饰品制作",
-      "price": "2500砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3401,13 +3493,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "2500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "0ca9eae7-66d4-4a92-a648-532a496e9468",
       "name": "幽暗残响",
       "category": "饰品制作",
-      "price": "2500砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3452,13 +3545,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "2500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "80a6dc6b-8d78-4cf9-949f-2db4105ef332",
       "name": "炼狱吊坠",
       "category": "饰品制作",
-      "price": "2500砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3503,13 +3597,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "2500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "a6b34b75-0ffb-4784-9dce-2a1abc5500b8",
       "name": "烛之泪",
       "category": "饰品制作",
-      "price": "2500砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3554,13 +3649,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "2500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "6f4c4520-9012-4536-8a9e-eb7340c02941",
       "name": "收割者",
       "category": "饰品制作",
-      "price": "20000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3605,13 +3701,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "ecab1941-2a11-49fb-830a-143086e43f10",
       "name": "往昔枷锁",
       "category": "饰品制作",
-      "price": "20000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3656,13 +3753,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "6f725566-1d10-4521-b6b2-5e5c8a71240e",
       "name": "消逝的勇气",
       "category": "饰品制作",
-      "price": "20000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3707,13 +3805,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "f70e77cf-da84-4d97-bc74-d6ec04d93d8a",
       "name": "双生幽影",
       "category": "饰品制作",
-      "price": "20000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3758,13 +3857,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "7501d61f-8cb3-4714-b4f4-22fd4f892d2a",
       "name": "诅咒之影",
       "category": "饰品制作",
-      "price": "20000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3797,13 +3897,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "e1621e5e-5f5b-452e-a408-fc3afd77b1d6",
       "name": "禁忌之灵",
       "category": "饰品制作",
-      "price": "20000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3836,13 +3937,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "20000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "bba51d96-17fb-4801-90e4-f2bdfa85a7dc",
       "name": "岩眠之戒",
       "category": "饰品制作",
-      "price": "30000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3887,13 +3989,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "30000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "0f8a0c84-a95d-4ecb-9e0c-827d3161df58",
       "name": "岩息之链",
       "category": "饰品制作",
-      "price": "30000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3938,13 +4041,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "30000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "3dd0f649-3c07-4d61-8d2f-3422f4699c75",
       "name": "磐息守护",
       "category": "饰品制作",
-      "price": "30000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -3989,13 +4093,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "30000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "2bcabb5f-b293-47ee-bce8-53c82e0758a8",
       "name": "尘谧之语",
       "category": "饰品制作",
-      "price": "30000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -4040,13 +4145,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "30000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "1477dc3c-0e30-47aa-8ef3-72e9fe5987cd",
       "name": "殁魂之链",
       "category": "饰品制作",
-      "price": "30000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -4079,13 +4185,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "30000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "762ccebf-1e38-4adf-854e-fc4fec22d036",
       "name": "噬咒之环",
       "category": "饰品制作",
-      "price": "30000砂金",
       "description": "可在铁匠处制作的饰品配方。",
       "note": "",
       "imageFile": "",
@@ -4118,13 +4225,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "30000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "533acd59-0523-45b3-9c2e-539f8ec960c8",
       "name": "骸骨腰带/护手",
       "category": "腰带/护手制作",
-      "price": "500砂金",
       "description": "可在铁匠处制作的腰带与护手配方。",
       "note": "该配方同时对应同系列腰带与护手。",
       "imageFile": "",
@@ -4157,13 +4265,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "a3a4607d-1fcb-48c5-add8-d40ebe35da79",
       "name": "血渊腰带/护手",
       "category": "腰带/护手制作",
-      "price": "1500砂金",
       "description": "可在铁匠处制作的腰带与护手配方。",
       "note": "该配方同时对应同系列腰带与护手。",
       "imageFile": "",
@@ -4196,13 +4305,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "cd16c9e9-3029-43b7-bc20-c51fa96695b0",
       "name": "百骸腰带/护手",
       "category": "腰带/护手制作",
-      "price": "2250砂金",
       "description": "可在铁匠处制作的腰带与护手配方。",
       "note": "该配方同时对应同系列腰带与护手。",
       "imageFile": "",
@@ -4229,13 +4339,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "2250",
+      "priceCurrency": "乌金"
     },
     {
       "id": "df4cb173-039c-4e59-bee2-273bf358d8ad",
       "name": "灾厄腰带/护手",
       "category": "腰带/护手制作",
-      "price": "1500砂金",
       "description": "可在铁匠处制作的腰带与护手配方。",
       "note": "该配方同时对应同系列腰带与护手。",
       "imageFile": "",
@@ -4268,13 +4379,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "1500",
+      "priceCurrency": "乌金"
     },
     {
       "id": "bde64add-6048-4c11-b18c-865994794d3a",
       "name": "幽魂腰带/护手",
       "category": "腰带/护手制作",
-      "price": "5000砂金",
       "description": "可在铁匠处制作的腰带与护手配方。",
       "note": "该配方同时对应同系列腰带与护手。",
       "imageFile": "",
@@ -4301,13 +4413,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "5000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "efae52eb-eaf3-4145-9a5b-604b9d8498cf",
       "name": "天灾腰带/护手",
       "category": "腰带/护手制作",
-      "price": "5000砂金",
       "description": "可在铁匠处制作的腰带与护手配方。",
       "note": "该配方同时对应同系列腰带与护手。",
       "imageFile": "",
@@ -4340,13 +4453,14 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "5000",
+      "priceCurrency": "乌金"
     },
     {
       "id": "0bd592e2-caac-4c8a-86f9-603addfd6353",
       "name": "古藤腰带/护手",
       "category": "腰带/护手制作",
-      "price": "7500砂金",
       "description": "可在铁匠处制作的腰带与护手配方。",
       "note": "该配方同时对应同系列腰带与护手。",
       "imageFile": "",
@@ -4373,7 +4487,9 @@
           "imageFile": ""
         }
       ],
-      "isCustom": false
+      "isCustom": false,
+      "priceAmount": "7500",
+      "priceCurrency": "乌金"
     }
   ],
   "materials": [

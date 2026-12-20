@@ -1,5 +1,6 @@
 using System.ComponentModel;
 using System.Text.Json.Serialization;
+using YszsTools.Services;
 
 namespace YszsTools.Models;
 
@@ -11,7 +12,12 @@ public sealed class ForgeRecipe
 
     public string Category { get; set; } = string.Empty;
 
+    // Kept for one-time migration of files saved before structured prices.
     public string Price { get; set; } = string.Empty;
+
+    public string PriceAmount { get; set; } = string.Empty;
+
+    public string PriceCurrency { get; set; } = "赫勒";
 
     public string Description { get; set; } = string.Empty;
 
@@ -33,7 +39,18 @@ public sealed class ForgeRecipe
     public string SourceLabel => IsCustom ? "用户添加" : "Wiki 内置";
 
     [JsonIgnore]
-    public string PriceDisplay => string.IsNullOrWhiteSpace(Price) ? "未填写价格" : Price;
+    public string PriceDisplay
+    {
+        get
+        {
+            if (!string.IsNullOrWhiteSpace(PriceAmount))
+                return ForgePrice.Format(PriceAmount, PriceCurrency);
+
+            return ForgePrice.TryParseLegacy(Price, out var amount, out var currency, out _)
+                ? ForgePrice.Format(amount, currency)
+                : "未填写价格";
+        }
+    }
 
     [JsonIgnore]
     public string Subtitle => $"{Category} · {PriceDisplay}";
@@ -64,6 +81,8 @@ public sealed class ForgeRecipe
             Name = Name,
             Category = Category,
             Price = Price,
+            PriceAmount = PriceAmount,
+            PriceCurrency = PriceCurrency,
             Description = Description,
             Note = Note,
             ImageFile = ImageFile,

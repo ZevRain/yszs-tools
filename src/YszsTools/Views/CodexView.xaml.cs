@@ -103,6 +103,9 @@ public partial class CodexView : UserControl
         return Contains(recipe.Name, term) ||
                Contains(recipe.Category, term) ||
                Contains(recipe.Price, term) ||
+               Contains(recipe.PriceAmount, term) ||
+               Contains(recipe.PriceCurrency, term) ||
+               Contains(recipe.PriceDisplay, term) ||
                Contains(recipe.Description, term) ||
                Contains(recipe.Note, term) ||
                Contains(recipe.MagicEssenceTier, term) ||
@@ -142,7 +145,8 @@ public partial class CodexView : UserControl
         DetailDescription.Text = string.IsNullOrWhiteSpace(recipe.Description)
             ? "暂无介绍"
             : recipe.Description;
-        DetailActions.Visibility = recipe.IsCustom ? Visibility.Visible : Visibility.Collapsed;
+        DetailActions.Visibility = Visibility.Visible;
+        DeleteButton.Visibility = recipe.IsCustom ? Visibility.Visible : Visibility.Collapsed;
 
         if (recipe.ContainsMagicEssence)
         {
@@ -212,7 +216,7 @@ public partial class CodexView : UserControl
 
     private void EditRecipe_Click(object sender, RoutedEventArgs e)
     {
-        if (RecipeList.SelectedItem is not ForgeRecipe { IsCustom: true } current)
+        if (RecipeList.SelectedItem is not ForgeRecipe current)
             return;
 
         var editor = new ForgeRecipeEditorWindow(current) { Owner = Window.GetWindow(this) };

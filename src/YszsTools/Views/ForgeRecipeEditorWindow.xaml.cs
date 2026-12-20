@@ -28,6 +28,7 @@ public partial class ForgeRecipeEditorWindow : Window
     private readonly ForgeRecipe? _editing;
     private List<ForgeMaterial> _materials;
     private string _productImageFile = string.Empty;
+    private bool _sanitizingPrice;
 
     public ObservableCollection<string> MaterialNames { get; } = new();
 
@@ -47,6 +48,7 @@ public partial class ForgeRecipeEditorWindow : Window
         TitleText.Text = existing is null ? "添加锻造配方" : "编辑锻造配方";
 
         CategoryBox.ItemsSource = Categories;
+        PriceCurrencyBox.ItemsSource = ForgePrice.Currencies;
         MagicTierBox.ItemsSource = MagicEssenceRules.Tiers;
         MagicTierBox.SelectedItem = "普通级";
         IngredientEditorList.ItemsSource = Ingredients;
@@ -59,7 +61,17 @@ public partial class ForgeRecipeEditorWindow : Window
             CategoryBox.SelectedItem = Categories.Contains(existing.Category)
                 ? existing.Category
                 : "自定义";
-            PriceBox.Text = existing.Price;
+            var priceAmount = existing.PriceAmount;
+            var priceCurrency = existing.PriceCurrency;
+            if (string.IsNullOrWhiteSpace(priceAmount) &&
+                ForgePrice.TryParseLegacy(existing.Price, out var legacyAmount, out var legacyCurrency, out _))
+            {
+                priceAmount = legacyAmount;
+                priceCurrency = legacyCurrency;
+            }
+
+            PriceBox.Text = priceAmount;
+            PriceCurrencyBox.SelectedItem = ForgePrice.NormalizeCurrency(priceCurrency);
             DescriptionBox.Text = existing.Description;
             NoteBox.Text = existing.Note;
             _productImageFile = existing.ImageFile;
@@ -81,6 +93,8 @@ public partial class ForgeRecipeEditorWindow : Window
         else
         {
             CategoryBox.SelectedItem = "自定义";
+            PriceBox.Text = "0";
+            PriceCurrencyBox.SelectedItem = "赫勒";
         }
 
         if (Ingredients.Count == 0)
@@ -131,6 +145,27 @@ public partial class ForgeRecipeEditorWindow : Window
         var image = RecipeImageStore.Load(_productImageFile);
         ProductImage.Source = image;
         ProductPlaceholder.Visibility = image is null ? Visibility.Visible : Visibility.Collapsed;
+    }
+
+    private void PriceBox_TextChanged(object sender, TextChangedEventArgs e)
+    {
+        if (_sanitizingPrice || PriceBox is null)
+            return;
+
+        var original = PriceBox.Text ?? string.Empty;
+        var digits = new string(original.Where(character => character is >= '0' and <= '9').ToArray());
+        if (digits.Length > 12)
+            digits = digits[..12];
+
+        if (original == digits)
+            return;
+
+        var caret = Math.Min(PriceBox.CaretIndex, original.Length);
+        var digitsBeforeCaret = original.Take(caret).Count(character => character is >= '0' and <= '9');
+        _sanitizingPrice = true;
+        PriceBox.Text = digits;
+        PriceBox.CaretIndex = Math.Min(digitsBeforeCaret, digits.Length);
+        _sanitizingPrice = false;
     }
 
     private void MagicToggle_Click(object sender, RoutedEventArgs e)
@@ -246,6 +281,16 @@ public partial class ForgeRecipeEditorWindow : Window
         if (string.IsNullOrWhiteSpace(category))
             category = "自定义";
 
+        var priceAmount = PriceBox.Text.Trim();
+        if (priceAmount.Length == 0 ||
+            !long.TryParse(priceAmount, NumberStyles.None, CultureInfo.InvariantCulture, out _))
+        {
+            ShowValidation("锻造价格只能填写数字。", PriceBox);
+            return;
+        }
+
+        var priceCurrency = ForgePrice.NormalizeCurrency(PriceCurrencyBox.SelectedItem as string);
+
         var activeIngredients = Ingredients
             .Where(ingredient => !string.IsNullOrWhiteSpace(ingredient.Name))
             .ToList();
@@ -307,7 +352,9 @@ public partial class ForgeRecipeEditorWindow : Window
             Id = _editing?.Id ?? Guid.NewGuid(),
             Name = name,
             Category = category,
-            Price = PriceBox.Text.Trim(),
+            Price = string.Empty,
+            PriceAmount = priceAmount,
+            PriceCurrency = priceCurrency,
             Description = DescriptionBox.Text.Trim(),
             Note = NoteBox.Text.Trim(),
             ImageFile = _productImageFile,

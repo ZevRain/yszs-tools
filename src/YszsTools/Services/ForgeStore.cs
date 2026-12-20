@@ -34,6 +34,8 @@ public static class ForgeStore
     public static List<ForgeRecipe> LoadRecipes()
     {
         var recipes = ReadList<ForgeRecipe>(RecipesFile);
+        var migrated = MigratePrices(recipes);
+
         if (recipes.Count == 0 || ReadSeedVersion() < CurrentSeedVersion)
         {
             var seed = LoadSeed();
@@ -45,6 +47,10 @@ public static class ForgeStore
 
             SaveRecipes(recipes);
             WriteSeedVersion();
+        }
+        else if (migrated)
+        {
+            SaveRecipes(recipes);
         }
 
         return recipes;
@@ -112,6 +118,37 @@ public static class ForgeStore
 
         if (changed)
             SaveMaterials(materials);
+    }
+
+    private static bool MigratePrices(List<ForgeRecipe> recipes)
+    {
+        var changed = false;
+        foreach (var recipe in recipes)
+        {
+            if (!string.IsNullOrWhiteSpace(recipe.PriceAmount))
+            {
+                var normalized = ForgePrice.NormalizeCurrency(recipe.PriceCurrency);
+                if (recipe.PriceCurrency != normalized)
+                {
+                    recipe.PriceCurrency = normalized;
+                    changed = true;
+                }
+
+                continue;
+            }
+
+            if (!ForgePrice.TryParseLegacy(recipe.Price, out var amount, out var currency, out var extraNote))
+                continue;
+
+            recipe.PriceAmount = amount;
+            recipe.PriceCurrency = currency;
+            recipe.Price = string.Empty;
+            if (!string.IsNullOrWhiteSpace(extraNote) && string.IsNullOrWhiteSpace(recipe.Note))
+                recipe.Note = extraNote;
+            changed = true;
+        }
+
+        return changed;
     }
 
     private static ForgeSeed LoadSeed()
