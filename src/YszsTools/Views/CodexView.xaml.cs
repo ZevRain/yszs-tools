@@ -241,6 +241,7 @@ public partial class CodexView : UserControl
             return;
 
         _all.Remove(current);
+        RecipeImageStore.DeleteUserImage(current.ImageFile);
         ForgeStore.SaveRecipes(_all);
         RefreshList();
     }

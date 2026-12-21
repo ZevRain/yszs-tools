@@ -44,6 +44,27 @@ public static class RecipeImageStore
         }
     }
 
+    public static void DeleteUserImage(string? fileName)
+    {
+        if (string.IsNullOrWhiteSpace(fileName))
+            return;
+
+        try
+        {
+            var safeName = Path.GetFileName(fileName);
+            if (string.IsNullOrWhiteSpace(safeName))
+                return;
+
+            var path = Path.Combine(ImagesDirectory, safeName);
+            if (File.Exists(path))
+                File.Delete(path);
+        }
+        catch
+        {
+            // Cleanup is best-effort and must never block recipe editing.
+        }
+    }
+
     public static string? ResolvePath(string? fileName)
     {
         if (string.IsNullOrWhiteSpace(fileName))

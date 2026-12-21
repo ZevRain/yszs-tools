@@ -91,13 +91,9 @@
                             <Button Style="{StaticResource SecondaryButtonStyle}"
                                     Margin="0,8,0,0"
                                     Click="PickProductImage_Click"
-                                    Content="选择图片"/>
-                            <Button Style="{StaticResource SecondaryButtonStyle}"
-                                    Margin="0,6,0,0"
-                                    Click="ProcessProductImage_Click"
-                                    Content="处理图片"
-                                    ToolTip="去除纯色背景并输出为 128×128 透明 PNG"
-                                    AutomationProperties.Name="处理成品图片"/>
+                                    Content="添加图片"
+                                    ToolTip="选择图片后可自行决定是否去背景并处理为 128×128 PNG"
+                                    AutomationProperties.Name="添加成品图片"/>
                             <Button Style="{StaticResource SecondaryButtonStyle}"
                                     Margin="0,6,0,0"
                                     Click="ClearProductImage_Click"

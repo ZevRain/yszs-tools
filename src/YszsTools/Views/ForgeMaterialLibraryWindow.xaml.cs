@@ -12,6 +12,7 @@ public partial class ForgeMaterialLibraryWindow : Window
     private const string ImageFilter = "图片文件 (*.png;*.jpg;*.jpeg;*.bmp;*.gif)|*.png;*.jpg;*.jpeg;*.bmp;*.gif";
 
     private readonly List<ForgeMaterial> _materials;
+    private readonly HashSet<string> _pendingImages = new(StringComparer.OrdinalIgnoreCase);
     private ForgeMaterial? _working;
     private bool _isNew;
 
@@ -62,6 +63,7 @@ public partial class ForgeMaterialLibraryWindow : Window
         if (MaterialsList.SelectedItem is not ForgeMaterial material)
             return;
 
+        DiscardPendingImages();
         _isNew = false;
         _working = material.Clone();
         FormTitle.Text = material.Name;
@@ -78,6 +80,7 @@ public partial class ForgeMaterialLibraryWindow : Window
 
     private void New_Click(object sender, RoutedEventArgs e)
     {
+        DiscardPendingImages();
         _isNew = true;
         _working = new ForgeMaterial
         {
@@ -110,49 +113,54 @@ public partial class ForgeMaterialLibraryWindow : Window
         if (dialog.ShowDialog(this) != true || _working is null)
             return;
 
-        var imported = RecipeImageStore.Import(dialog.FileName);
-        if (imported is null)
+        var processingChoice = AskImageProcessingChoice();
+        if (processingChoice is null)
             return;
 
-        _working.ImageFile = imported;
+        string? imported;
+        if (processingChoice == true)
+        {
+            imported = ImageProcessor.ProcessAndSave(dialog.FileName);
+            if (imported is null)
+            {
+                MessageBox.Show(
+                    this,
+                    "图片处理失败，请确认文件是可读取的常见图片格式。",
+                    "处理失败",
+                    MessageBoxButton.OK,
+                    MessageBoxImage.Warning);
+                return;
+            }
+        }
+        else
+        {
+            imported = RecipeImageStore.Import(dialog.FileName);
+            if (imported is null)
+                return;
+        }
+
+        ReplacePendingImage(imported);
         UpdateImage();
+        StatusText.Text = processingChoice == true
+            ? "已去背并保存为 128×128 PNG"
+            : "已按原图添加到资源目录";
     }
 
-    private void ProcessImage_Click(object sender, RoutedEventArgs e)
+    private bool? AskImageProcessingChoice()
     {
-        if (_working is null)
-            return;
+        var result = MessageBox.Show(
+            this,
+            "是否对这张图片进行自动处理？\n\n是：去除纯色背景并输出为 128×128 透明 PNG\n否：按原图添加",
+            "添加图片",
+            MessageBoxButton.YesNoCancel,
+            MessageBoxImage.Question);
 
-        var sourcePath = RecipeImageStore.ResolvePath(_working.ImageFile);
-        if (sourcePath is null)
+        return result switch
         {
-            var dialog = new OpenFileDialog
-            {
-                Title = "选择要处理的材料图片",
-                Filter = ImageFilter,
-            };
-
-            if (dialog.ShowDialog(this) != true)
-                return;
-
-            sourcePath = dialog.FileName;
-        }
-
-        var processed = ImageProcessor.ProcessAndSave(sourcePath);
-        if (processed is null)
-        {
-            MessageBox.Show(
-                this,
-                "图片处理失败，请确认文件是可读取的常见图片格式。",
-                "处理失败",
-                MessageBoxButton.OK,
-                MessageBoxImage.Warning);
-            return;
-        }
-
-        _working.ImageFile = processed;
-        UpdateImage();
-        StatusText.Text = "已去除背景并处理为 128×128 PNG";
+            MessageBoxResult.Yes => true,
+            MessageBoxResult.No => false,
+            _ => null,
+        };
     }
 
     private void ClearImage_Click(object sender, RoutedEventArgs e)
@@ -160,8 +168,44 @@ public partial class ForgeMaterialLibraryWindow : Window
         if (_working is null)
             return;
 
+        if (_pendingImages.Contains(_working.ImageFile))
+        {
+            RecipeImageStore.DeleteUserImage(_working.ImageFile);
+            _pendingImages.Remove(_working.ImageFile);
+        }
+
         _working.ImageFile = string.Empty;
         UpdateImage();
+    }
+
+    private void ReplacePendingImage(string newImageFile)
+    {
+        if (_working is null)
+            return;
+
+        if (_pendingImages.Contains(_working.ImageFile) &&
+            !string.Equals(_working.ImageFile, newImageFile, StringComparison.OrdinalIgnoreCase))
+        {
+            RecipeImageStore.DeleteUserImage(_working.ImageFile);
+            _pendingImages.Remove(_working.ImageFile);
+        }
+
+        _working.ImageFile = newImageFile;
+        _pendingImages.Add(newImageFile);
+    }
+
+    private void DiscardPendingImages()
+    {
+        foreach (var fileName in _pendingImages)
+            RecipeImageStore.DeleteUserImage(fileName);
+
+        _pendingImages.Clear();
+    }
+
+    protected override void OnClosed(EventArgs e)
+    {
+        DiscardPendingImages();
+        base.OnClosed(e);
     }
 
     private void UpdateImage()
@@ -206,12 +250,17 @@ public partial class ForgeMaterialLibraryWindow : Window
             var existing = _materials.FirstOrDefault(material => material.Id == _working.Id);
             if (existing is not null)
             {
+                var previousImage = existing.ImageFile;
                 existing.Name = _working.Name;
                 existing.Description = _working.Description;
                 existing.ImageFile = _working.ImageFile;
+                if (!string.Equals(previousImage, _working.ImageFile, StringComparison.OrdinalIgnoreCase))
+                    RecipeImageStore.DeleteUserImage(previousImage);
             }
         }
 
+        _pendingImages.Remove(_working.ImageFile);
+        DiscardPendingImages();
         ForgeStore.SaveMaterials(_materials);
         Changed = true;
         _isNew = false;
@@ -236,6 +285,8 @@ public partial class ForgeMaterialLibraryWindow : Window
             return;
 
         _materials.RemoveAll(material => material.Id == _working.Id);
+        DiscardPendingImages();
+        RecipeImageStore.DeleteUserImage(_working.ImageFile);
         ForgeStore.SaveMaterials(_materials);
         Changed = true;
         RefreshList();

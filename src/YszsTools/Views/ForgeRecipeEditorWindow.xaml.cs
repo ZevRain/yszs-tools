@@ -26,6 +26,8 @@ public partial class ForgeRecipeEditorWindow : Window
     ];
 
     private readonly ForgeRecipe? _editing;
+    private readonly string _initialProductImageFile;
+    private readonly HashSet<string> _pendingProductImages = new(StringComparer.OrdinalIgnoreCase);
     private List<ForgeMaterial> _materials;
     private string _productImageFile = string.Empty;
     private bool _sanitizingPrice;
@@ -45,6 +47,7 @@ public partial class ForgeRecipeEditorWindow : Window
         InitializeComponent();
         DataContext = this;
         _editing = existing;
+        _initialProductImageFile = existing?.ImageFile ?? string.Empty;
         TitleText.Text = existing is null ? "添加锻造配方" : "编辑锻造配方";
 
         CategoryBox.ItemsSource = Categories;
@@ -126,55 +129,104 @@ public partial class ForgeRecipeEditorWindow : Window
         if (dialog.ShowDialog(this) != true)
             return;
 
-        var imported = RecipeImageStore.Import(dialog.FileName);
-        if (imported is null)
+        var processingChoice = AskImageProcessingChoice();
+        if (processingChoice is null)
             return;
 
-        _productImageFile = imported;
-        ProductProcessStatus.Visibility = Visibility.Collapsed;
+        string? imported;
+        if (processingChoice == true)
+        {
+            imported = ImageProcessor.ProcessAndSave(dialog.FileName);
+            if (imported is null)
+            {
+                MessageBox.Show(
+                    this,
+                    "图片处理失败，请确认文件是可读取的常见图片格式。",
+                    "处理失败",
+                    MessageBoxButton.OK,
+                    MessageBoxImage.Warning);
+                return;
+            }
+        }
+        else
+        {
+            imported = RecipeImageStore.Import(dialog.FileName);
+            if (imported is null)
+                return;
+        }
+
+        ReplacePendingProductImage(imported);
         UpdateProductImage();
+        ProductProcessStatus.Text = processingChoice == true
+            ? "已去背并保存为 128×128 PNG"
+            : "已按原图添加到资源目录";
+        ProductProcessStatus.Visibility = Visibility.Visible;
     }
 
-    private void ProcessProductImage_Click(object sender, RoutedEventArgs e)
+    private bool? AskImageProcessingChoice()
     {
-        var sourcePath = RecipeImageStore.ResolvePath(_productImageFile);
-        if (sourcePath is null)
+        var result = MessageBox.Show(
+            this,
+            "是否对这张图片进行自动处理？\n\n是：去除纯色背景并输出为 128×128 透明 PNG\n否：按原图添加",
+            "添加图片",
+            MessageBoxButton.YesNoCancel,
+            MessageBoxImage.Question);
+
+        return result switch
         {
-            var dialog = new OpenFileDialog
-            {
-                Title = "选择要处理的成品图片",
-                Filter = ImageFilter,
-            };
-
-            if (dialog.ShowDialog(this) != true)
-                return;
-
-            sourcePath = dialog.FileName;
-        }
-
-        var processed = ImageProcessor.ProcessAndSave(sourcePath);
-        if (processed is null)
-        {
-            MessageBox.Show(
-                this,
-                "图片处理失败，请确认文件是可读取的常见图片格式。",
-                "处理失败",
-                MessageBoxButton.OK,
-                MessageBoxImage.Warning);
-            return;
-        }
-
-        _productImageFile = processed;
-        UpdateProductImage();
-        ProductProcessStatus.Text = "已去除背景并处理为 128×128 PNG";
-        ProductProcessStatus.Visibility = Visibility.Visible;
+            MessageBoxResult.Yes => true,
+            MessageBoxResult.No => false,
+            _ => null,
+        };
     }
 
     private void ClearProductImage_Click(object sender, RoutedEventArgs e)
     {
+        if (_pendingProductImages.Contains(_productImageFile))
+        {
+            RecipeImageStore.DeleteUserImage(_productImageFile);
+            _pendingProductImages.Remove(_productImageFile);
+        }
+
         _productImageFile = string.Empty;
         ProductProcessStatus.Visibility = Visibility.Collapsed;
         UpdateProductImage();
+    }
+
+    private void ReplacePendingProductImage(string newImageFile)
+    {
+        if (_pendingProductImages.Contains(_productImageFile) &&
+            !string.Equals(_productImageFile, newImageFile, StringComparison.OrdinalIgnoreCase))
+        {
+            RecipeImageStore.DeleteUserImage(_productImageFile);
+            _pendingProductImages.Remove(_productImageFile);
+        }
+
+        _productImageFile = newImageFile;
+        _pendingProductImages.Add(newImageFile);
+    }
+
+    private void CommitProductImageChange()
+    {
+        if (!string.Equals(_productImageFile, _initialProductImageFile, StringComparison.OrdinalIgnoreCase))
+            RecipeImageStore.DeleteUserImage(_initialProductImageFile);
+
+        _pendingProductImages.Remove(_productImageFile);
+        DiscardPendingProductImages();
+    }
+
+    private void DiscardPendingProductImages()
+    {
+        foreach (var fileName in _pendingProductImages)
+            RecipeImageStore.DeleteUserImage(fileName);
+
+        _pendingProductImages.Clear();
+    }
+
+    protected override void OnClosed(EventArgs e)
+    {
+        DiscardPendingProductImages();
+        base.OnClosed(e);
     }
 
     private void UpdateProductImage()
@@ -402,6 +454,7 @@ public partial class ForgeRecipeEditorWindow : Window
             IsCustom = true,
         };
 
+        CommitProductImageChange();
         DialogResult = true;
         Close();
     }
