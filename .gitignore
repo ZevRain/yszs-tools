@@ -8,3 +8,7 @@ extensions/*
 !extensions/.gitkeep
 !extensions/README.md
 !extensions/example.yszext.example
+src/YszsTools/Assets/Forge/*
+!src/YszsTools/Assets/Forge/.gitkeep
+src/YszsTools/Assets/RecipeIcons/User/*
+!src/YszsTools/Assets/RecipeIcons/User/.gitkeep

@@ -5,12 +5,13 @@ namespace YszsTools.Services;
 
 public static class RecipeImageStore
 {
-    public static string ImagesDirectory { get; } = Path.Combine(RecipeStore.DataDirectory, "images");
+    public static string ImagesDirectory => PortableData.ImagesDirectory;
 
     public static string? Import(string sourcePath)
     {
         try
         {
+            PortableData.EnsureMigrated();
             var extension = Path.GetExtension(sourcePath).ToLowerInvariant();
             if (extension is not (".png" or ".jpg" or ".jpeg" or ".bmp" or ".gif" or ".tif" or ".tiff"))
                 return null;
@@ -30,6 +31,7 @@ public static class RecipeImageStore
     {
         try
         {
+            PortableData.EnsureMigrated();
             Directory.CreateDirectory(ImagesDirectory);
             var fileName = $"{Guid.NewGuid():N}.png";
             var encoder = new PngBitmapEncoder();
@@ -51,6 +53,7 @@ public static class RecipeImageStore
 
         try
         {
+            PortableData.EnsureMigrated();
             var safeName = Path.GetFileName(fileName);
             if (string.IsNullOrWhiteSpace(safeName))
                 return;
@@ -67,6 +70,7 @@ public static class RecipeImageStore
 
     public static string? ResolvePath(string? fileName)
     {
+        PortableData.EnsureMigrated();
         if (string.IsNullOrWhiteSpace(fileName))
             return null;
 

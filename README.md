@@ -4,7 +4,7 @@
 
 界面采用 Win10/Fluent 风格的现代化简约设计，支持白天 / 黑夜主题切换、圆角窗口与页面过渡动画。
 
-当前版本：**v0.6.5 · 图片自动入库**
+当前版本：**v0.7.0 · 项目内便携数据**
 
 ## 功能
 
@@ -79,6 +79,8 @@ src/YszsTools/bin/Debug/net10.0-windows/YszsTools.exe
 - `src/YszsTools/Resources/forge-seed.json` - 内置 Wiki 锻造配方与初级材料库数据
 - `logs/` - 导入的日志文件目录（日志内容不纳入版本管理）
 - `extensions/` - 扩展包目录（格式说明与未启用示例纳入版本管理）
+- `src/YszsTools/Assets/Forge/` - 用户锻造配方与自定义材料库（便携数据）
+- `src/YszsTools/Assets/RecipeIcons/User/` - 配方与材料使用的用户图片（便携数据）
 
 ## 日志文件夹
 
@@ -89,6 +91,18 @@ src/YszsTools/bin/Debug/net10.0-windows/YszsTools.exe
 把 `.yszext` 或 `.json` 扩展文件放入项目根目录的 `extensions/` 文件夹，程序会自动在侧边栏增加一个栏目。主页的「扩展目录」按钮可以直接打开该文件夹。
 
 扩展格式、字段说明和完整示例见 [`extensions/README.md`](extensions/README.md)。
+
+## 便携数据目录
+
+锻造配方、初级材料库和用户图片优先保存在项目根目录：
+
+```text
+src/YszsTools/Assets/Forge/forge-recipes.json
+src/YszsTools/Assets/Forge/forge-materials.json
+src/YszsTools/Assets/RecipeIcons/User/
+```
+
+发送整个项目时，自定义配方、材料和图片会随 `Assets` 资源目录一起携带。旧版本保存在 `%APPDATA%\YszsTools` 的锻造数据与图片会在首次启动时自动复制迁移到 `Assets`，原文件不会被删除。如果项目目录不可写，程序会自动回退到 `%APPDATA%\YszsTools`。
 
 ## 作者
 

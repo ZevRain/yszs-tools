@@ -20,19 +20,17 @@ public static class ForgeStore
         Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
     };
 
-    public static string DataDirectory { get; } = Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
-        "YszsTools",
-        "forge");
+    public static string DataDirectory => PortableData.ForgeDirectory;
 
-    public static string RecipesFile { get; } = Path.Combine(DataDirectory, "forge-recipes.json");
+    public static string RecipesFile => Path.Combine(DataDirectory, "forge-recipes.json");
 
-    public static string MaterialsFile { get; } = Path.Combine(DataDirectory, "forge-materials.json");
+    public static string MaterialsFile => Path.Combine(DataDirectory, "forge-materials.json");
 
-    private static string SeedVersionFile { get; } = Path.Combine(DataDirectory, "seed-version.txt");
+    private static string SeedVersionFile => Path.Combine(DataDirectory, "seed-version.txt");
 
     public static List<ForgeRecipe> LoadRecipes()
     {
+        PortableData.EnsureMigrated();
         var recipes = ReadList<ForgeRecipe>(RecipesFile);
         var migrated = MigratePrices(recipes);
 
@@ -70,6 +68,7 @@ public static class ForgeStore
 
     public static List<ForgeMaterial> LoadMaterials()
     {
+        PortableData.EnsureMigrated();
         var materials = ReadList<ForgeMaterial>(MaterialsFile);
         if (materials.Count == 0 || ReadSeedVersion() < CurrentSeedVersion)
         {
@@ -203,6 +202,7 @@ public static class ForgeStore
     {
         try
         {
+            PortableData.EnsureMigrated();
             Directory.CreateDirectory(DataDirectory);
             File.WriteAllText(path, JsonSerializer.Serialize(items, WriteOptions));
         }
