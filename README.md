@@ -74,13 +74,12 @@ src/YszsTools/bin/Debug/net10.0-windows/YszsTools.exe
 - `src/YszsTools/Services` - 日志读取与分类、配方存储、主题管理等
 - `src/YszsTools/Models` - 数据模型
 - `src/YszsTools/Themes` - 白天 / 黑夜主题资源
-- `src/YszsTools/Assets/RecipeIcons` - 内置炼药 / 烹饪图标
+- `src/YszsTools/Assets/RecipeIcons` - 内置图标与用户添加/处理的配方、材料图片
 - `src/YszsTools/Resources/brew-seed.json` - 内置 Wiki 药水与食物配方数据
 - `src/YszsTools/Resources/forge-seed.json` - 内置 Wiki 锻造配方与初级材料库数据
 - `logs/` - 导入的日志文件目录（日志内容不纳入版本管理）
 - `extensions/` - 扩展包目录（格式说明与未启用示例纳入版本管理）
 - `src/YszsTools/Assets/Forge/` - 用户锻造配方与自定义材料库（便携数据）
-- `src/YszsTools/Assets/RecipeIcons/User/` - 配方与材料使用的用户图片（便携数据）
 
 ## 日志文件夹
 
@@ -99,10 +98,10 @@ src/YszsTools/bin/Debug/net10.0-windows/YszsTools.exe
 ```text
 src/YszsTools/Assets/Forge/forge-recipes.json
 src/YszsTools/Assets/Forge/forge-materials.json
-src/YszsTools/Assets/RecipeIcons/User/
+src/YszsTools/Assets/RecipeIcons/
 ```
 
-发送整个项目时，自定义配方、材料和图片会随 `Assets` 资源目录一起携带。旧版本保存在 `%APPDATA%\YszsTools` 的锻造数据与图片会在首次启动时自动复制迁移到 `Assets`，原文件不会被删除。如果项目目录不可写，程序会自动回退到 `%APPDATA%\YszsTools`。
+发送整个项目时，自定义配方、材料和图片会随 `Assets` 资源目录一起携带。用户添加或处理的图片直接保存在 `Assets/RecipeIcons`，与内置图标同目录，使用 32 位 GUID 文件名，不区分单独的子目录。旧版本保存在 `%APPDATA%\YszsTools` 的锻造数据与图片会在首次启动时自动复制迁移到 `Assets`，原文件不会被删除。如果项目目录不可写，程序会自动回退到 `%APPDATA%\YszsTools`。
 
 ## 作者
 

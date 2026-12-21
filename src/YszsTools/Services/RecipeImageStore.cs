@@ -1,9 +1,10 @@
 using System.IO;
+using System.Text.RegularExpressions;
 using System.Windows.Media.Imaging;
 
 namespace YszsTools.Services;
 
-public static class RecipeImageStore
+public static partial class RecipeImageStore
 {
     public static string ImagesDirectory => PortableData.ImagesDirectory;
 
@@ -55,7 +56,7 @@ public static class RecipeImageStore
         {
             PortableData.EnsureMigrated();
             var safeName = Path.GetFileName(fileName);
-            if (string.IsNullOrWhiteSpace(safeName))
+            if (string.IsNullOrWhiteSpace(safeName) || !GeneratedFileNamePattern().IsMatch(safeName))
                 return;
 
             var path = Path.Combine(ImagesDirectory, safeName);
@@ -104,4 +105,7 @@ public static class RecipeImageStore
             return null;
         }
     }
+
+    [GeneratedRegex("^[0-9a-fA-F]{32}\\.[A-Za-z0-9]+$", RegexOptions.CultureInvariant)]
+    private static partial Regex GeneratedFileNamePattern();
 }

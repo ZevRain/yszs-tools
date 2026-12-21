@@ -40,9 +40,10 @@
                             </StackPanel>
                             <TextBlock FontSize="13" Foreground="{DynamicResource TextPrimaryBrush}" TextWrapping="Wrap" LineHeight="22" Margin="0,10,0,0">
                                 • 锻造配方、自定义材料库和用户图片改存到项目 Assets 资源目录<LineBreak/>
+                                • 用户图片直接与内置图标一起存放于 RecipeIcons，不区分目录<LineBreak/>
                                 • 发送项目时，自定义配方、材料与图片会随 Assets 一起携带<LineBreak/>
                                 • 首次运行会自动复制旧 %APPDATA% 中的锻造数据和图片，原文件保留不删除<LineBreak/>
-                                • 如果项目目录不可写，会自动回退到 %APPDATA%，避免功能失效
+                                • 点击配方或材料图片可打开当前图片所在目录
                             </TextBlock>
                         </StackPanel>
                     </Border>

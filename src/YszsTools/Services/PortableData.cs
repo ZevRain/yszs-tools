@@ -11,7 +11,7 @@ public static class PortableData
 
     public static string ForgeDirectory => Path.Combine(AssetsDirectory, "Forge");
 
-    public static string ImagesDirectory => Path.Combine(AssetsDirectory, "RecipeIcons", "User");
+    public static string ImagesDirectory => Path.Combine(AssetsDirectory, "RecipeIcons");
 
     public static string LegacyRootDirectory { get; } = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
@@ -32,6 +32,9 @@ public static class PortableData
                 ForgeDirectory);
             CopyMissingFiles(
                 Path.Combine(ResolveProjectRoot(), "recipes", "images"),
+                ImagesDirectory);
+            CopyMissingFiles(
+                Path.Combine(AssetsDirectory, "RecipeIcons", "User"),
                 ImagesDirectory);
 
             var previousData = Path.Combine(ResolveProjectRoot(), "data");

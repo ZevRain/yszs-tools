@@ -1,5 +1,7 @@
 using System.Collections.ObjectModel;
+using System.Diagnostics;
 using System.Globalization;
+using System.IO;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
@@ -191,6 +193,36 @@ public partial class ForgeRecipeEditorWindow : Window
         _productImageFile = string.Empty;
         ProductProcessStatus.Visibility = Visibility.Collapsed;
         UpdateProductImage();
+    }
+
+    private void OpenProductImageFolder_Click(object sender, RoutedEventArgs e)
+    {
+        var imagePath = RecipeImageStore.ResolvePath(_productImageFile);
+        var directory = imagePath is null
+            ? RecipeImageStore.ImagesDirectory
+            : Path.GetDirectoryName(imagePath);
+
+        if (string.IsNullOrWhiteSpace(directory))
+            directory = RecipeImageStore.ImagesDirectory;
+
+        try
+        {
+            Directory.CreateDirectory(directory);
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = directory,
+                UseShellExecute = true,
+            });
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(
+                this,
+                $"无法打开图片目录：{ex.Message}",
+                "打开失败",
+                MessageBoxButton.OK,
+                MessageBoxImage.Warning);
+        }
     }
 
     private void ReplacePendingProductImage(string newImageFile)

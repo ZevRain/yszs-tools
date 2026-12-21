@@ -175,8 +175,8 @@
                                 <StackPanel Orientation="Horizontal">
                                     <Button Style="{StaticResource IconButtonStyle}"
                                             Width="92" Height="92"
-                                            Click="PickImage_Click"
-                                            ToolTip="选择材料图片">
+                                            Click="OpenImageFolder_Click"
+                                            ToolTip="打开当前图片所在目录">
                                         <Grid Width="92" Height="92">
                                             <Border Background="{DynamicResource ChipBrush}" CornerRadius="8"/>
                                             <TextBlock x:Name="ImagePlaceholder"

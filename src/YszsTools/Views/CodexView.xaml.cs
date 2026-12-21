@@ -1,6 +1,9 @@
+using System.Diagnostics;
 using System.Globalization;
+using System.IO;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Input;
 using YszsTools.Models;
 using YszsTools.Services;
 
@@ -192,6 +195,50 @@ public partial class CodexView : UserControl
     {
         var window = new ForgeMaterialLibraryWindow { Owner = Window.GetWindow(this) };
         window.ShowDialog();
+    }
+
+    private void OpenProductImageFolder_Click(object sender, RoutedEventArgs e)
+    {
+        OpenImageFolder((RecipeList.SelectedItem as ForgeRecipe)?.ImageFile);
+    }
+
+    private void IngredientImage_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+    {
+        if (sender is FrameworkElement { DataContext: ForgeIngredient ingredient })
+        {
+            OpenImageFolder(ingredient.ImageFile);
+            e.Handled = true;
+        }
+    }
+
+    private void OpenImageFolder(string? imageFile)
+    {
+        var imagePath = RecipeImageStore.ResolvePath(imageFile);
+        var directory = imagePath is null
+            ? RecipeImageStore.ImagesDirectory
+            : Path.GetDirectoryName(imagePath);
+
+        if (string.IsNullOrWhiteSpace(directory))
+            directory = RecipeImageStore.ImagesDirectory;
+
+        try
+        {
+            Directory.CreateDirectory(directory);
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = directory,
+                UseShellExecute = true,
+            });
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(
+                Window.GetWindow(this),
+                $"无法打开图片目录：{ex.Message}",
+                "打开失败",
+                MessageBoxButton.OK,
+                MessageBoxImage.Warning);
+        }
     }
 
     private void AddRecipe_Click(object sender, RoutedEventArgs e)

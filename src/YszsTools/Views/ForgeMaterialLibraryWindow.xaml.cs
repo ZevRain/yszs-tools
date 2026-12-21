@@ -1,3 +1,5 @@
+using System.Diagnostics;
+using System.IO;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
@@ -176,6 +178,36 @@ public partial class ForgeMaterialLibraryWindow : Window
 
         _working.ImageFile = string.Empty;
         UpdateImage();
+    }
+
+    private void OpenImageFolder_Click(object sender, RoutedEventArgs e)
+    {
+        var imagePath = RecipeImageStore.ResolvePath(_working?.ImageFile);
+        var directory = imagePath is null
+            ? RecipeImageStore.ImagesDirectory
+            : Path.GetDirectoryName(imagePath);
+
+        if (string.IsNullOrWhiteSpace(directory))
+            directory = RecipeImageStore.ImagesDirectory;
+
+        try
+        {
+            Directory.CreateDirectory(directory);
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = directory,
+                UseShellExecute = true,
+            });
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(
+                this,
+                $"无法打开图片目录：{ex.Message}",
+                "打开失败",
+                MessageBoxButton.OK,
+                MessageBoxImage.Warning);
+        }
     }
 
     private void ReplacePendingImage(string newImageFile)

@@ -245,17 +245,22 @@
                             <ColumnDefinition Width="Auto"/>
                         </Grid.ColumnDefinitions>
 
-                        <Grid Width="92" Height="92">
-                            <Border Background="{DynamicResource AccentLightBrush}" CornerRadius="8"/>
-                            <TextBlock x:Name="ProductPlaceholder"
-                                       Text="?"
-                                       FontSize="36"
-                                       FontWeight="SemiBold"
-                                       Foreground="{DynamicResource AccentBrush}"
-                                       HorizontalAlignment="Center"
-                                       VerticalAlignment="Center"/>
-                            <Image x:Name="ProductImage" Stretch="UniformToFill"/>
-                        </Grid>
+                        <Button Style="{StaticResource IconButtonStyle}"
+                                Width="92" Height="92"
+                                Click="OpenProductImageFolder_Click"
+                                ToolTip="打开当前图片所在目录">
+                            <Grid Width="92" Height="92">
+                                <Border Background="{DynamicResource AccentLightBrush}" CornerRadius="8"/>
+                                <TextBlock x:Name="ProductPlaceholder"
+                                           Text="?"
+                                           FontSize="36"
+                                           FontWeight="SemiBold"
+                                           Foreground="{DynamicResource AccentBrush}"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center"/>
+                                <Image x:Name="ProductImage" Stretch="UniformToFill"/>
+                            </Grid>
+                        </Button>
 
                         <StackPanel Grid.Column="1"
                                     Margin="18,0,0,0"
@@ -373,7 +378,12 @@
                                                 <ColumnDefinition Width="Auto"/>
                                             </Grid.ColumnDefinitions>
 
-                                            <Grid Width="46" Height="46">
+                                            <Grid Width="46" Height="46"
+                                                  Cursor="Hand"
+                                                  MouseLeftButtonDown="IngredientImage_MouseLeftButtonDown">
+                                                <Grid.ToolTip>
+                                                    <TextBlock Text="打开图片所在目录"/>
+                                                </Grid.ToolTip>
                                                 <Border Background="{DynamicResource ChipBrush}" CornerRadius="6"/>
                                                 <TextBlock Text="?"
                                                            FontSize="20"
