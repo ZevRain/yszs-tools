@@ -118,6 +118,43 @@ public partial class ForgeMaterialLibraryWindow : Window
         UpdateImage();
     }
 
+    private void ProcessImage_Click(object sender, RoutedEventArgs e)
+    {
+        if (_working is null)
+            return;
+
+        var sourcePath = RecipeImageStore.ResolvePath(_working.ImageFile);
+        if (sourcePath is null)
+        {
+            var dialog = new OpenFileDialog
+            {
+                Title = "选择要处理的材料图片",
+                Filter = ImageFilter,
+            };
+
+            if (dialog.ShowDialog(this) != true)
+                return;
+
+            sourcePath = dialog.FileName;
+        }
+
+        var processed = ImageProcessor.ProcessAndSave(sourcePath);
+        if (processed is null)
+        {
+            MessageBox.Show(
+                this,
+                "图片处理失败，请确认文件是可读取的常见图片格式。",
+                "处理失败",
+                MessageBoxButton.OK,
+                MessageBoxImage.Warning);
+            return;
+        }
+
+        _working.ImageFile = processed;
+        UpdateImage();
+        StatusText.Text = "已去除背景并处理为 128×128 PNG";
+    }
+
     private void ClearImage_Click(object sender, RoutedEventArgs e)
     {
         if (_working is null)

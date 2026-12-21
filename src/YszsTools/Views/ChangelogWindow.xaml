@@ -34,9 +34,26 @@
                         <StackPanel>
                             <StackPanel Orientation="Horizontal">
                                 <Border Style="{StaticResource AccentChipStyle}">
-                                    <TextBlock Text="v0.6.3" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}"/>
+                                    <TextBlock Text="v0.6.4" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}"/>
                                 </Border>
-                                <TextBlock Text="当前版本 · 饰品图片与统一配方管理" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
+                                <TextBlock Text="当前版本 · 图片处理" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
+                            </StackPanel>
+                            <TextBlock FontSize="13" Foreground="{DynamicResource TextPrimaryBrush}" TextWrapping="Wrap" LineHeight="22" Margin="0,10,0,0">
+                                • 锻造配方编辑器与初级材料库新增「处理图片」按钮<LineBreak/>
+                                • 自动识别并移除与边缘连通的纯色背景，保留透明通道<LineBreak/>
+                                • 自动裁剪空白区域、居中缩放并输出为 128×128 透明 PNG<LineBreak/>
+                                • 处理结果直接写回当前配方或材料，无需手动保存图片
+                            </TextBlock>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource CardBorderStyle}" Padding="16" Margin="0,0,0,12">
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <Border Style="{StaticResource ChipStyle}" Padding="10,3">
+                                    <TextBlock Text="v0.6.3" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                                </Border>
+                                <TextBlock Text="饰品图片与统一配方管理" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
                             </StackPanel>
                             <TextBlock FontSize="13" Foreground="{DynamicResource TextPrimaryBrush}" TextWrapping="Wrap" LineHeight="22" Margin="0,10,0,0">
                                 • 从 Wiki《饰品图鉴》补充全部 30 件锻造饰品的本地图片<LineBreak/>

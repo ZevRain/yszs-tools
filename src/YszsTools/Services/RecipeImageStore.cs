@@ -26,6 +26,24 @@ public static class RecipeImageStore
         }
     }
 
+    public static string? SavePng(BitmapSource image)
+    {
+        try
+        {
+            Directory.CreateDirectory(ImagesDirectory);
+            var fileName = $"{Guid.NewGuid():N}.png";
+            var encoder = new PngBitmapEncoder();
+            encoder.Frames.Add(BitmapFrame.Create(image));
+            using var stream = File.Create(Path.Combine(ImagesDirectory, fileName));
+            encoder.Save(stream);
+            return fileName;
+        }
+        catch
+        {
+            return null;
+        }
+    }
+
     public static string? ResolvePath(string? fileName)
     {
         if (string.IsNullOrWhiteSpace(fileName))

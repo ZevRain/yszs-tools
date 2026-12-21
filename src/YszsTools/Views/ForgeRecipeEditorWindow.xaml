@@ -94,8 +94,21 @@
                                     Content="选择图片"/>
                             <Button Style="{StaticResource SecondaryButtonStyle}"
                                     Margin="0,6,0,0"
+                                    Click="ProcessProductImage_Click"
+                                    Content="处理图片"
+                                    ToolTip="去除纯色背景并输出为 128×128 透明 PNG"
+                                    AutomationProperties.Name="处理成品图片"/>
+                            <Button Style="{StaticResource SecondaryButtonStyle}"
+                                    Margin="0,6,0,0"
                                     Click="ClearProductImage_Click"
                                     Content="清除图片"/>
+                            <TextBlock x:Name="ProductProcessStatus"
+                                       FontSize="10"
+                                       Foreground="{DynamicResource SuccessBrush}"
+                                       TextWrapping="Wrap"
+                                       Width="108"
+                                       Margin="0,5,0,0"
+                                       Visibility="Collapsed"/>
                         </StackPanel>
 
                         <StackPanel Grid.Column="1" Margin="18,0,0,0">

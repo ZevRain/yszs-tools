@@ -131,12 +131,49 @@ public partial class ForgeRecipeEditorWindow : Window
             return;
 
         _productImageFile = imported;
+        ProductProcessStatus.Visibility = Visibility.Collapsed;
         UpdateProductImage();
+    }
+
+    private void ProcessProductImage_Click(object sender, RoutedEventArgs e)
+    {
+        var sourcePath = RecipeImageStore.ResolvePath(_productImageFile);
+        if (sourcePath is null)
+        {
+            var dialog = new OpenFileDialog
+            {
+                Title = "选择要处理的成品图片",
+                Filter = ImageFilter,
+            };
+
+            if (dialog.ShowDialog(this) != true)
+                return;
+
+            sourcePath = dialog.FileName;
+        }
+
+        var processed = ImageProcessor.ProcessAndSave(sourcePath);
+        if (processed is null)
+        {
+            MessageBox.Show(
+                this,
+                "图片处理失败，请确认文件是可读取的常见图片格式。",
+                "处理失败",
+                MessageBoxButton.OK,
+                MessageBoxImage.Warning);
+            return;
+        }
+
+        _productImageFile = processed;
+        UpdateProductImage();
+        ProductProcessStatus.Text = "已去除背景并处理为 128×128 PNG";
+        ProductProcessStatus.Visibility = Visibility.Visible;
     }
 
     private void ClearProductImage_Click(object sender, RoutedEventArgs e)
     {
         _productImageFile = string.Empty;
+        ProductProcessStatus.Visibility = Visibility.Collapsed;
         UpdateProductImage();
     }
 
