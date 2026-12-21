@@ -36,9 +36,6 @@ public sealed class ForgeRecipe
     public bool IsCustom { get; set; }
 
     [JsonIgnore]
-    public string SourceLabel => IsCustom ? "用户添加" : "Wiki 内置";
-
-    [JsonIgnore]
     public string PriceDisplay
     {
         get

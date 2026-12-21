@@ -86,9 +86,6 @@ public partial class CodexView : UserControl
         if (category == "全部栏目")
             return true;
 
-        if (category == "自定义")
-            return recipe.IsCustom;
-
         return string.Equals(recipe.Category, category, StringComparison.OrdinalIgnoreCase);
     }
 
@@ -126,8 +123,7 @@ public partial class CodexView : UserControl
             DetailName.Text = "暂无配方";
             DetailCategory.Text = string.Empty;
             DetailPrice.Text = string.Empty;
-            DetailSource.Text = string.Empty;
-            DetailDescription.Text = "调整筛选条件，或点击「+ 添加配方」创建自定义锻造配方。";
+            DetailDescription.Text = "调整筛选条件，或点击「+ 添加配方」创建新的锻造配方。";
             DetailActions.Visibility = Visibility.Collapsed;
             MagicPanel.Visibility = Visibility.Collapsed;
             DetailNote.Visibility = Visibility.Collapsed;
@@ -141,12 +137,11 @@ public partial class CodexView : UserControl
         DetailName.Text = string.IsNullOrWhiteSpace(recipe.Name) ? "未命名配方" : recipe.Name;
         DetailCategory.Text = string.IsNullOrWhiteSpace(recipe.Category) ? "未分类" : recipe.Category;
         DetailPrice.Text = recipe.PriceDisplay;
-        DetailSource.Text = recipe.SourceLabel;
         DetailDescription.Text = string.IsNullOrWhiteSpace(recipe.Description)
             ? "暂无介绍"
             : recipe.Description;
         DetailActions.Visibility = Visibility.Visible;
-        DeleteButton.Visibility = recipe.IsCustom ? Visibility.Visible : Visibility.Collapsed;
+        DeleteButton.Visibility = Visibility.Visible;
 
         if (recipe.ContainsMagicEssence)
         {
@@ -233,12 +228,12 @@ public partial class CodexView : UserControl
 
     private void DeleteRecipe_Click(object sender, RoutedEventArgs e)
     {
-        if (RecipeList.SelectedItem is not ForgeRecipe { IsCustom: true } current)
+        if (RecipeList.SelectedItem is not ForgeRecipe current)
             return;
 
         var confirm = MessageBox.Show(
             Window.GetWindow(this),
-            $"确定删除自定义锻造配方「{current.Name}」吗？",
+            $"确定删除锻造配方「{current.Name}」吗？",
             "删除配方",
             MessageBoxButton.YesNo,
             MessageBoxImage.Question);

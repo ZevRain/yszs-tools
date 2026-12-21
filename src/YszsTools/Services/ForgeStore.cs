@@ -7,7 +7,7 @@ namespace YszsTools.Services;
 
 public static class ForgeStore
 {
-    private const int CurrentSeedVersion = 2;
+    private const int CurrentSeedVersion = 3;
 
     private static readonly JsonSerializerOptions ReadOptions = new()
     {
@@ -36,7 +36,7 @@ public static class ForgeStore
         var recipes = ReadList<ForgeRecipe>(RecipesFile);
         var migrated = MigratePrices(recipes);
 
-        if (recipes.Count == 0 || ReadSeedVersion() < CurrentSeedVersion)
+        if (!File.Exists(RecipesFile) || ReadSeedVersion() < CurrentSeedVersion)
         {
             var seed = LoadSeed();
             foreach (var recipe in seed.Recipes)

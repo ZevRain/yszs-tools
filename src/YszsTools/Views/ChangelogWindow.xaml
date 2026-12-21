@@ -34,9 +34,26 @@
                         <StackPanel>
                             <StackPanel Orientation="Horizontal">
                                 <Border Style="{StaticResource AccentChipStyle}">
-                                    <TextBlock Text="v0.6.2" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}"/>
+                                    <TextBlock Text="v0.6.3" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource AccentBrush}"/>
                                 </Border>
-                                <TextBlock Text="当前版本 · 图鉴图标补齐" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
+                                <TextBlock Text="当前版本 · 饰品图片与统一配方管理" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
+                            </StackPanel>
+                            <TextBlock FontSize="13" Foreground="{DynamicResource TextPrimaryBrush}" TextWrapping="Wrap" LineHeight="22" Margin="0,10,0,0">
+                                • 从 Wiki《饰品图鉴》补充全部 30 件锻造饰品的本地图片<LineBreak/>
+                                • 同步补齐损坏的埃瑞拉沙漏材料图片，本轮新增 31 个本地图片文件<LineBreak/>
+                                • 移除 Wiki 内置、用户添加等来源区分与来源筛选<LineBreak/>
+                                • 所有锻造配方均可自由编辑和删除；即使删除全部配方，重启后也不会自动恢复
+                            </TextBlock>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource CardBorderStyle}" Padding="16" Margin="0,0,0,12">
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <Border Style="{StaticResource ChipStyle}" Padding="10,3">
+                                    <TextBlock Text="v0.6.2" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource TextSecondaryBrush}"/>
+                                </Border>
+                                <TextBlock Text="图鉴图标补齐" FontSize="11" Foreground="{DynamicResource TextTertiaryBrush}" VerticalAlignment="Center" Margin="8,0,0,0"/>
                             </StackPanel>
                             <TextBlock FontSize="13" Foreground="{DynamicResource TextPrimaryBrush}" TextWrapping="Wrap" LineHeight="22" Margin="0,10,0,0">
                                 • 从云上交易站补充 80 个本地物品图标，离线即可显示<LineBreak/>
